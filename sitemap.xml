@@ -251,6 +251,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/movie/1248832-digger</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/movie/1532610-ink</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
