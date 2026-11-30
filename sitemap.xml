@@ -56,11 +56,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/1255833-whalefall</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/movie/939541-christmas-at-the-kringles</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -497,6 +492,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/273240-off-campus-s2</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1255833-whalefall</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

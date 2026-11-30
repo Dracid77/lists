@@ -37588,6 +37588,22 @@ CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mwsfhu0soxrd@dracids-lists
+DTSTAMP:20261130T153537Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Whalefall
+DESCRIPTION:Following the death of his father\, Jay Gardiner goes diving o
+ ff the central Coast of California in search of his remains\, but is swal
+ lowed by a massive sperm whale. While trapped inside its belly with only 
+ one hour of oxygen left\, Jay comes to realize that the hard-earned lesso
+ ns his father imparted may be the key to his escape.\n\nhttps://www.themo
+ viedb.org/movie/1255833
+URL:https://www.themoviedb.org/movie/1255833
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwuwts4r9sad@dracids-lists
 DTSTAMP:20261124T163017Z
 DTSTART;VALUE=DATE:20261201
@@ -37643,22 +37659,6 @@ DESCRIPTION:A heroic female naval officer becomes involved with the outwar
  4607
 URL:https://www.themoviedb.org/tv/294607
 CATEGORIES:Upcoming Series
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mwsfhu0soxrd@dracids-lists
-DTSTAMP:20261124T160317Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Whalefall (VOD)
-DESCRIPTION:Following the death of his father\, Jay Gardiner goes diving o
- ff the central Coast of California in search of his remains\, but is swal
- lowed by a massive sperm whale. While trapped inside its belly with only 
- one hour of oxygen left\, Jay comes to realize that the hard-earned lesso
- ns his father imparted may be the key to his escape.\n\nhttps://www.themo
- viedb.org/movie/1255833
-URL:https://www.themoviedb.org/movie/1255833
-CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
