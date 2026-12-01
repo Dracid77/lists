@@ -56,11 +56,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/939541-christmas-at-the-kringles</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/movie/1137888-the-man-with-the-bag</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -272,11 +267,6 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/1481160-fight-for-84</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dracid77.github.io/lists/tv/294607-trinity</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3677,6 +3667,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/1065661-chaperone</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/294607-trinity</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

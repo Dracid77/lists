@@ -37617,21 +37617,6 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mwrmh9r6vvkz@dracids-lists
-DTSTAMP:20261122T091628Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Christmas at the Kringles (VOD)
-DESCRIPTION:After moving to a quiet suburban neighborhood\, the Seversons 
- meet the Kringles\, a family that celebrates Christmas year-round. When M
- ark\, the father\, discovers the Kringles' sinister yuletide intentions\,
-  he teams up with a badass Santa in a high-stakes\, action-packed fight t
- o save his family.\n\nhttps://www.themoviedb.org/movie/939541
-URL:https://www.themoviedb.org/movie/939541
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mwz7a2m7ln2o@dracids-lists
 DTSTAMP:20261127T163308Z
 DTSTART;VALUE=DATE:20261201
@@ -37658,7 +37643,7 @@ DESCRIPTION:A heroic female naval officer becomes involved with the outwar
   the heart of a dangerous conspiracy.\n\nhttps://www.themoviedb.org/tv/29
  4607
 URL:https://www.themoviedb.org/tv/294607
-CATEGORIES:Upcoming Series
+CATEGORIES:2026 Released Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

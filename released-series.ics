@@ -3927,4 +3927,18 @@ URL:https://www.themoviedb.org/tv/341774
 CATEGORIES:2026 Released Series
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:mw2evqzqnfqo@dracids-lists
+DTSTAMP:20261104T174933Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Trinity (Netflix)
+DESCRIPTION:A heroic female naval officer becomes involved with the outwar
+ dly charismatic Secretary of Defense\, only to discover that he may be at
+  the heart of a dangerous conspiracy.\n\nhttps://www.themoviedb.org/tv/29
+ 4607
+URL:https://www.themoviedb.org/tv/294607
+CATEGORIES:2026 Released Series
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
