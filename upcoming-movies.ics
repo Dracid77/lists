@@ -397,6 +397,22 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mx4vscsgjzzt@dracids-lists
+DTSTAMP:20261201T155802Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Felicidades AKA Crappy Birthday to You (Netflix)
+DESCRIPTION:A husband tries to salvage his marriage with a special birthda
+ y celebration for his wife. However\, what begins as a perfect evening so
+ on descends into chaos when the arrival of a psychic shatters the celebra
+ tory atmosphere and the guests become entangled in their deepest lies in 
+ a house that seems to have a life of its own.\n\nhttps://www.themoviedb.o
+ rg/movie/1619544
+URL:https://www.themoviedb.org/movie/1619544
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwf5207nptdp@dracids-lists
 DTSTAMP:20261113T153529Z
 DTSTART;VALUE=DATE:20261218
@@ -495,6 +511,21 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mwf5gwmpsvju@dracids-lists
+DTSTAMP:20261201T155106Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Ebenezer (VOD)
+DESCRIPTION:An elderly miser embarks on a supernatural journey after visit
+ s from the ghost of his former business partner and the Spirits of Christ
+ mas Past\, Present\, and Yet to Come force him to confront his past and f
+ ight for a second chance at happiness.\n\nhttps://www.themoviedb.org/movi
+ e/1567605
+URL:https://www.themoviedb.org/movie/1567605
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mx2cxzlc9egx@dracids-lists
 DTSTAMP:20261129T213500Z
 DTSTART;VALUE=DATE:20261229
@@ -504,21 +535,6 @@ DESCRIPTION:The most powerful man in the world embarks on a frantic missio
  n to prove he is humanity's savior before the disaster he's unleashed des
  troys everything.\n\nhttps://www.themoviedb.org/movie/1248832
 URL:https://www.themoviedb.org/movie/1248832
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mwf5gwmpsvju@dracids-lists
-DTSTAMP:20261113T154704Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Ebenezer (VOD)
-DESCRIPTION:An elderly miser embarks on a supernatural journey after visit
- s from the ghost of his former business partner and the Spirits of Christ
- mas Past\, Present\, and Yet to Come force him to confront his past and f
- ight for a second chance at happiness.\n\nhttps://www.themoviedb.org/movi
- e/1567605
-URL:https://www.themoviedb.org/movie/1567605
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -601,9 +617,8 @@ DTSTAMP:20261109T170221Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Take (Netflix)
-DESCRIPTION:An unconventional heist movie about three people locked in a d
- eadly game of cons and double crosses.\n\nhttps://www.themoviedb.org/movi
- e/701244
+DESCRIPTION:A bank guard\, a teller and a master thief play a deadly game 
+ of cons and double-crosses.\n\nhttps://www.themoviedb.org/movie/701244
 URL:https://www.themoviedb.org/movie/701244
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
@@ -635,6 +650,19 @@ DESCRIPTION:After a devastating 1980 plane crash claims America's Olympic
  ng and training new fighters for glory at the 1984 Games.\n\nhttps://www.
  themoviedb.org/movie/1481160
 URL:https://www.themoviedb.org/movie/1481160
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mx4v3o3simft@dracids-lists
+DTSTAMP:20261201T153851Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Voltron (Prime Video)
+DESCRIPTION:A live-action adaptation that stays true to the heart and the 
+ spirit of Voltron while introducing an entirely new generation of pilots.
+ \n\nhttps://www.themoviedb.org/movie/953295
+URL:https://www.themoviedb.org/movie/953295
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT

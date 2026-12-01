@@ -7,19 +7,6 @@ X-WR-CALNAME:Upcoming Series · Dracid's Lists
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mwuwts4r9sad@dracids-lists
-DTSTAMP:20261124T163017Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Careless (Channel 4)
-DESCRIPTION:Young Scottish backpacker Robbie lands a job in Sydney as a ca
- rer for music mogul Mike\, who has multiple sclerosis. But does Robbie ha
- ve sinister intentions?\n\nhttps://www.themoviedb.org/tv/343048
-URL:https://www.themoviedb.org/tv/343048
-CATEGORIES:Upcoming Series
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mt1m129j6aje@dracids-lists
 DTSTAMP:20260820T142245Z
 DTSTART;VALUE=DATE:20261202
@@ -44,6 +31,19 @@ DESCRIPTION:Inspector Caldas and his assistant Estévez are searching for
  fe hides secrets that will reveal the true nature of family relationships
   and local society.\n\nhttps://www.themoviedb.org/tv/322961
 URL:https://www.themoviedb.org/tv/322961
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mwuwts4r9sad@dracids-lists
+DTSTAMP:20261124T162927Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Careless (Channel 4)
+DESCRIPTION:Young Scottish backpacker Robbie lands a job in Sydney as a ca
+ rer for music mogul Mike\, who has multiple sclerosis. But does Robbie ha
+ ve sinister intentions?\n\nhttps://www.themoviedb.org/tv/343048
+URL:https://www.themoviedb.org/tv/343048
 CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
