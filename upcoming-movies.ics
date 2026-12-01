@@ -22,22 +22,6 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mwz7a2m7ln2o@dracids-lists
-DTSTAMP:20261127T163308Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:The Night Driver (VOD)
-DESCRIPTION:Traveling salesman is desperate to return home after surviving
-  a run-in with a psychotic killer\, only to be stalked relentlessly by hi
- m across the country and framed for several murders along the way. Kirk p
- lays Max\, a struggling single Mom bartender with a dark past who has a b
- rief encounter with the salesman which changes her life forever.\n\nhttps
- ://www.themoviedb.org/movie/1547905
-URL:https://www.themoviedb.org/movie/1547905
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mtfgwartbd4r@dracids-lists
 DTSTAMP:20260830T070751Z
 DTSTART;VALUE=DATE:20261202

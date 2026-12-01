@@ -61,11 +61,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/1547905-the-night-driver</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/movie/1137888-the-man-with-the-bag</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -492,6 +487,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/273240-off-campus-s2</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1547905-the-night-driver</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
