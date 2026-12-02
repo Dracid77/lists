@@ -37766,6 +37766,19 @@ CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mx6cdue9xu72@dracids-lists
+DTSTAMP:20261202T163025Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:World War II: Behind Enemy Lines (Netflix)
+DESCRIPTION:Follows the 101st Airborne's daring missions inside Nazi-occup
+ ied Europe\, from D-Day to VE-Day\, using colorized and previously unseen
+  archival footage.\n\nhttps://www.themoviedb.org/tv/343798
+URL:https://www.themoviedb.org/tv/343798
+CATEGORIES:2026 Released Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mu4a0it2phi8@dracids-lists
 DTSTAMP:20260916T154925Z
 DTSTART;VALUE=DATE:20261203
