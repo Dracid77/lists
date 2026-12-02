@@ -7,23 +7,6 @@ X-WR-CALNAME:Upcoming Movies · Dracid's Lists
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mwjkwoq34clw@dracids-lists
-DTSTAMP:20261116T181019Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Perfectly Imperfect (VOD)
-DESCRIPTION:Jake\, a by the numbers single dad\, sets off on a cruise with
-  his quirky family and his childhood friend Reuben. Onboard\, he unexpect
- edly crosses paths with Meg\, a woman he once had an awkward date with on
-  the mainland. As they get a second chance to connect\, Jake and Meg disc
- over that while neither of them is perfect\, they might actually be perfe
- ctly imperfect for each other.\n\nhttps://www.themoviedb.org/movie/133705
- 5
-URL:https://www.themoviedb.org/movie/1337055
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mvb3to8u3l1h@dracids-lists
 DTSTAMP:20261016T151013Z
 DTSTART;VALUE=DATE:20261204

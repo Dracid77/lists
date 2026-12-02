@@ -3956,6 +3956,33 @@ CATEGORIES:2026 Released Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mt5uo7t3st4c@dracids-lists
+DTSTAMP:20260823T133547Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Caldas: El último barco (Disney+)
+DESCRIPTION:Inspector Caldas and his assistant Estévez are searching for 
+ Mónica Andrade\, who went missing in Vigo. What appears to be a quiet li
+ fe hides secrets that will reveal the true nature of family relationships
+  and local society.\n\nhttps://www.themoviedb.org/tv/322961
+URL:https://www.themoviedb.org/tv/322961
+CATEGORIES:2026 Released Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mwuwts4r9sad@dracids-lists
+DTSTAMP:20261124T162927Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Careless (Channel 4)
+DESCRIPTION:Young Scottish backpacker Robbie lands a job in Sydney as a ca
+ rer for music mogul Mike\, who has multiple sclerosis. But does Robbie ha
+ ve sinister intentions?\n\nhttps://www.themoviedb.org/tv/343048
+URL:https://www.themoviedb.org/tv/343048
+CATEGORIES:2026 Released Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mx6cdue9xu72@dracids-lists
 DTSTAMP:20261202T163025Z
 DTSTART;VALUE=DATE:20261202
