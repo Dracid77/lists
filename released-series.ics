@@ -3941,4 +3941,18 @@ URL:https://www.themoviedb.org/tv/294607
 CATEGORIES:2026 Released Series
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:mt1m129j6aje@dracids-lists
+DTSTAMP:20260820T142245Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Bad Monkey S02 (Apple TV+)
+DESCRIPTION:A detective turned restaurant inspector in Southern Florida is
+  pulled into a world of greed and corruption after a tourist finds a seve
+ red arm while fishing. And yes\, there's a monkey.\n\nhttps://www.themovi
+ edb.org/tv/130853
+URL:https://www.themoviedb.org/tv/130853
+CATEGORIES:2026 Released Series
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

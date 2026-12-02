@@ -281,11 +281,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/tv/130853-bad-monkey-s2</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/tv/322961-caldas-el-ultimo-barco</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3677,6 +3672,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/1065661-chaperone</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/130853-bad-monkey-s2</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
