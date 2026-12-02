@@ -38506,6 +38506,20 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mx6alplprjjc@dracids-lists
+DTSTAMP:20261202T154033Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:The Caged (VOD)
+DESCRIPTION:A family is terrorised by a dark presence after they move into
+  a quaint cottage\, and discover it lies on the site of a medieval prison
+  which once housed women accused of witchcraft.\n\nhttps://www.themoviedb
+ .org/movie/1526383
+URL:https://www.themoviedb.org/movie/1526383
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mvqwa1xq135b@dracids-lists
 DTSTAMP:20261027T162319Z
 DTSTART;VALUE=DATE:20270106
@@ -38893,6 +38907,20 @@ DESCRIPTION:An unrivalled and highly elusive lone assassin\, the Jackal\,
  se across Europe\, leaving destruction in its wake.\n\nhttps://www.themov
  iedb.org/tv/222766
 URL:https://www.themoviedb.org/tv/222766
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mx6b47lfhiek@dracids-lists
+DTSTAMP:20261202T155456Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:The Studio S02 (Apple TV+)
+DESCRIPTION:Desperate for celebrity approval\, the newly appointed head of
+  a movie studio and his executive team at Continental Studios must juggle
+  corporate demands with creative ambitions as they try to keep movies ali
+ ve and relevant.\n\nhttps://www.themoviedb.org/tv/247767
+URL:https://www.themoviedb.org/tv/247767
 CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT

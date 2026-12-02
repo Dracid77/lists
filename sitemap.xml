@@ -231,6 +231,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/movie/1526383-the-caged</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/movie/1532610-ink</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -457,6 +462,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/222766-the-day-of-the-jackal-s2</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/247767-the-studio-s2</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

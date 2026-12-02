@@ -594,6 +594,20 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mx6b47lfhiek@dracids-lists
+DTSTAMP:20261202T155456Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:The Studio S02 (Apple TV+)
+DESCRIPTION:Desperate for celebrity approval\, the newly appointed head of
+  a movie studio and his executive team at Continental Studios must juggle
+  corporate demands with creative ambitions as they try to keep movies ali
+ ve and relevant.\n\nhttps://www.themoviedb.org/tv/247767
+URL:https://www.themoviedb.org/tv/247767
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwp89s9zu41j@dracids-lists
 DTSTAMP:20261120T170312Z
 DTSTART;VALUE=DATE:20270416
