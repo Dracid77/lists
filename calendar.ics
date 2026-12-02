@@ -37644,7 +37644,7 @@ DESCRIPTION:A detective turned restaurant inspector in Southern Florida is
  red arm while fishing. And yes\, there's a monkey.\n\nhttps://www.themovi
  edb.org/tv/130853
 URL:https://www.themoviedb.org/tv/130853
-CATEGORIES:2026 Released Series
+CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -37675,6 +37675,21 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mwrmh9r6vvkz@dracids-lists
+DTSTAMP:20261202T145633Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Christmas at the Kringles
+DESCRIPTION:After moving to a quiet suburban neighborhood\, the Seversons 
+ meet the Kringles\, a family that celebrates Christmas year-round. When M
+ ark\, the father\, discovers the Kringles' sinister yuletide intentions\,
+  he teams up with a badass Santa in a high-stakes\, action-packed fight t
+ o save his family.\n\nhttps://www.themoviedb.org/movie/939541
+URL:https://www.themoviedb.org/movie/939541
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mtfgwartbd4r@dracids-lists
 DTSTAMP:20260830T070751Z
 DTSTART;VALUE=DATE:20261202
@@ -37685,7 +37700,7 @@ DESCRIPTION:After making a romantic mistake of epic proportions\, an aimle
  to relive the same Christmas at her family’s cabin until she discovers 
  what truly makes her happy.\n\nhttps://www.themoviedb.org/movie/1588626
 URL:https://www.themoviedb.org/movie/1588626
-CATEGORIES:Upcoming Movies
+CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -37698,7 +37713,7 @@ DESCRIPTION:The intertwined lives of three men in three different eras\, t
  hree lives intimately linked by sexuality and desire\, pain\, and legacy.
  \n\nhttps://www.themoviedb.org/movie/1422041
 URL:https://www.themoviedb.org/movie/1422041
-CATEGORIES:Upcoming Movies
+CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -37730,7 +37745,7 @@ DESCRIPTION:After Santa’s magic bag is stolen\, he turns to his naughty
   greatest heist of his life to save Christmas.\n\nhttps://www.themoviedb.
  org/movie/1137888
 URL:https://www.themoviedb.org/movie/1137888
-CATEGORIES:Upcoming Movies
+CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
