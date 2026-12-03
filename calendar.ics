@@ -36373,11 +36373,10 @@ DTSTAMP:20261105T050924Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:Kyma\, l'onde mystérieuse
-DESCRIPTION:Tony\, adolescent solitaire passionné par les animaux\, voit 
- son existence bouleversée lorsqu’il rencontre dans son petit village u
- ne créature mystérieuse : la Kyma\, onde sonore vivante capable de bris
- er la matière. Tony l’apprivoise\, sans réaliser le danger qu’elle 
- représente.\n\nhttps://www.themoviedb.org/movie/1365362
+DESCRIPTION:The life of Tony is turned upside down when he meets a mysteri
+ ous creature in his small village: the Kyma\, a living sound wave capable
+  of breaking matter. Tony tames it\, without realizing the danger it repr
+ esents.\n\nhttps://www.themoviedb.org/movie/1365362
 URL:https://www.themoviedb.org/movie/1365362
 CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
@@ -37779,6 +37778,36 @@ CATEGORIES:2026 Released Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mx7rmnu66959@dracids-lists
+DTSTAMP:20261203T162457Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:The Pond
+DESCRIPTION:When a group of life-long friends take a floatplane to a remot
+ e lake house to celebrate their terminally ill friend\, they are horrifie
+ d when they discover she's become a vessel for a parasite that threatens 
+ to infect the entire group.\n\nhttps://www.themoviedb.org/movie/1814949
+URL:https://www.themoviedb.org/movie/1814949
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mw9igrwcuvb1@dracids-lists
+DTSTAMP:20261203T162915Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Unholy Night (Shudder)
+DESCRIPTION:The film centers on Gino\, whose traditional Italian family Ch
+ ristmas Eve celebration descends into chaos when his deceased grandmother
+  returns from the dead and embarks on a killing spree.  As more dead rela
+ tives begin appearing throughout the neighborhood\, Gino must find a way 
+ to eliminate the holiday revenants and make it through the family gatheri
+ ng alive.\n\nhttps://www.themoviedb.org/movie/1629109
+URL:https://www.themoviedb.org/movie/1629109
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mvh0ywtv2k5y@dracids-lists
 DTSTAMP:20261020T183656Z
 DTSTART;VALUE=DATE:20261203
@@ -37877,22 +37906,6 @@ DESCRIPTION:Lucy wakes every night at exactly 3:33am. Nothing in her life
  /tv/157061
 URL:https://www.themoviedb.org/tv/157061
 CATEGORIES:Upcoming Series
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mw9igrwcuvb1@dracids-lists
-DTSTAMP:20261109T170416Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Unholy Night (Shudder)
-DESCRIPTION:The film centers on Gino\, whose traditional Italian family Ch
- ristmas Eve celebration descends into chaos when his deceased grandmother
-  returns from the dead and embarks on a killing spree.  As more dead rela
- tives begin appearing throughout the neighborhood\, Gino must find a way 
- to eliminate the holiday revenants and make it through the family gatheri
- ng alive.\n\nhttps://www.themoviedb.org/movie/1629109
-URL:https://www.themoviedb.org/movie/1629109
-CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -38188,6 +38201,20 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mwbcxz400z4b@dracids-lists
+DTSTAMP:20261203T160151Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Paper Tiger (VOD)
+DESCRIPTION:Two brothers become entangled in a scheme that turns out to be
+  too good to be true. As they try to navigate their way through the dange
+ rous world of the Russian mafia\, family bonds begin to fray with life-al
+ tering consequences.\n\nhttps://www.themoviedb.org/movie/1381273
+URL:https://www.themoviedb.org/movie/1381273
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwf5fpgv6uvq@dracids-lists
 DTSTAMP:20261113T154608Z
 DTSTART;VALUE=DATE:20261215
@@ -38287,6 +38314,23 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mx7r0rncbj9h@dracids-lists
+DTSTAMP:20261203T160755Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:The Alice Paradox (VOD)
+DESCRIPTION:Alice travels through a wormhole\, and is transported into an 
+ alternate version of the recent past where she encounters different versi
+ ons of herself and her friend and lab partner\, Bob. Trapped in a world t
+ hat has diverged from ours during the Cold War\, and which prizes collect
+ ivism over individuality\, Alice is forced to confront her life choices\,
+  grappling with profound questions about identity\, fate\, and the search
+  for meaning.\n\nhttps://www.themoviedb.org/movie/1614487
+URL:https://www.themoviedb.org/movie/1614487
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwth3sx6iajm@dracids-lists
 DTSTAMP:20261123T162134Z
 DTSTART;VALUE=DATE:20261221
@@ -38323,20 +38367,6 @@ DESCRIPTION:A look into the life of American actor James Stewart\, whose i
  nspiring tale of valor\, purpose and faith will win over everyone.\n\nhtt
  ps://www.themoviedb.org/movie/1241478
 URL:https://www.themoviedb.org/movie/1241478
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mwbcxz400z4b@dracids-lists
-DTSTAMP:20261111T000513Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Paper Tiger (VOD)
-DESCRIPTION:Two brothers become entangled in a scheme that turns out to be
-  too good to be true. As they try to navigate their way through the dange
- rous world of the Russian mafia\, family bonds begin to fray with life-al
- tering consequences.\n\nhttps://www.themoviedb.org/movie/1381273
-URL:https://www.themoviedb.org/movie/1381273
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -38908,6 +38938,22 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mx7s3i4spyia@dracids-lists
+DTSTAMP:20261203T163803Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Ballard S02 (Prime Video)
+DESCRIPTION:Detective Renée Ballard plunges into a web of murder and corr
+ uption as she hunts a ruthless serial killer and uncovers a sinister poli
+ ce conspiracy that threatens everything she stands for. With her own demo
+ ns nipping at her heels\, Ballard must outwit both criminals and colleagu
+ es to bring long-overdue justice to the victims and their families.\n\nht
+ tps://www.themoviedb.org/tv/239826
+URL:https://www.themoviedb.org/tv/239826
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwp8ed5i7jkt@dracids-lists
 DTSTAMP:20261120T170646Z
 DTSTART;VALUE=DATE:20270301
@@ -38977,6 +39023,20 @@ DESCRIPTION:A live-action adaptation that stays true to the heart and the
  \n\nhttps://www.themoviedb.org/movie/953295
 URL:https://www.themoviedb.org/movie/953295
 CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mx7s528haa5z@dracids-lists
+DTSTAMP:20261203T163915Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:Silo S04 (Apple TV+)
+DESCRIPTION:In a ruined and toxic future\, thousands live in a giant silo 
+ deep underground. After its sheriff breaks a cardinal rule and residents 
+ die mysteriously\, engineer Juliette starts to uncover shocking secrets a
+ nd the truth about the silo.\n\nhttps://www.themoviedb.org/tv/125988
+URL:https://www.themoviedb.org/tv/125988
+CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

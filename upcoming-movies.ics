@@ -65,22 +65,6 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mw9igrwcuvb1@dracids-lists
-DTSTAMP:20261109T170416Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Unholy Night (Shudder)
-DESCRIPTION:The film centers on Gino\, whose traditional Italian family Ch
- ristmas Eve celebration descends into chaos when his deceased grandmother
-  returns from the dead and embarks on a killing spree.  As more dead rela
- tives begin appearing throughout the neighborhood\, Gino must find a way 
- to eliminate the holiday revenants and make it through the family gatheri
- ng alive.\n\nhttps://www.themoviedb.org/movie/1629109
-URL:https://www.themoviedb.org/movie/1629109
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mvl55khiuc8x@dracids-lists
 DTSTAMP:20261023T154510Z
 DTSTART;VALUE=DATE:20261207
@@ -297,6 +281,20 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mwbcxz400z4b@dracids-lists
+DTSTAMP:20261203T160151Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Paper Tiger (VOD)
+DESCRIPTION:Two brothers become entangled in a scheme that turns out to be
+  too good to be true. As they try to navigate their way through the dange
+ rous world of the Russian mafia\, family bonds begin to fray with life-al
+ tering consequences.\n\nhttps://www.themoviedb.org/movie/1381273
+URL:https://www.themoviedb.org/movie/1381273
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwf5fpgv6uvq@dracids-lists
 DTSTAMP:20261113T154608Z
 DTSTART;VALUE=DATE:20261215
@@ -369,6 +367,23 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mx7r0rncbj9h@dracids-lists
+DTSTAMP:20261203T160755Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:The Alice Paradox (VOD)
+DESCRIPTION:Alice travels through a wormhole\, and is transported into an 
+ alternate version of the recent past where she encounters different versi
+ ons of herself and her friend and lab partner\, Bob. Trapped in a world t
+ hat has diverged from ours during the Cold War\, and which prizes collect
+ ivism over individuality\, Alice is forced to confront her life choices\,
+  grappling with profound questions about identity\, fate\, and the search
+  for meaning.\n\nhttps://www.themoviedb.org/movie/1614487
+URL:https://www.themoviedb.org/movie/1614487
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwth3sx6iajm@dracids-lists
 DTSTAMP:20261123T162134Z
 DTSTART;VALUE=DATE:20261221
@@ -405,20 +420,6 @@ DESCRIPTION:A look into the life of American actor James Stewart\, whose i
  nspiring tale of valor\, purpose and faith will win over everyone.\n\nhtt
  ps://www.themoviedb.org/movie/1241478
 URL:https://www.themoviedb.org/movie/1241478
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mwbcxz400z4b@dracids-lists
-DTSTAMP:20261111T000513Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Paper Tiger (VOD)
-DESCRIPTION:Two brothers become entangled in a scheme that turns out to be
-  too good to be true. As they try to navigate their way through the dange
- rous world of the Russian mafia\, family bonds begin to fray with life-al
- tering consequences.\n\nhttps://www.themoviedb.org/movie/1381273
-URL:https://www.themoviedb.org/movie/1381273
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -520,6 +520,22 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mx7s3i4spyia@dracids-lists
+DTSTAMP:20261203T163803Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Ballard S02 (Prime Video)
+DESCRIPTION:Detective Renée Ballard plunges into a web of murder and corr
+ uption as she hunts a ruthless serial killer and uncovers a sinister poli
+ ce conspiracy that threatens everything she stands for. With her own demo
+ ns nipping at her heels\, Ballard must outwit both criminals and colleagu
+ es to bring long-overdue justice to the victims and their families.\n\nht
+ tps://www.themoviedb.org/tv/239826
+URL:https://www.themoviedb.org/tv/239826
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwp8ed5i7jkt@dracids-lists
 DTSTAMP:20261120T170646Z
 DTSTART;VALUE=DATE:20270301
@@ -575,6 +591,20 @@ DESCRIPTION:Hannah Wells tutors hockey captain Garrett Graham to win over
  riends Logan\, Dean\, Tucker\, and Allie navigate college life and love.\
  n\nhttps://www.themoviedb.org/tv/273240
 URL:https://www.themoviedb.org/tv/273240
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mx7s528haa5z@dracids-lists
+DTSTAMP:20261203T163915Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:Silo S04 (Apple TV+)
+DESCRIPTION:In a ruined and toxic future\, thousands live in a giant silo 
+ deep underground. After its sheriff breaks a cardinal rule and residents 
+ die mysteriously\, engineer Juliette starts to uncover shocking secrets a
+ nd the truth about the silo.\n\nhttps://www.themoviedb.org/tv/125988
+URL:https://www.themoviedb.org/tv/125988
 CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -8550,11 +8550,10 @@ DTSTAMP:20261105T050924Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
 SUMMARY:Kyma\, l'onde mystérieuse
-DESCRIPTION:Tony\, adolescent solitaire passionné par les animaux\, voit 
- son existence bouleversée lorsqu’il rencontre dans son petit village u
- ne créature mystérieuse : la Kyma\, onde sonore vivante capable de bris
- er la matière. Tony l’apprivoise\, sans réaliser le danger qu’elle 
- représente.\n\nhttps://www.themoviedb.org/movie/1365362
+DESCRIPTION:The life of Tony is turned upside down when he meets a mysteri
+ ous creature in his small village: the Kyma\, a living sound wave capable
+  of breaking matter. Tony tames it\, without realizing the danger it repr
+ esents.\n\nhttps://www.themoviedb.org/movie/1365362
 URL:https://www.themoviedb.org/movie/1365362
 CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
@@ -9480,6 +9479,36 @@ DESCRIPTION:After Santa’s magic bag is stolen\, he turns to his naughty
   greatest heist of his life to save Christmas.\n\nhttps://www.themoviedb.
  org/movie/1137888
 URL:https://www.themoviedb.org/movie/1137888
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mx7rmnu66959@dracids-lists
+DTSTAMP:20261203T162457Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:The Pond
+DESCRIPTION:When a group of life-long friends take a floatplane to a remot
+ e lake house to celebrate their terminally ill friend\, they are horrifie
+ d when they discover she's become a vessel for a parasite that threatens 
+ to infect the entire group.\n\nhttps://www.themoviedb.org/movie/1814949
+URL:https://www.themoviedb.org/movie/1814949
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mw9igrwcuvb1@dracids-lists
+DTSTAMP:20261203T162915Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Unholy Night (Shudder)
+DESCRIPTION:The film centers on Gino\, whose traditional Italian family Ch
+ ristmas Eve celebration descends into chaos when his deceased grandmother
+  returns from the dead and embarks on a killing spree.  As more dead rela
+ tives begin appearing throughout the neighborhood\, Gino must find a way 
+ to eliminate the holiday revenants and make it through the family gatheri
+ ng alive.\n\nhttps://www.themoviedb.org/movie/1629109
+URL:https://www.themoviedb.org/movie/1629109
 CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT

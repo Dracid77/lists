@@ -66,11 +66,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/1629109-unholy-night</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/movie/1086037-long-days-journey-into-night</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -136,6 +131,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/movie/1381273-paper-tiger</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/movie/1379486-victorian-psycho</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -146,12 +146,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/1620662-campioni</loc>
+    <loc>https://dracid77.github.io/lists/movie/1461490-hershey</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/1461490-hershey</loc>
+    <loc>https://dracid77.github.io/lists/movie/1620662-campioni</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -176,12 +176,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/1364546-the-canyon</loc>
+    <loc>https://dracid77.github.io/lists/movie/1614487-the-alice-paradox</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/1381273-paper-tiger</loc>
+    <loc>https://dracid77.github.io/lists/movie/1364546-the-canyon</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -436,6 +436,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/tv/239826-ballard-s2</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/tv/222766-the-day-of-the-jackal-s2</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -452,6 +457,21 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/273240-off-campus-s2</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/125988-silo-s4</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1629109-unholy-night</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1814949-the-pond</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
