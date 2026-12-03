@@ -7,21 +7,6 @@ X-WR-CALNAME:Upcoming Series · Dracid's Lists
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mw9jbazox8ka@dracids-lists
-DTSTAMP:20261109T172800Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Alice (HBO Max)
-DESCRIPTION:From Paris's Belle Époque to New-York and early Hollywood\, f
- ollow the remarkable journey of a visionary artist who defied conventions
-  and expectations as a filmmaker\, entrepreneur\, wife\, and mother. Her 
- loves\, her battles\, and her relentless pursuit of recognition unfold ag
- ainst the birth of modern cinema.\n\nhttps://www.themoviedb.org/tv/300398
-URL:https://www.themoviedb.org/tv/300398
-CATEGORIES:Upcoming Series
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mw0yftriwwlh@dracids-lists
 DTSTAMP:20261103T172130Z
 DTSTART;VALUE=DATE:20261204
