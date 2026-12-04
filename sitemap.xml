@@ -56,11 +56,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/1086037-long-days-journey-into-night</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/movie/1572423-games-we-play</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -452,6 +447,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/1337187-the-designer</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1086037-long-days-journey-into-night</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
