@@ -37852,20 +37852,6 @@ CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mwz7g74a5jq1@dracids-lists
-DTSTAMP:20261127T163754Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Games We Play (VOD)
-DESCRIPTION:Imogen accompanies her boyfriend Jack and his two childhood be
- st friends on a weekend getaway. There\, she must participate in a tourna
- ment of high-stakes games\, leading her to question her sanity and her sa
- fety.\n\nhttps://www.themoviedb.org/movie/1572423
-URL:https://www.themoviedb.org/movie/1572423
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mwv602j084sw@dracids-lists
 DTSTAMP:20261124T204617Z
 DTSTART;VALUE=DATE:20261204
@@ -37909,6 +37895,23 @@ CATEGORIES:2026 Released Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mvl55khiuc8x@dracids-lists
+DTSTAMP:20261204T231755Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Clayface
+DESCRIPTION:Matt Hagen's meteoric rise from Gotham street kid to Hollywood
+  leading man is tragically cut short when a local crime boss's actions le
+ ave him horribly disfigured. Abandoned by his team and with nothing left\
+ , Matt seeks out a cutting edge treatment that miraculously returns him t
+ o his former self… but also unexpectedly affects his grip on reality\, 
+ spiraling him down a destructive path of all-consuming revenge.\n\nhttps:
+ //www.themoviedb.org/movie/1400940
+URL:https://www.themoviedb.org/movie/1400940
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwmjw24n4d2j@dracids-lists
 DTSTAMP:20261118T200509Z
 DTSTART;VALUE=DATE:20261206
@@ -37922,23 +37925,6 @@ DESCRIPTION:A war veteran turned private detective operates out of a tiny
  the pseudonym Robert Galbraith.\n\nhttps://www.themoviedb.org/tv/72748
 URL:https://www.themoviedb.org/tv/72748
 CATEGORIES:Upcoming Series
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mvl55khiuc8x@dracids-lists
-DTSTAMP:20261023T154510Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Clayface (VOD)
-DESCRIPTION:Matt Hagen's meteoric rise from Gotham street kid to Hollywood
-  leading man is tragically cut short when a local crime boss's actions le
- ave him horribly disfigured. Abandoned by his team and with nothing left\
- , Matt seeks out a cutting edge treatment that miraculously returns him t
- o his former self… but also unexpectedly affects his grip on reality\, 
- spiraling him down a destructive path of all-consuming revenge.\n\nhttps:
- //www.themoviedb.org/movie/1400940
-URL:https://www.themoviedb.org/movie/1400940
-CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

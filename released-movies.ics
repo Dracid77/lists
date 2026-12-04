@@ -9556,4 +9556,21 @@ URL:https://www.themoviedb.org/movie/1337187
 CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:mvl55khiuc8x@dracids-lists
+DTSTAMP:20261204T231755Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Clayface
+DESCRIPTION:Matt Hagen's meteoric rise from Gotham street kid to Hollywood
+  leading man is tragically cut short when a local crime boss's actions le
+ ave him horribly disfigured. Abandoned by his team and with nothing left\
+ , Matt seeks out a cutting edge treatment that miraculously returns him t
+ o his former self… but also unexpectedly affects his grip on reality\, 
+ spiraling him down a destructive path of all-consuming revenge.\n\nhttps:
+ //www.themoviedb.org/movie/1400940
+URL:https://www.themoviedb.org/movie/1400940
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
