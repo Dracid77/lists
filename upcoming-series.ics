@@ -537,6 +537,21 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mx96xkrdeb8d@dracids-lists
+DTSTAMP:20261204T162107Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:Kennedy (Netflix)
+DESCRIPTION:Long before a Kennedy lived in the White House\, Joe Sr.\, his
+  wife Rose\, and their nine children begin to capture the attention of a 
+ nation in the 1930s. Follow the titular brood through the romances and ri
+ valries that molded them — and American culture's very DNA.\n\nhttps://
+ www.themoviedb.org/tv/311947
+URL:https://www.themoviedb.org/tv/311947
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwp89s9zu41j@dracids-lists
 DTSTAMP:20261120T170312Z
 DTSTART;VALUE=DATE:20270416
