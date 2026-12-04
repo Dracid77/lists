@@ -4041,4 +4041,18 @@ URL:https://www.themoviedb.org/tv/300398
 CATEGORIES:2026 Released Series
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:mw0yftriwwlh@dracids-lists
+DTSTAMP:20261103T172130Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:The Devil's Hour S03 (Prime Video)
+DESCRIPTION:Lucy wakes every night at exactly 3:33am. Nothing in her life 
+ has made sense for a long time. But the answers are out there\, somewhere
+ \, at the end of a trail of brutal murders.\n\nhttps://www.themoviedb.org
+ /tv/157061
+URL:https://www.themoviedb.org/tv/157061
+CATEGORIES:2026 Released Series
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

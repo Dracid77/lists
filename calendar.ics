@@ -37841,14 +37841,14 @@ UID:mvb3to8u3l1h@dracids-lists
 DTSTAMP:20261016T151013Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-SUMMARY:DreamQuil (VOD)
+SUMMARY:DreamQuil
 DESCRIPTION:In a near future where poor air quality forces people into vir
  tual lives\, a dissatisfied mother joins a digital wellness retreat\, onl
  y to return home and discover that a robotic replacement has taken her pl
  ace\, leading to a sinister mystery.\n\nhttps://www.themoviedb.org/movie/
  1125627
 URL:https://www.themoviedb.org/movie/1125627
-CATEGORIES:Upcoming Movies
+CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -37885,13 +37885,13 @@ UID:mw56bswzh0nm@dracids-lists
 DTSTAMP:20261106T161324Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-SUMMARY:The Designer (VOD)
+SUMMARY:The Designer
 DESCRIPTION:Gerry's need for an identity pushes her to join the massive mu
  lti-level marketing company\, Kismetta\, opening her up to a world of cha
  os that succumbs her to her own delusional reality.\n\nhttps://www.themov
  iedb.org/movie/1337187
 URL:https://www.themoviedb.org/movie/1337187
-CATEGORIES:Upcoming Movies
+CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -37905,7 +37905,7 @@ DESCRIPTION:Lucy wakes every night at exactly 3:33am. Nothing in her life
  \, at the end of a trail of brutal murders.\n\nhttps://www.themoviedb.org
  /tv/157061
 URL:https://www.themoviedb.org/tv/157061
-CATEGORIES:Upcoming Series
+CATEGORIES:2026 Released Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
