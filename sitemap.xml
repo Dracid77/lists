@@ -191,6 +191,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/movie/1562642-ghost-soldier</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/movie/1567605-ebenezer</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

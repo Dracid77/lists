@@ -38437,6 +38437,24 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxaf6w7n7s8p@dracids-lists
+DTSTAMP:20261205T130039Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Ghost Soldier (VOD)
+DESCRIPTION:Henry “Fitz” Fitzgerald has spent years living quietly off
+  the grid\, hiding from a past few people know anything about. But when a
+  powerful foreign corporation moves into his hometown to seize his neighb
+ ors’ land for a massive payday\, Fitz is forced to reveal who he really
+  is: a former Special Forces soldier and advanced weapons developer. Arme
+ d with experimental technology\, lethal combat skills\, and an unwavering
+  code of justice\, Fitz wages a one-man war against an enemy that never s
+ aw him coming.\n\nhttps://www.themoviedb.org/movie/1562642
+URL:https://www.themoviedb.org/movie/1562642
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwnuinxke01h@dracids-lists
 DTSTAMP:20261119T175026Z
 DTSTART;VALUE=DATE:20261227
