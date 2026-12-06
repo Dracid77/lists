@@ -37928,19 +37928,6 @@ CATEGORIES:2026 Released Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mwp84lcyodeh@dracids-lists
-DTSTAMP:20261120T165910Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Sunshine Girls (Netflix)
-DESCRIPTION:A sudden move from NYC to California lands go-getter Olivia at
-  Valley High\, where influencer Riley and horse-loving Taylor shake up he
- r freshman year.\n\nhttps://www.themoviedb.org/tv/331822
-URL:https://www.themoviedb.org/tv/331822
-CATEGORIES:Upcoming Series
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mw56o9gu4spf@dracids-lists
 DTSTAMP:20261106T162305Z
 DTSTART;VALUE=DATE:20261208
@@ -38214,6 +38201,19 @@ DESCRIPTION:Two brothers become entangled in a scheme that turns out to be
  tering consequences.\n\nhttps://www.themoviedb.org/movie/1381273
 URL:https://www.themoviedb.org/movie/1381273
 CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mwp84lcyodeh@dracids-lists
+DTSTAMP:20261206T224215Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Sunshine Girls (Netflix)
+DESCRIPTION:A sudden move from NYC to California lands go-getter Olivia at
+  Valley High\, where influencer Riley and horse-loving Taylor shake up he
+ r freshman year.\n\nhttps://www.themoviedb.org/tv/331822
+URL:https://www.themoviedb.org/tv/331822
+CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -38634,6 +38634,23 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxcf6xv4rg3f@dracids-lists
+DTSTAMP:20261206T223539Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Wild Horse Nine (VOD)
+DESCRIPTION:Shortly before the 1973 Chilean coup\, CIA agents Chris and Le
+ e are dispatched from Santiago to Easter Island by their bureau chief\, M
+ J. Amongst the Island's iconic statues\, and as the longtime partners wre
+ stle with their dark pasts and present conspiracies\, Chris's newfound bo
+ nd with a pair of rebellious students threatens to send everyone’s trip
+  to this remote paradise sideways.\n\nhttps://www.themoviedb.org/movie/89
+ 1621
+URL:https://www.themoviedb.org/movie/891621
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mvqwa1xq135b@dracids-lists
 DTSTAMP:20261027T162319Z
 DTSTART;VALUE=DATE:20270106
@@ -38932,6 +38949,23 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxcf9mv74m9x@dracids-lists
+DTSTAMP:20261206T223745Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:The Possession at Gladstone Manor (VOD)
+DESCRIPTION:Jamie Black investigates her mother's disappearance at Gladsto
+ ne Manor by taking the same job. After uncovering evidence that her mothe
+ r is not the only person missing\, Jamie finds herself trapped inside the
+  house\, where a mysterious nurse and sinister forces await. Her brothers
+  Rupert and Chris\, along with Chris' fiancee Sam\, must reach her before
+  the dark power inside the manor claims her too.\n\nhttps://www.themovied
+ b.org/movie/1293255
+URL:https://www.themoviedb.org/movie/1293255
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwrmrdva7i45@dracids-lists
 DTSTAMP:20261122T092438Z
 DTSTART;VALUE=DATE:20270207
@@ -39065,6 +39099,20 @@ DESCRIPTION:An unrivalled and highly elusive lone assassin\, the Jackal\,
  se across Europe\, leaving destruction in its wake.\n\nhttps://www.themov
  iedb.org/tv/222766
 URL:https://www.themoviedb.org/tv/222766
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mxcfdfx9bn4t@dracids-lists
+DTSTAMP:20261206T224042Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Vought Rising (Prime Video)
+DESCRIPTION:Explore the origins of America's Superheroes and the company b
+ ehind them. The best laid plans of the Vought corporation are threatened 
+ by a scrappy group of unlikely allies investigating a murder that holds t
+ he key to a vast conspiracy.\n\nhttps://www.themoviedb.org/tv/259878
+URL:https://www.themoviedb.org/tv/259878
 CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT

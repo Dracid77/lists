@@ -231,6 +231,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/movie/891621-wild-horse-nine</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/movie/1532610-ink</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -266,17 +271,17 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/movie/1293255-the-possession-at-gladstone-manor</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/movie/1481160-fight-for-84</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/953295-voltron</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dracid77.github.io/lists/tv/331822-sunshine-girls</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -292,6 +297,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/270596-the-murder-of-jonbenet-ramsey</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/331822-sunshine-girls</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -437,6 +447,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/222766-the-day-of-the-jackal-s2</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/259878-vought-rising</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

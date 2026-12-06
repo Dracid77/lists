@@ -7,19 +7,6 @@ X-WR-CALNAME:Upcoming Series · Dracid's Lists
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mwp84lcyodeh@dracids-lists
-DTSTAMP:20261120T165910Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Sunshine Girls (Netflix)
-DESCRIPTION:A sudden move from NYC to California lands go-getter Olivia at
-  Valley High\, where influencer Riley and horse-loving Taylor shake up he
- r freshman year.\n\nhttps://www.themoviedb.org/tv/331822
-URL:https://www.themoviedb.org/tv/331822
-CATEGORIES:Upcoming Series
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mtit1hsnfn9n@dracids-lists
 DTSTAMP:20260901T151107Z
 DTSTART;VALUE=DATE:20261209
@@ -63,6 +50,19 @@ DESCRIPTION:The series centers on one of the most infamous unsolved murder
  oning that followed the death of JonBenet Ramsey on Christmas night in 19
  96.\n\nhttps://www.themoviedb.org/tv/270596
 URL:https://www.themoviedb.org/tv/270596
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mwp84lcyodeh@dracids-lists
+DTSTAMP:20261206T224215Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Sunshine Girls (Netflix)
+DESCRIPTION:A sudden move from NYC to California lands go-getter Olivia at
+  Valley High\, where influencer Riley and horse-loving Taylor shake up he
+ r freshman year.\n\nhttps://www.themoviedb.org/tv/331822
+URL:https://www.themoviedb.org/tv/331822
 CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -503,6 +503,20 @@ DESCRIPTION:An unrivalled and highly elusive lone assassin\, the Jackal\,
  se across Europe\, leaving destruction in its wake.\n\nhttps://www.themov
  iedb.org/tv/222766
 URL:https://www.themoviedb.org/tv/222766
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mxcfdfx9bn4t@dracids-lists
+DTSTAMP:20261206T224042Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Vought Rising (Prime Video)
+DESCRIPTION:Explore the origins of America's Superheroes and the company b
+ ehind them. The best laid plans of the Vought corporation are threatened 
+ by a scrappy group of unlikely allies investigating a murder that holds t
+ he key to a vast conspiracy.\n\nhttps://www.themoviedb.org/tv/259878
+URL:https://www.themoviedb.org/tv/259878
 CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT

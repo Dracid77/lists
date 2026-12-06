@@ -535,6 +535,23 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxcf6xv4rg3f@dracids-lists
+DTSTAMP:20261206T223539Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Wild Horse Nine (VOD)
+DESCRIPTION:Shortly before the 1973 Chilean coup\, CIA agents Chris and Le
+ e are dispatched from Santiago to Easter Island by their bureau chief\, M
+ J. Amongst the Island's iconic statues\, and as the longtime partners wre
+ stle with their dark pasts and present conspiracies\, Chris's newfound bo
+ nd with a pair of rebellious students threatens to send everyone’s trip
+  to this remote paradise sideways.\n\nhttps://www.themoviedb.org/movie/89
+ 1621
+URL:https://www.themoviedb.org/movie/891621
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:msnf5v0ukae2@dracids-lists
 DTSTAMP:20260810T160145Z
 DTSTART;VALUE=DATE:20270108
@@ -630,6 +647,23 @@ DESCRIPTION:The concluding chapter of the three-part film series which sta
  nt to be together or should they part ways?\n\nhttps://www.themoviedb.org
  /movie/1477319
 URL:https://www.themoviedb.org/movie/1477319
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mxcf9mv74m9x@dracids-lists
+DTSTAMP:20261206T223745Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:The Possession at Gladstone Manor (VOD)
+DESCRIPTION:Jamie Black investigates her mother's disappearance at Gladsto
+ ne Manor by taking the same job. After uncovering evidence that her mothe
+ r is not the only person missing\, Jamie finds herself trapped inside the
+  house\, where a mysterious nurse and sinister forces await. Her brothers
+  Rupert and Chris\, along with Chris' fiancee Sam\, must reach her before
+  the dark power inside the manor claims her too.\n\nhttps://www.themovied
+ b.org/movie/1293255
+URL:https://www.themoviedb.org/movie/1293255
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
