@@ -66,11 +66,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/858035-klara-and-the-sun</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/movie/1711808-grin</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -281,6 +276,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/movie/1290379-road-house-2</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/movie/953295-voltron</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -406,6 +406,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/tv/344655-turn-of-fate</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/tv/291339-memory-of-a-killer-s2</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -477,6 +482,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/125988-silo-s4</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/858035-klara-and-the-sun</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

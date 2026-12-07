@@ -37813,10 +37813,11 @@ DTSTAMP:20261020T183656Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Westend Girl (Arte)
-DESCRIPTION:The story of Ronja\, a young woman about to begin her medical 
- studies\, is turned upside down when her parents are arrested and accused
-  of running the largest cocaine network in the region.\n\nhttps://www.the
- moviedb.org/tv/283437
+DESCRIPTION:Ronja who grew up in a sheltered environment in West Berlin\, 
+ sees her parents  suddenly arrested and accused of running the largest co
+ caine ring in the city. She has to get them out of prison\, learns secret
+ s from their parallel lives and sinks deep into the family business.\n\nh
+ ttps://www.themoviedb.org/tv/283437
 URL:https://www.themoviedb.org/tv/283437
 CATEGORIES:2026 Released Series
 TRANSP:TRANSPARENT
@@ -37928,6 +37929,22 @@ CATEGORIES:2026 Released Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mwjsxw3lpywa@dracids-lists
+DTSTAMP:20261207T154730Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Klara and the Sun
+DESCRIPTION:When Klara\, an Artificial Friend who wants nothing more than 
+ to find the perfect home\, meets Josie\, each immediately senses a kindre
+ d spirit in the other. Josie has a fraught relationship with her mother a
+ nd they've suffered great loss\, but Klara's innocent wonder and unwaveri
+ ng loyalty begin to heal the family and bring light to Josie's complicate
+ d world.\n\nhttps://www.themoviedb.org/movie/858035
+URL:https://www.themoviedb.org/movie/858035
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mw56o9gu4spf@dracids-lists
 DTSTAMP:20261106T162305Z
 DTSTART;VALUE=DATE:20261208
@@ -37971,22 +37988,6 @@ DESCRIPTION:A crew of social media-savvy bank robbers broadcasts their dar
   putting everything on the line for their most ambitious heist yet.\n\nht
  tps://www.themoviedb.org/movie/1437511
 URL:https://www.themoviedb.org/movie/1437511
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mwjsxw3lpywa@dracids-lists
-DTSTAMP:20261116T215512Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Klara and the Sun (VOD)
-DESCRIPTION:When Klara\, an Artificial Friend who wants nothing more than 
- to find the perfect home\, meets Josie\, each immediately senses a kindre
- d spirit in the other. Josie has a fraught relationship with her mother a
- nd they've suffered great loss\, but Klara's innocent wonder and unwaveri
- ng loyalty begin to heal the family and bring light to Josie's complicate
- d world.\n\nhttps://www.themoviedb.org/movie/858035
-URL:https://www.themoviedb.org/movie/858035
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -38934,6 +38935,19 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxdhxgibwzxo@dracids-lists
+DTSTAMP:20261207T164002Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Turn of Fate (Netflix)
+DESCRIPTION:After a man reports his wife's murder\, irrefutable recordings
+  turn against him. Can he prove his innocence despite not fully knowing h
+ is own past?\n\nhttps://www.themoviedb.org/tv/344655
+URL:https://www.themoviedb.org/tv/344655
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwdt32sj8q7u@dracids-lists
 DTSTAMP:20261112T171237Z
 DTSTART;VALUE=DATE:20270202
@@ -39143,6 +39157,20 @@ DESCRIPTION:Long before a Kennedy lived in the White House\, Joe Sr.\, his
  www.themoviedb.org/tv/311947
 URL:https://www.themoviedb.org/tv/311947
 CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mxdgon6gdi5p@dracids-lists
+DTSTAMP:20261207T160511Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Road House 2 (Prime Video)
+DESCRIPTION:When a former lover's desperate plea sends him across the glob
+ e to track down his former mentor — her father — Dalton is pulled int
+ o a lethal underground tournament where the only rule is survival.\n\nhtt
+ ps://www.themoviedb.org/movie/1290379
+URL:https://www.themoviedb.org/movie/1290379
+CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

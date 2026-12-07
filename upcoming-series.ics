@@ -369,6 +369,19 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxdhxgibwzxo@dracids-lists
+DTSTAMP:20261207T164002Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Turn of Fate (Netflix)
+DESCRIPTION:After a man reports his wife's murder\, irrefutable recordings
+  turn against him. Can he prove his innocence despite not fully knowing h
+ is own past?\n\nhttps://www.themoviedb.org/tv/344655
+URL:https://www.themoviedb.org/tv/344655
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwdt32sj8q7u@dracids-lists
 DTSTAMP:20261112T171237Z
 DTSTART;VALUE=DATE:20270202
