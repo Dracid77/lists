@@ -54,6 +54,21 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxew78ywwxa4@dracids-lists
+DTSTAMP:20261208T160719Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:The Last to Disappear (ITV)
+DESCRIPTION:A high-flying Dublin city boy is told his sister has accidenta
+ lly drowned at a luxury resort in Lapland. But he soon discovers that her
+  death was no accident and may in fact be the latest in a string of murde
+ red women. He makes it his mission to find her killer and bring them to j
+ ustice.\n\nhttps://www.themoviedb.org/tv/344984
+URL:https://www.themoviedb.org/tv/344984
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwp84lcyodeh@dracids-lists
 DTSTAMP:20261206T224215Z
 DTSTART;VALUE=DATE:20261215

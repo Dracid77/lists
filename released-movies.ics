@@ -9590,6 +9590,20 @@ CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mw56o9gu4spf@dracids-lists
+DTSTAMP:20261106T162305Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Drummer Boy
+DESCRIPTION:As America’s fight for independence begins\, a young drummer
+  boy\, an enslaved woman\, and a divided family search for freedom. Throu
+ gh battle and loss\, music carries hope in a deeply human story of faith 
+ and forgiveness.\n\nhttps://www.themoviedb.org/movie/1697911
+URL:https://www.themoviedb.org/movie/1697911
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwf5ew8yrfgi@dracids-lists
 DTSTAMP:20261113T154530Z
 DTSTART;VALUE=DATE:20261208

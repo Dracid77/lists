@@ -56,16 +56,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/1697911-drummer-boy</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dracid77.github.io/lists/movie/1711808-grin</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/movie/1625106-permafrost</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -152,11 +142,6 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/1692422-rain-catcher</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dracid77.github.io/lists/movie/1364546-the-canyon</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -297,6 +282,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/270596-the-murder-of-jonbenet-ramsey</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/344984-the-last-to-disappear</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -482,6 +472,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/125988-silo-s4</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1697911-drummer-boy</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

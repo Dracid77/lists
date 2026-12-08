@@ -37949,30 +37949,13 @@ UID:mw56o9gu4spf@dracids-lists
 DTSTAMP:20261106T162305Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:Drummer Boy (VOD)
+SUMMARY:Drummer Boy
 DESCRIPTION:As America’s fight for independence begins\, a young drummer
   boy\, an enslaved woman\, and a divided family search for freedom. Throu
  gh battle and loss\, music carries hope in a deeply human story of faith 
  and forgiveness.\n\nhttps://www.themoviedb.org/movie/1697911
 URL:https://www.themoviedb.org/movie/1697911
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mu73a5q1i80p@dracids-lists
-DTSTAMP:20261120T161623Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Grin (VOD)
-DESCRIPTION:While visiting her family\, Eva is introduced to her mother’
- s new partner\, Lucian. When the group play Lucian’s mysterious old boa
- rd game for the first time\, they begin to believe it has summoned a demo
- nic entity that punishes those who have committed terrible sins. After a 
- series of terrifying encounters\, the players begin going missing one by 
- one. Eva soon realizes the game is more deadly than she could ever have i
- magined.\n\nhttps://www.themoviedb.org/movie/1711808
-URL:https://www.themoviedb.org/movie/1711808
-CATEGORIES:Upcoming Movies
+CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -38128,6 +38111,21 @@ DESCRIPTION:In Finland\, sixteen-year-old emo teen Johanna dreams of a gli
  /www.themoviedb.org/movie/1015887
 URL:https://www.themoviedb.org/movie/1015887
 CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mxew78ywwxa4@dracids-lists
+DTSTAMP:20261208T160719Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:The Last to Disappear (ITV)
+DESCRIPTION:A high-flying Dublin city boy is told his sister has accidenta
+ lly drowned at a luxury resort in Lapland. But he soon discovers that her
+  death was no accident and may in fact be the latest in a string of murde
+ red women. He makes it his mission to find her killer and bring them to j
+ ustice.\n\nhttps://www.themoviedb.org/tv/344984
+URL:https://www.themoviedb.org/tv/344984
+CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -38349,20 +38347,6 @@ DESCRIPTION:Alice travels through a wormhole\, and is transported into an
   grappling with profound questions about identity\, fate\, and the search
   for meaning.\n\nhttps://www.themoviedb.org/movie/1614487
 URL:https://www.themoviedb.org/movie/1614487
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mwth3sx6iajm@dracids-lists
-DTSTAMP:20261123T162134Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:The Canyon (VOD (Sweden))
-DESCRIPTION:A woman\, struggling to find courage in her troubled life\, fi
- ghts for survival\, after a skydiving accident leaves her hanging from a 
- 1000-foot-high ledge in the Grand Canyon.\n\nhttps://www.themoviedb.org/m
- ovie/1364546
-URL:https://www.themoviedb.org/movie/1364546
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
