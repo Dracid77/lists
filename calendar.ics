@@ -38247,6 +38247,20 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxf7xxcjegbn@dracids-lists
+DTSTAMP:20261208T213600Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:You Can't Leave (VOD)
+DESCRIPTION:Searching for a missing friend\, a group enters a dark forest 
+ and discovers an abandoned cabin concealing an ancient evil. As night fal
+ ls\, they must survive the shadows and uncover the truth before it is too
+  late.\n\nhttps://www.themoviedb.org/movie/1760638
+URL:https://www.themoviedb.org/movie/1760638
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwjkm5e2znx6@dracids-lists
 DTSTAMP:20261116T180207Z
 DTSTART;VALUE=DATE:20261216
@@ -38816,6 +38830,19 @@ DESCRIPTION:Caught between a grotesque Christmas fantasy and her own child
  ntly interrupted by a psychopathic neighbor.\n\nhttps://www.themoviedb.or
  g/movie/1616344
 URL:https://www.themoviedb.org/movie/1616344
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mxf7uj892d3f@dracids-lists
+DTSTAMP:20261208T213321Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Painter (Hulu)
+DESCRIPTION:A young woman\, trained from a young age\, must employ every s
+ kill in her arsenal to rescue her father after he is kidnapped.\n\nhttps:
+ //www.themoviedb.org/movie/1378760
+URL:https://www.themoviedb.org/movie/1378760
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT

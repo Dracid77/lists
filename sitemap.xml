@@ -121,6 +121,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/movie/1760638-you-cant-leave</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/movie/1559982-give-me-some-sugah</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -237,6 +242,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/1616344-american-dollhouse</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1378760-painter</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
