@@ -61,11 +61,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/1437511-how-to-rob-a-bank</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/movie/1711808-grin</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -487,6 +482,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/125988-silo-s4</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1437511-how-to-rob-a-bank</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
