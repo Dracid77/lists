@@ -400,6 +400,19 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxgasp52kasd@dracids-lists
+DTSTAMP:20261209T154341Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Blockhead (VOD)
+DESCRIPTION:A failing and desperate novelist finds his muse in a drunk\, p
+ sychotic decorator who sends his life into chaos and murder - but\, just 
+ possibly\, genius.\n\nhttps://www.themoviedb.org/movie/1497128
+URL:https://www.themoviedb.org/movie/1497128
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mx2cxzlc9egx@dracids-lists
 DTSTAMP:20261129T213500Z
 DTSTART;VALUE=DATE:20261229
@@ -506,6 +519,22 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxgamomegq40@dracids-lists
+DTSTAMP:20261209T153900Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:You Deserve Each Other (Prime Video)
+DESCRIPTION:Naomi and Nick are a couple who are about to get married and l
+ ive happily ever after except for one thing: They’ve fallen completely 
+ out of love. With the wedding rapidly approaching and its pressure mounti
+ ng\, they both resolve to secretly push the other into calling off the we
+ dding using all means at their disposal — pranks\, sabotage and all-out
+  emotional warfare.\n\nhttps://www.themoviedb.org/movie/1506509
+URL:https://www.themoviedb.org/movie/1506509
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:msnf5v0ukae2@dracids-lists
 DTSTAMP:20260810T160145Z
 DTSTART;VALUE=DATE:20270108
@@ -558,6 +587,19 @@ DESCRIPTION:A young woman\, trained from a young age\, must employ every s
  kill in her arsenal to rescue her father after he is kidnapped.\n\nhttps:
  //www.themoviedb.org/movie/1378760
 URL:https://www.themoviedb.org/movie/1378760
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgawshcxnoj@dracids-lists
+DTSTAMP:20261209T154824Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Straight Shot (VOD)
+DESCRIPTION:A bodyguard past his prime fights through a skyscraper full of
+  mercenaries to save his ex-fiancée trapped in an experimental coffin.\n
+ \nhttps://www.themoviedb.org/movie/1542274
+URL:https://www.themoviedb.org/movie/1542274
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -628,6 +670,19 @@ DESCRIPTION:After their baby mysteriously disappears\, Marie and Paul’s
  ve in the woods\, she returns home with a baby that Paul suspects may not
   be their son.\n\nhttps://www.themoviedb.org/movie/1439881
 URL:https://www.themoviedb.org/movie/1439881
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mxgb0tpwy367@dracids-lists
+DTSTAMP:20261209T155000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Just Picture It (Netflix)
+DESCRIPTION:When photos from the future appear on a pre-med student's phon
+ e\, he and a carefree classmate get a preview of an unlikely romance neit
+ her saw coming.\n\nhttps://www.themoviedb.org/movie/1514370
+URL:https://www.themoviedb.org/movie/1514370
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT

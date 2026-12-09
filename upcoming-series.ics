@@ -216,6 +216,22 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxgbd9x40e2l@dracids-lists
+DTSTAMP:20261209T155941Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Poser (Netflix)
+DESCRIPTION:Centered on two estranged former best friends\, when one of th
+ em is given a chance to live the life she's long coveted\, and maybe get 
+ answers as to why they fell out years ago\, she finds herself in a psycho
+ logical game of revenge\, betrayal\, and heartbreak — ultimately alteri
+ ng their lives\, and the lives of those around them\, forever.\n\nhttps:/
+ /www.themoviedb.org/tv/310295
+URL:https://www.themoviedb.org/tv/310295
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mw3t7zj3wain@dracids-lists
 DTSTAMP:20261105T171844Z
 DTSTART;VALUE=DATE:20270108
