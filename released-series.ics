@@ -4072,4 +4072,19 @@ URL:https://www.themoviedb.org/tv/72748
 CATEGORIES:2026 Released Series
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:mtit1hsnfn9n@dracids-lists
+DTSTAMP:20260901T151107Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Maxton Hall – The World Between Us S03 (Prime Video)
+DESCRIPTION:When Ruby unwittingly witnesses an explosive secret at Maxton 
+ Hall private school\, the arrogant millionaire heir James Beaufort has to
+  deal with the quick-witted scholarship student for better or worse: He i
+ s determined to silence Ruby. Their passionate exchange of words unexpect
+ edly ignites a spark...\n\nhttps://www.themoviedb.org/tv/250670
+URL:https://www.themoviedb.org/tv/250670
+CATEGORIES:2026 Released Series
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

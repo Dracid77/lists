@@ -286,11 +286,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/tv/250670-maxton-hall-the-world-between-us-s3</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/tv/331480-who-the-hell-is-hamish</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3752,6 +3747,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/1065661-chaperone</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/250670-maxton-hall-the-world-between-us-s3</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
