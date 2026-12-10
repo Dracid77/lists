@@ -38503,6 +38503,37 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxhqgbnbhmxb@dracids-lists
+DTSTAMP:20261210T154943Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Eternal Return (VOD)
+DESCRIPTION:In this timeless romance\, Cass (Naomi Scott) is resigned to a
+  life without love until she meets Virgil (Kit Harington)\, a mapmaker wh
+ o charts courses to imaginary places. Their fantastical adventure through
+  London compels Cass to choose between the past she left behind and a fut
+ ure she never saw coming\n\nhttps://www.themoviedb.org/movie/1125822
+URL:https://www.themoviedb.org/movie/1125822
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mwwbjeyrnrhc@dracids-lists
+DTSTAMP:20261210T155000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Focker In-Law (VOD)
+DESCRIPTION:Henry\, son of Greg and Pam Focker\, aims to marry Olivia\, a 
+ strong-willed former hostage negotiator who appears to be his complete mi
+ smatch. To Greg's shock\, father-in-law Jack Byrnes takes a liking to Oli
+ via\, and her unprecedented rise into his Circle of Trust sparks chaos in
+  the family before Jack's 80th birthday party.\n\nhttps://www.themoviedb.
+ org/movie/1400336
+URL:https://www.themoviedb.org/movie/1400336
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mq2je8h892cg@dracids-lists
 DTSTAMP:20260606T155740Z
 DTSTART;VALUE=DATE:20261223
@@ -38620,22 +38651,6 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mwwbjeyrnrhc@dracids-lists
-DTSTAMP:20261125T160904Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Focker In-Law (VOD)
-DESCRIPTION:Henry\, son of Greg and Pam Focker\, aims to marry Olivia\, a 
- strong-willed former hostage negotiator who appears to be his complete mi
- smatch. To Greg's shock\, father-in-law Jack Byrnes takes a liking to Oli
- via\, and her unprecedented rise into his Circle of Trust sparks chaos in
-  the family before Jack's 80th birthday party.\n\nhttps://www.themoviedb.
- org/movie/1400336
-URL:https://www.themoviedb.org/movie/1400336
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mwp5ufe666cy@dracids-lists
 DTSTAMP:20261120T155516Z
 DTSTART;VALUE=DATE:20261229
@@ -38712,6 +38727,19 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxhra5a7z0o7@dracids-lists
+DTSTAMP:20261210T161255Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Unforgotten S07 (ITV)
+DESCRIPTION:London police detectives Cassie Stuart and Sunny Khan investig
+ ate historic cold cases involving missing persons\, murder and long-hidde
+ n secrets.\n\nhttps://www.themoviedb.org/tv/62505
+URL:https://www.themoviedb.org/tv/62505
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mx97t44b1a95@dracids-lists
 DTSTAMP:20261204T164538Z
 DTSTART;VALUE=DATE:20270105
@@ -38724,6 +38752,21 @@ DESCRIPTION:Three astronauts survive a violently destructive re-entry\, on
  ie/1198746
 URL:https://www.themoviedb.org/movie/1198746
 CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mxhqyvyrr07t@dracids-lists
+DTSTAMP:20261210T160409Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Committed (CBC)
+DESCRIPTION:Peter\, a recently divorced accountant\, falls head over heels
+  for Northern Irish woman Julie after a whirlwind weekend in Toronto. He 
+ crosses the Atlantic to declare his love\, only to find himself in an old
+ -fashion and eccentric village in rural Northern Ireland.\n\nhttps://www.
+ themoviedb.org/tv/327294
+URL:https://www.themoviedb.org/tv/327294
+CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -39111,6 +39154,20 @@ DESCRIPTION:After their baby mysteriously disappears\, Marie and Paul’s
  ve in the woods\, she returns home with a baby that Paul suspects may not
   be their son.\n\nhttps://www.themoviedb.org/movie/1439881
 URL:https://www.themoviedb.org/movie/1439881
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mxhqoqa1g5sb@dracids-lists
+DTSTAMP:20261210T155630Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Tender Loving Care (VOD)
+DESCRIPTION:Amy\, a government child protection worker\, moves back with h
+ er upbeat best friend Rosie\, a social services officer facing daily ange
+ r and resentment. Amy's aging parents worry about her happiness while dea
+ ling with their own crisis.\n\nhttps://www.themoviedb.org/movie/1370191
+URL:https://www.themoviedb.org/movie/1370191
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT

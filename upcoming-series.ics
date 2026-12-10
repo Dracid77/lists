@@ -153,6 +153,34 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxhra5a7z0o7@dracids-lists
+DTSTAMP:20261210T161255Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Unforgotten S07 (ITV)
+DESCRIPTION:London police detectives Cassie Stuart and Sunny Khan investig
+ ate historic cold cases involving missing persons\, murder and long-hidde
+ n secrets.\n\nhttps://www.themoviedb.org/tv/62505
+URL:https://www.themoviedb.org/tv/62505
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mxhqyvyrr07t@dracids-lists
+DTSTAMP:20261210T160409Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Committed (CBC)
+DESCRIPTION:Peter\, a recently divorced accountant\, falls head over heels
+  for Northern Irish woman Julie after a whirlwind weekend in Toronto. He 
+ crosses the Atlantic to declare his love\, only to find himself in an old
+ -fashion and eccentric village in rural Northern Ireland.\n\nhttps://www.
+ themoviedb.org/tv/327294
+URL:https://www.themoviedb.org/tv/327294
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mvqwa1xq135b@dracids-lists
 DTSTAMP:20261027T162319Z
 DTSTART;VALUE=DATE:20270106

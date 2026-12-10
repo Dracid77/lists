@@ -166,6 +166,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/movie/1400336-focker-in-law</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1125822-eternal-return</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/movie/1517753-split-rock</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -182,11 +192,6 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/1300968-the-hunger-games-sunrise-on-the-reaping</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dracid77.github.io/lists/movie/1400336-focker-in-law</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -276,6 +281,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/movie/1370191-tender-loving-care</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/movie/1514370-just-picture-it</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -347,6 +357,16 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/249037-the-twin</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/62505-unforgotten-s7</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/327294-committed</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
