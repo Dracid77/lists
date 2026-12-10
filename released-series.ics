@@ -4087,4 +4087,36 @@ URL:https://www.themoviedb.org/tv/250670
 CATEGORIES:2026 Released Series
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:mu5lqz627im5@dracids-lists
+DTSTAMP:20260917T140541Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:The Murder of JonBenét Ramsey (Netflix)
+DESCRIPTION:The series centers on one of the most infamous unsolved murder
+  cases in American history\, and the devastating personal and public reck
+ oning that followed the death of JonBenet Ramsey on Christmas night in 19
+ 96.\n\nhttps://www.themoviedb.org/tv/270596
+URL:https://www.themoviedb.org/tv/270596
+CATEGORIES:2026 Released Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mw57hddaedvm@dracids-lists
+DTSTAMP:20261209T045504Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Who the Hell Is Hamish? (Paramount+)
+DESCRIPTION:Inspired by an industrious fraudster\, and the group of victim
+ s who eventually decided they had had enough of him\, the charming and cu
+ ltured Hamish sets his sights on Bec\, a recently divorced single mother 
+ with three sons and access to a significant family trust. When Bec notice
+ s gaps in his story and some odd behaviour\, what starts as private uneas
+ e widens into something far larger: a pattern of deception spanning conti
+ nents and suspected of leaving more than $70 million in its wake.\n\nhttp
+ s://www.themoviedb.org/tv/331480
+URL:https://www.themoviedb.org/tv/331480
+CATEGORIES:2026 Released Series
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

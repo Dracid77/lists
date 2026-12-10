@@ -7,20 +7,6 @@ X-WR-CALNAME:Upcoming Movies · Dracid's Lists
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mwcaszptjnfg@dracids-lists
-DTSTAMP:20261111T155307Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Permafrost (Netflix)
-DESCRIPTION:Follows Marcus Tell and Ann Wilding\, the Swedish police's mos
- t unlikely duo\, forced to unite when their seemingly vastly different in
- vestigations lead to the same dramatic conclusion: an attack during Stock
- holm's Nobel Week.\n\nhttps://www.themoviedb.org/movie/1625106
-URL:https://www.themoviedb.org/movie/1625106
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mwz872m3qww6@dracids-lists
 DTSTAMP:20261127T165847Z
 DTSTART;VALUE=DATE:20261211

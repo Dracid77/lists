@@ -9699,6 +9699,20 @@ CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mwcaszptjnfg@dracids-lists
+DTSTAMP:20261111T155307Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Permafrost (Netflix)
+DESCRIPTION:Follows Marcus Tell and Ann Wilding\, the Swedish police's mos
+ t unlikely duo\, forced to unite when their seemingly vastly different in
+ vestigations lead to the same dramatic conclusion: an attack during Stock
+ holm's Nobel Week.\n\nhttps://www.themoviedb.org/movie/1625106
+URL:https://www.themoviedb.org/movie/1625106
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mxh3kzf89p5s@dracids-lists
 DTSTAMP:20261210T050930Z
 DTSTART;VALUE=DATE:20261210
