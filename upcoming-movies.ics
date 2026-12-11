@@ -7,36 +7,6 @@ X-WR-CALNAME:Upcoming Movies · Dracid's Lists
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mwz872m3qww6@dracids-lists
-DTSTAMP:20261127T165847Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:A Mother For An Hour (VOD)
-DESCRIPTION:A lonely young girl forms an unexpected bond with a woman who 
- agrees to pretend to be her mother for one hour. What begins as a simple 
- lie evolves into a powerful emotional journey about love\, identity\, and
-  sacrifice.\n\nhttps://www.themoviedb.org/movie/1770811
-URL:https://www.themoviedb.org/movie/1770811
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mx972ej4kirr@dracids-lists
-DTSTAMP:20261204T162452Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:As Good As Dead 2 (VOD)
-DESCRIPTION:After his Mexico assassins fail to eliminate DEA Agent Bryant 
- Powell (Michael Jai White)\, Sonny Kilbane (Tom Berenger) is put on the h
- it list by his deep state former partners. Bryant must now break his form
- er enemy out of prison and get him to safety\, so he can testify\, with a
- ssassins hot on their tails both north and south of the border.\n\nhttps:
- //www.themoviedb.org/movie/1824565
-URL:https://www.themoviedb.org/movie/1824565
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mwwbr27waph2@dracids-lists
 DTSTAMP:20261125T161500Z
 DTSTART;VALUE=DATE:20261215
@@ -517,6 +487,19 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mx97w4b18j5k@dracids-lists
+DTSTAMP:20261211T163105Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:The Fox (VOD)
+DESCRIPTION:An affable foxhunter encounters a talking Fox who offers him a
+ n opportunity to transform his fiancée into the perfect woman.\n\nhttps:
+ //www.themoviedb.org/movie/1045968
+URL:https://www.themoviedb.org/movie/1045968
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwxqsytjohxp@dracids-lists
 DTSTAMP:20261126T160410Z
 DTSTART;VALUE=DATE:20270115
@@ -580,19 +563,6 @@ SUMMARY:The Take (Netflix)
 DESCRIPTION:A bank guard\, a teller and a master thief play a deadly game 
  of cons and double-crosses.\n\nhttps://www.themoviedb.org/movie/701244
 URL:https://www.themoviedb.org/movie/701244
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mx97w4b18j5k@dracids-lists
-DTSTAMP:20261204T164758Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-SUMMARY:The Fox (VOD)
-DESCRIPTION:An affable foxhunter encounters a talking Fox who offers him a
- n opportunity to transform his fiancée into the perfect woman.\n\nhttps:
- //www.themoviedb.org/movie/1045968
-URL:https://www.themoviedb.org/movie/1045968
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT

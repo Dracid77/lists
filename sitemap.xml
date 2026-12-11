@@ -56,16 +56,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/1770811-a-mother-for-an-hour</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dracid77.github.io/lists/movie/1824565-as-good-as-dead-2</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/movie/1241052-mouse</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -226,6 +216,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/movie/1045968-the-fox</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/movie/1761856-tempete</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -247,11 +242,6 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/1542274-straight-shot</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dracid77.github.io/lists/movie/1045968-the-fox</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -366,6 +356,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/tv/279603-patience-s3</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/tv/310295-poser</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -451,12 +446,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/tv/303506-echoes-of-a-killer</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/tv/289730-the-age-of-innocence</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/156933-presumed-innocent-s2</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/224372-a-knight-of-the-seven-kingdoms-s2</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
