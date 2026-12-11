@@ -37,54 +37,6 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mt1uy9d2v4hp@dracids-lists
-DTSTAMP:20260820T183230Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Bad Day (Netflix)
-DESCRIPTION:A single mom fights to keep one little promise to her daughter
-  on the absolute worst day of her life.\n\nhttps://www.themoviedb.org/mov
- ie/1515392
-URL:https://www.themoviedb.org/movie/1515392
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mvc5cnhm1oc1@dracids-lists
-DTSTAMP:20261017T084045Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:En nombre de otro AKA Proxies (Netflix)
-DESCRIPTION:The story kicks off on Christmas Eve morning when a man unexpe
- ctedly walks into a police station and confesses to a double or triple ho
- micide. The mystery deepens around why he chose to turn himself in at tha
- t exact moment\, leading investigators down a rabbit hole that connects h
- is confession to an unrelated\, seemingly impossible-to-solve closed case
- \n\nhttps://www.themoviedb.org/movie/1623160
-URL:https://www.themoviedb.org/movie/1623160
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mwq8p6n7l83c@dracids-lists
-DTSTAMP:20261121T100257Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Punaista Lunta AKA Red Snow (Shudder)
-DESCRIPTION:In Finland\, sixteen-year-old emo teen Johanna dreams of a gli
- ttering Twilight vampire prince. What she gets instead is Martti — a ba
- lding\, beer-bellied 49-year-old bloodsucker who slips into a Santa suit 
- to gain entry to homes and devour entire families. When Johanna crosses p
- aths with Martti on Christmas Eve\, she thinks her dark fairy tale has co
- me true. But instead of eternal romance\, she finds herself trapped in a 
- bloody and horrific nightmare of aging masculine toxicity\, family trauma
- \, and festive slaughter. By morning\, the snow will turn red.\n\nhttps:/
- /www.themoviedb.org/movie/1015887
-URL:https://www.themoviedb.org/movie/1015887
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mwwbr27waph2@dracids-lists
 DTSTAMP:20261125T161500Z
 DTSTART;VALUE=DATE:20261215
