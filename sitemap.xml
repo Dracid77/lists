@@ -286,11 +286,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/tv/344984-the-last-to-disappear</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/tv/331822-sunshine-girls</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3812,6 +3807,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/1065661-chaperone</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/344984-the-last-to-disappear</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
