@@ -38840,6 +38840,20 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxozpc66iazc@dracids-lists
+DTSTAMP:20261215T174304Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Senza volto AKA Faceless (Netflix)
+DESCRIPTION:Gabriele Costa was an undercover agent. Today it is a homeless
+  person destroyed by a past that he cannot bury\, the one that has led hi
+ m to lose everything. He lives invisible\, watching his daughter Laura fr
+ om afar.\n\nhttps://www.themoviedb.org/movie/1620665
+URL:https://www.themoviedb.org/movie/1620665
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:muh3z0i7fqhg@dracids-lists
 DTSTAMP:20260925T152117Z
 DTSTART;VALUE=DATE:20270106
