@@ -536,6 +536,19 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxoz9ztopa9y@dracids-lists
+DTSTAMP:20261215T173108Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Bola (Apple TV+)
+DESCRIPTION:A couple reconnect with an old school acquaintance – apparen
+ tly randomly – and offer to take him in.\n\nhttps://www.themoviedb.org/
+ movie/1545083
+URL:https://www.themoviedb.org/movie/1545083
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mxdgon6gdi5p@dracids-lists
 DTSTAMP:20261207T160511Z
 DTSTART;VALUE=DATE:20270331
