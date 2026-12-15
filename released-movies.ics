@@ -9777,6 +9777,37 @@ CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mwwbr27waph2@dracids-lists
+DTSTAMP:20261125T161500Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Campioni AKA The Champs (Netflix)
+DESCRIPTION:A stubborn and hotheaded minor league basketball coach is forc
+ ed to train a Special Olympics team when he is sentenced to community ser
+ vice.\n\nhttps://www.themoviedb.org/movie/1620662
+URL:https://www.themoviedb.org/movie/1620662
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mwxqm20aj3lq@dracids-lists
+DTSTAMP:20261126T155847Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Hershey (VOD)
+DESCRIPTION:Based on the life of Milton Hershey\, founder of the iconic He
+ rshey chocolate company. Milton's grit and determination to conquer the w
+ orld of candy-making propel him from bankruptcy to monumental success\, a
+ nd the love of his life\, Kitty\, helps him build a legacy sweeter than a
+ ny candy bar. But when Kitty falls ill\, Milton’s wild optimism teeters
+  on the edge of destruction\, and she sparks an even bolder dream: to lea
+ ve their fortune in the hands of America’s children in need.\n\nhttps:/
+ /www.themoviedb.org/movie/1461490
+URL:https://www.themoviedb.org/movie/1461490
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwp5tll5xvr3@dracids-lists
 DTSTAMP:20261120T155438Z
 DTSTART;VALUE=DATE:20261215
@@ -9788,6 +9819,20 @@ DESCRIPTION:The electrifying true story about an unknown actor with an uns
  thing on himself\, holding the line on playing the lead against seemingly
   impossible odds.\n\nhttps://www.themoviedb.org/movie/1286656
 URL:https://www.themoviedb.org/movie/1286656
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mw56t48gzydp@dracids-lists
+DTSTAMP:20261106T162651Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Mouse (VOD)
+DESCRIPTION:When her closest friendship is suddenly disrupted the summer b
+ efore senior year\, a teenager struggles to find her footing and develops
+  an unexpected\, complicated bond with her best friend’s mother.\n\nhtt
+ ps://www.themoviedb.org/movie/1241052
+URL:https://www.themoviedb.org/movie/1241052
 CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT

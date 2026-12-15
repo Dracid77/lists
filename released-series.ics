@@ -4134,4 +4134,17 @@ URL:https://www.themoviedb.org/tv/344984
 CATEGORIES:2026 Released Series
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:mwp84lcyodeh@dracids-lists
+DTSTAMP:20261206T224215Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Sunshine Girls (Netflix)
+DESCRIPTION:A sudden move from NYC to California lands go-getter Olivia at
+  Valley High\, where influencer Riley and horse-loving Taylor shake up he
+ r freshman year.\n\nhttps://www.themoviedb.org/tv/331822
+URL:https://www.themoviedb.org/tv/331822
+CATEGORIES:2026 Released Series
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
