@@ -52,20 +52,6 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mxf7xxcjegbn@dracids-lists
-DTSTAMP:20261208T213600Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:You Can't Leave (VOD)
-DESCRIPTION:Searching for a missing friend\, a group enters a dark forest 
- and discovers an abandoned cabin concealing an ancient evil. As night fal
- ls\, they must survive the shadows and uncover the truth before it is too
-  late.\n\nhttps://www.themoviedb.org/movie/1760638
-URL:https://www.themoviedb.org/movie/1760638
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mwjkm5e2znx6@dracids-lists
 DTSTAMP:20261116T180207Z
 DTSTART;VALUE=DATE:20261216
