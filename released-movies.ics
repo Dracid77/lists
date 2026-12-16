@@ -9911,4 +9911,17 @@ URL:https://www.themoviedb.org/movie/1760638
 CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:mwjkm5e2znx6@dracids-lists
+DTSTAMP:20261116T180207Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Give Me Some Sugah (Netflix)
+DESCRIPTION:A Chicago bakery owner is stunned by a miraculous discovery th
+ at challenges her to reclaim lost time\, heal old wounds\, and find purpo
+ se in the unexpected.\n\nhttps://www.themoviedb.org/movie/1559982
+URL:https://www.themoviedb.org/movie/1559982
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

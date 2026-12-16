@@ -56,11 +56,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/1559982-give-me-some-sugah</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/movie/1393964-after-the-silence</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -462,6 +457,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/125988-silo-s4</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1559982-give-me-some-sugah</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
