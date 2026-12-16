@@ -34,6 +34,20 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxqeb1is9wnb@dracids-lists
+DTSTAMP:20261216T171937Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:The Secret Diary of Adrian Mole Aged 13¾ (BBC One)
+DESCRIPTION:It’s New Year’s Day 1981 and teenage Adrian Mole starts hi
+ s uniquely funny diary about family life and being a teenager before the 
+ advent of mobile phones and social media.\n\nhttps://www.themoviedb.org/t
+ v/331137
+URL:https://www.themoviedb.org/tv/331137
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mq2i4rrze6f4@dracids-lists
 DTSTAMP:20260606T152218Z
 DTSTART;VALUE=DATE:20261225
@@ -121,6 +135,20 @@ DESCRIPTION:Suffocating in a loveless marriage to Adam\, Nicola’s life t
   other\, they both know they’re living on borrowed time.\n\nhttps://www
  .themoviedb.org/tv/249037
 URL:https://www.themoviedb.org/tv/249037
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mxqefob0zcy5@dracids-lists
+DTSTAMP:20261216T172313Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Fristelsen AKA Side Effects (TV2 (Denmark))
+DESCRIPTION:When a deadly new drug triggers a string of deaths across Denm
+ ark\, lead investigator Nora Søby finds herself in a desperate race agai
+ nst time to stop the drug from flooding the streets - and tempting her ow
+ n daughter.\n\nhttps://www.themoviedb.org/tv/345724
+URL:https://www.themoviedb.org/tv/345724
 CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -357,6 +385,19 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxqfhqmzadpu@dracids-lists
+DTSTAMP:20261216T175249Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Blood Coast S03 (Netflix)
+DESCRIPTION:As a vicious drug dealer tries to overtake Marseille\, a rogue
+  police captain and his daredevil team welcome a new recruit with an agen
+ da of her own.\n\nhttps://www.themoviedb.org/tv/216985
+URL:https://www.themoviedb.org/tv/216985
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwdt92kw8n9i@dracids-lists
 DTSTAMP:20261112T171717Z
 DTSTART;VALUE=DATE:20270127
@@ -396,6 +437,21 @@ DESCRIPTION:Angelo Doyle lives two totally separate lives — fearsome NYC
  ase he already lost his older brother to.\n\nhttps://www.themoviedb.org/t
  v/291339
 URL:https://www.themoviedb.org/tv/291339
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mxqe020cqk6o@dracids-lists
+DTSTAMP:20261216T171105Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:The Sticks (Netflix)
+DESCRIPTION:After tragedy shakes a small town\, Harper Sullivan takes over
+  the high school hockey team her late husband left behind. For a brotherh
+ ood of young players\, the season brings first love\, fractured loyalties
+ \, and bitter rivalries that will test the bonds holding them together.\n
+ \nhttps://www.themoviedb.org/tv/310456
+URL:https://www.themoviedb.org/tv/310456
 CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
