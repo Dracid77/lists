@@ -7,19 +7,6 @@ X-WR-CALNAME:Upcoming Series · Dracid's Lists
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mvzhn7x8mqwq@dracids-lists
-DTSTAMP:20261102T164335Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Unaccustomed Earth (Netflix)
-DESCRIPTION:When a health crisis forces a devoted mother and her family to
-  return to the US\, she confronts buried desires that upend her Indian Am
- erican community.\n\nhttps://www.themoviedb.org/tv/289729
-URL:https://www.themoviedb.org/tv/289729
-CATEGORIES:Upcoming Series
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mv9vww99mcvi@dracids-lists
 DTSTAMP:20261015T184101Z
 DTSTART;VALUE=DATE:20261218
