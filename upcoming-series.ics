@@ -654,6 +654,20 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxrv8err3quk@dracids-lists
+DTSTAMP:20261217T180114Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Paradise S03 (Hulu)
+DESCRIPTION:The tranquility in a serene\, wealthy community inhabited by s
+ ome of the world's most prominent individuals explodes when a shocking mu
+ rder occurs and a high stakes investigation unfolds.\n\nhttps://www.themo
+ viedb.org/tv/245927
+URL:https://www.themoviedb.org/tv/245927
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mw57kki927he@dracids-lists
 DTSTAMP:20261106T164812Z
 DTSTART;VALUE=DATE:20270428

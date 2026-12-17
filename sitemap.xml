@@ -211,6 +211,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/movie/1625783-relentless</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/movie/1439881-imposters</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -232,6 +237,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/1481160-fight-for-84</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1322768-a-safe-distance</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -462,6 +472,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/291368-wild-things</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/245927-paradise-s3</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

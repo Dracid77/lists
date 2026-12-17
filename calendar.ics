@@ -39177,6 +39177,20 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxruqqkqqru0@dracids-lists
+DTSTAMP:20261217T174729Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Relentless (VOD)
+DESCRIPTION:A former soldier is forced back to the brutal underground aren
+ a\, fighting vicious opponents and time itself. Driven by the need to sec
+ ure his family's future\, he faces a world where each blow could be his l
+ ast.\n\nhttps://www.themoviedb.org/movie/1625783
+URL:https://www.themoviedb.org/movie/1625783
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwtip5w0l7rc@dracids-lists
 DTSTAMP:20261123T170611Z
 DTSTART;VALUE=DATE:20270122
@@ -39410,6 +39424,20 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxrutv1zennv@dracids-lists
+DTSTAMP:20261217T174955Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:A Safe Distance (VOD)
+DESCRIPTION:After a woman is abandoned by her boyfriend in the forest\, sh
+ e befriends a couple and gradually realizes they are a pair of notorious 
+ bank robbers on the run from the law.\n\nhttps://www.themoviedb.org/movie
+ /1322768
+URL:https://www.themoviedb.org/movie/1322768
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwxr84szvxbu@dracids-lists
 DTSTAMP:20261126T161557Z
 DTSTART;VALUE=DATE:20270219
@@ -39568,6 +39596,20 @@ DESCRIPTION:Magic. Money. Massive tigers. Siegfried & Roy are world-famous
  ic mystery. Inspired by a true story.\n\nhttps://www.themoviedb.org/tv/29
  1368
 URL:https://www.themoviedb.org/tv/291368
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mxrv8err3quk@dracids-lists
+DTSTAMP:20261217T180114Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:Paradise S03 (Hulu)
+DESCRIPTION:The tranquility in a serene\, wealthy community inhabited by s
+ ome of the world's most prominent individuals explodes when a shocking mu
+ rder occurs and a high stakes investigation unfolds.\n\nhttps://www.themo
+ viedb.org/tv/245927
+URL:https://www.themoviedb.org/tv/245927
 CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
