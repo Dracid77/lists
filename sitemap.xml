@@ -56,16 +56,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/1393964-after-the-silence</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dracid77.github.io/lists/movie/1619544-felicidades</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/movie/1614487-the-alice-paradox</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -216,11 +206,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/1370191-tender-loving-care</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/movie/1514370-just-picture-it</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -252,11 +237,6 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/953295-voltron</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dracid77.github.io/lists/tv/296244-frisco-king</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -482,6 +462,21 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/125988-silo-s4</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1370191-tender-loving-care</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1393964-after-the-silence</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1619544-felicidades</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3847,6 +3842,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/1065661-chaperone</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/296244-frisco-king</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

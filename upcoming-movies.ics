@@ -7,36 +7,6 @@ X-WR-CALNAME:Upcoming Movies · Dracid's Lists
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mw1ne992tz0r@dracids-lists
-DTSTAMP:20261104T050007Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:After the Silence (VOD)
-DESCRIPTION:When his sister vanishes without a trace\, a former true-crime
-  podcaster returns to rural New England and finds himself locked in a dan
- gerous game with a powerful man and drawn to a grieving widow who may be 
- his only ally.\n\nhttps://www.themoviedb.org/movie/1393964
-URL:https://www.themoviedb.org/movie/1393964
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mx4vscsgjzzt@dracids-lists
-DTSTAMP:20261201T155802Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Felicidades AKA Crappy Birthday to You (Netflix)
-DESCRIPTION:A husband tries to salvage his marriage with a special birthda
- y celebration for his wife. However\, what begins as a perfect evening so
- on descends into chaos when the arrival of a psychic shatters the celebra
- tory atmosphere and the guests become entangled in their deepest lies in 
- a house that seems to have a life of its own.\n\nhttps://www.themoviedb.o
- rg/movie/1619544
-URL:https://www.themoviedb.org/movie/1619544
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mx97p5g029ns@dracids-lists
 DTSTAMP:20261204T164233Z
 DTSTART;VALUE=DATE:20261218
@@ -474,20 +444,6 @@ DESCRIPTION:After their baby mysteriously disappears\, Marie and Paul’s
  ve in the woods\, she returns home with a baby that Paul suspects may not
   be their son.\n\nhttps://www.themoviedb.org/movie/1439881
 URL:https://www.themoviedb.org/movie/1439881
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mxhqoqa1g5sb@dracids-lists
-DTSTAMP:20261210T155630Z
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
-SUMMARY:Tender Loving Care (VOD)
-DESCRIPTION:Amy\, a government child protection worker\, moves back with h
- er upbeat best friend Rosie\, a social services officer facing daily ange
- r and resentment. Amy's aging parents worry about her happiness while dea
- ling with their own crisis.\n\nhttps://www.themoviedb.org/movie/1370191
-URL:https://www.themoviedb.org/movie/1370191
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT

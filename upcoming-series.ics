@@ -7,20 +7,6 @@ X-WR-CALNAME:Upcoming Series · Dracid's Lists
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mv9vww99mcvi@dracids-lists
-DTSTAMP:20261015T184101Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Frisco King (Paramount+)
-DESCRIPTION:After declining an assignment to kill Dwight Manfredi on behal
- f of New York mobsters\, hitman Russell Lee Washington Jr. sets out to st
- art a new life – and enterprise – in Frisco\, Texas.\n\nhttps://www.t
- hemoviedb.org/tv/296244
-URL:https://www.themoviedb.org/tv/296244
-CATEGORIES:Upcoming Series
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mxqeb1is9wnb@dracids-lists
 DTSTAMP:20261216T171937Z
 DTSTART;VALUE=DATE:20261222
