@@ -9924,4 +9924,19 @@ URL:https://www.themoviedb.org/movie/1559982
 CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:mwf5207nptdp@dracids-lists
+DTSTAMP:20261113T153529Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Killing Castro
+DESCRIPTION:In 1960\, Fidel Castro comes to America to speak at the UN. He
+  is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. U
+ nsure of his intentions\, the FBI\, CIA and the Mafia\, all attempt to el
+ iminate him by any means necessary.\n\nhttps://www.themoviedb.org/movie/1
+ 213643
+URL:https://www.themoviedb.org/movie/1213643
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
