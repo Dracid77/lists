@@ -201,6 +201,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/movie/1370191-tender-loving-care</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/movie/1439881-imposters</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -462,11 +467,6 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/125988-silo-s4</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dracid77.github.io/lists/movie/1370191-tender-loving-care</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

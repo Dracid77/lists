@@ -38446,20 +38446,6 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mxhqoqa1g5sb@dracids-lists
-DTSTAMP:20261218T160442Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Tender Loving Care
-DESCRIPTION:Amy\, a government child protection worker\, moves back with h
- er upbeat best friend Rosie\, a social services officer facing daily ange
- r and resentment. Amy's aging parents worry about her happiness while dea
- ling with their own crisis.\n\nhttps://www.themoviedb.org/movie/1370191
-URL:https://www.themoviedb.org/movie/1370191
-CATEGORIES:2026 Released Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mx7r0rncbj9h@dracids-lists
 DTSTAMP:20261203T160755Z
 DTSTART;VALUE=DATE:20261218
@@ -39242,6 +39228,20 @@ DESCRIPTION:After their baby mysteriously disappears\, Marie and Paul’s
  ve in the woods\, she returns home with a baby that Paul suspects may not
   be their son.\n\nhttps://www.themoviedb.org/movie/1439881
 URL:https://www.themoviedb.org/movie/1439881
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mxhqoqa1g5sb@dracids-lists
+DTSTAMP:20261210T155616Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Tender Loving Care (VOD)
+DESCRIPTION:Amy\, a government child protection worker\, moves back with h
+ er upbeat best friend Rosie\, a social services officer facing daily ange
+ r and resentment. Amy's aging parents worry about her happiness while dea
+ ling with their own crisis.\n\nhttps://www.themoviedb.org/movie/1370191
+URL:https://www.themoviedb.org/movie/1370191
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
