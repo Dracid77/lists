@@ -344,6 +344,20 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxt9a8fg8gp1@dracids-lists
+DTSTAMP:20261218T172220Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Las reglas del boxeador (Disney+)
+DESCRIPTION:Harry enters the world of underground boxing in search of answ
+ ers following his brother’s death\, and there he meets Abby\, with whom
+  he finds instant attraction\, wounds from the past\, and plenty of adren
+ aline.\n\nhttps://www.themoviedb.org/tv/339319
+URL:https://www.themoviedb.org/tv/339319
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwtip5w0l7rc@dracids-lists
 DTSTAMP:20261123T170611Z
 DTSTART;VALUE=DATE:20270122

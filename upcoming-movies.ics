@@ -475,6 +475,24 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxt8qewy3f4p@dracids-lists
+DTSTAMP:20261218T170655Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Dune: Part Three (VOD)
+DESCRIPTION:Nearly two decades after he seized control of the Imperium\, P
+ aul Atreides is now a ruthless Emperor\, and must face the consequences o
+ f his reign as old allies return\, terrifying new threats emerge\, and be
+ trayal lurks in every shadow. Haunted by visions of Imperial collapse and
+  the reappearance of his long-lost love\, Paul is drawn into a sweeping c
+ onspiracy\, with Chani at the heart of its unfolding mystery. As enemies 
+ close in\, Paul must confront the true cost of power and the fate of thos
+ e he loves the most.\n\nhttps://www.themoviedb.org/movie/1170608
+URL:https://www.themoviedb.org/movie/1170608
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mxcf9mv74m9x@dracids-lists
 DTSTAMP:20261206T223745Z
 DTSTART;VALUE=DATE:20270202
@@ -488,6 +506,19 @@ DESCRIPTION:Jamie Black investigates her mother's disappearance at Gladsto
   the dark power inside the manor claims her too.\n\nhttps://www.themovied
  b.org/movie/1293255
 URL:https://www.themoviedb.org/movie/1293255
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mxt8uiv3co0n@dracids-lists
+DTSTAMP:20261218T171007Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Saturn Return (Netflix)
+DESCRIPTION:A Chicago love story follows two college sweethearts over a de
+ cade as they navigate the complexities of adulthood and fate tests their 
+ youthful dreams.\n\nhttps://www.themoviedb.org/movie/1541996
+URL:https://www.themoviedb.org/movie/1541996
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -516,6 +547,29 @@ DESCRIPTION:After a devastating 1980 plane crash claims America's Olympic
  ng and training new fighters for glory at the 1984 Games.\n\nhttps://www.
  themoviedb.org/movie/1481160
 URL:https://www.themoviedb.org/movie/1481160
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mxt8nmtdrs3h@dracids-lists
+DTSTAMP:20261218T170445Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Blame It on Rome (Prime Video)
+DESCRIPTION:Billie\, an ambitious New York art executive\, travels to Rome
+  to purchase a valuable painting. When her fiancé confesses he’s in lo
+ ve with another woman\, a distraught Billie loses control\, botches the d
+ eal\, and ends up losing her job. Instead of returning home\, she decides
+  to stay in Rome – determined\, for once\, to simply enjoy life. Betwee
+ n aperitivos\, reckless adventures\, and a string of dates\, Billie learn
+ s to live in the moment… until she discovers she’s pregnant. Not know
+ ing who the father is\, she hires private investigator Tommaso to help he
+ r solve the paternity mystery. As they navigate Rome together\, their ini
+ tial friction gives way to an unexpected attraction which turns into an e
+ motional journey that forces both Billie and Tommaso to face their fears 
+ – and open up to the possibility of new love.\n\nhttps://www.themoviedb
+ .org/movie/1584525
+URL:https://www.themoviedb.org/movie/1584525
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
