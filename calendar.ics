@@ -38444,6 +38444,20 @@ CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxu61hz5e62q@dracids-lists
+DTSTAMP:20261219T083920Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:La Gradiva
+DESCRIPTION:Amid the ancient ruins of Pompeii\, a group of French teenager
+ s on a class trip to Naples grapple with anxiety and exhilaration ahead o
+ f their high school graduation.\n\nhttps://www.themoviedb.org/movie/11547
+ 30
+URL:https://www.themoviedb.org/movie/1154730
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mx97p5g029ns@dracids-lists
 DTSTAMP:20261219T075808Z
 DTSTART;VALUE=DATE:20261219
