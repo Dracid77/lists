@@ -9986,4 +9986,23 @@ URL:https://www.themoviedb.org/movie/1614487
 CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:mx97p5g029ns@dracids-lists
+DTSTAMP:20261219T075808Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Rain Catcher (VOD)
+DESCRIPTION:In rainy\, nocturnal London\, photographer Miles obsessively c
+ aptures unforgiving\, morbid portraits of oblivious strangers. When not s
+ elling them\, he shares them online as 'Rain Catcher'. But soon he notice
+ s something unsettling: a mysterious woman watching him and photographing
+  him—turning the lens back on Miles. As her gaze closes in\, his world 
+ fractures—his work is sabotaged\, his name defamed\, his loved ones end
+ angered. Consumed by paranoia\, he spirals into a dark\, delirious obsess
+ ion to uncover the truth behind her motives. Based on the 2018 short film
+  of the same name.\n\nhttps://www.themoviedb.org/movie/1692422
+URL:https://www.themoviedb.org/movie/1692422
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
