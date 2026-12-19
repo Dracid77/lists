@@ -38477,6 +38477,20 @@ CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxu6vtlydr23@dracids-lists
+DTSTAMP:20261219T090254Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:The Devil Whispered My Name
+DESCRIPTION:A decade after a tragic ancestral ritual claimed her best frie
+ nd's life\, a young woman returns to her Argentinian mountain hometown\, 
+ only to find the malevolent forces she thought she'd left behind are stil
+ l hunting her.\n\nhttps://www.themoviedb.org/movie/1525109
+URL:https://www.themoviedb.org/movie/1525109
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwrmls5m4y3r@dracids-lists
 DTSTAMP:20261122T091959Z
 DTSTART;VALUE=DATE:20261222
