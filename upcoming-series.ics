@@ -50,20 +50,6 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mv8fzjm05p81@dracids-lists
-DTSTAMP:20261014T182724Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Mayfair Witches S03 (AMC)
-DESCRIPTION:An intuitive young neurosurgeon discovers that she is the unli
- kely heir to a family of witches. As she grapples with her newfound power
- s\, she must contend with a sinister presence that has haunted her family
-  for generations.\n\nhttps://www.themoviedb.org/tv/207863
-URL:https://www.themoviedb.org/tv/207863
-CATEGORIES:Upcoming Series
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mw3tf0q0eux5@dracids-lists
 DTSTAMP:20261105T172413Z
 DTSTART;VALUE=DATE:20261231

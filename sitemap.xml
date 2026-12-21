@@ -266,11 +266,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/tv/207863-mayfair-witches-s3</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/tv/210178-black-snow-s3</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3872,6 +3867,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/1065661-chaperone</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/207863-mayfair-witches-s3</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
