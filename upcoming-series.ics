@@ -176,6 +176,21 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mxxja6hk1f2s@dracids-lists
+DTSTAMP:20261221T171318Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Portraits of Delusion (Hulu)
+DESCRIPTION:In 1935 Gyeongseong\, a painter is commissioned to paint a por
+ trait of a captivating woman. As time passes\, her true identity and a se
+ ries of mysterious events are uncovered\, and the painter finds himself c
+ ompletely entranced by his subject.\n\nhttps://www.themoviedb.org/tv/2483
+ 34
+URL:https://www.themoviedb.org/tv/248334
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:muh3z0i7fqhg@dracids-lists
 DTSTAMP:20260925T152117Z
 DTSTART;VALUE=DATE:20270106
@@ -234,6 +249,24 @@ DESCRIPTION:Follow 26-year-old Harry Bosch during his earliest days as a r
  ape his future as the detective who lives by the code\, "Everybody counts
   or nobody counts."\n\nhttps://www.themoviedb.org/tv/303124
 URL:https://www.themoviedb.org/tv/303124
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mxxjtfp9yfq9@dracids-lists
+DTSTAMP:20261221T172817Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Maya (Channel4)
+DESCRIPTION:Leaving their lives in London behind\, Anna and her teenage da
+ ughter Maya must take on new identities and relocate to a small rural tow
+ n. As they try to adjust to their new reality\, the trauma of their past 
+ continues to haunt them and the sinister presence of two hitmen leaves a 
+ trail of unease as they search for the missing mother and daughter. As th
+ e walls close in on them it becomes clear that the dangerous figure from 
+ their past is still a looming threat.\n\nhttps://www.themoviedb.org/tv/32
+ 6977
+URL:https://www.themoviedb.org/tv/326977
 CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT

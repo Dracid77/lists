@@ -311,6 +311,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/tv/248334-portraits-of-delusion</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/tv/310295-poser</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -322,6 +327,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/303124-bosch-start-of-watch</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/326977-maya</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
