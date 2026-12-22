@@ -10033,4 +10033,30 @@ URL:https://www.themoviedb.org/movie/1525109
 CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:mwrmls5m4y3r@dracids-lists
+DTSTAMP:20261122T091959Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Club Kid
+DESCRIPTION:A hard-partying New York City club promoter sees his whirlwind
+  lifestyle upended by the arrival of the 10-year-old son he never knew he
+  had.\n\nhttps://www.themoviedb.org/movie/1585239
+URL:https://www.themoviedb.org/movie/1585239
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mwxqhzoiklkt@dracids-lists
+DTSTAMP:20261126T155538Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Jimmy
+DESCRIPTION:A look into the life of American actor James Stewart\, whose i
+ nspiring tale of valor\, purpose and faith will win over everyone.\n\nhtt
+ ps://www.themoviedb.org/movie/1241478
+URL:https://www.themoviedb.org/movie/1241478
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
