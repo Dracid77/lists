@@ -10059,4 +10059,23 @@ URL:https://www.themoviedb.org/movie/1241478
 CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:mxy8locxqp1y@dracids-lists
+DTSTAMP:20261222T050205Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:The Vile
+DESCRIPTION:Amani\, a devoted wife and mother whose seemingly stable famil
+ y life is shattered when her husband returns home with a second wife\, Za
+ hra\, who is pregnant with his first son. Determined to remain in the hom
+ e and protect her daughter Noor\, Amani fights to preserve her place with
+ in the family as increasingly disturbing events begin to take hold. As th
+ e line between psychological torment and supernatural threat starts to bl
+ ur\, Amani becomes convinced that Zahra is hiding something sinister — 
+ and her search for the truth threatens to consume her.\n\nhttps://www.the
+ moviedb.org/movie/1500908
+URL:https://www.themoviedb.org/movie/1500908
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
