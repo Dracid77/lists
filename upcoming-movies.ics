@@ -7,37 +7,6 @@ X-WR-CALNAME:Upcoming Movies · Dracid's Lists
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mxhqgbnbhmxb@dracids-lists
-DTSTAMP:20261210T154943Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Eternal Return (VOD)
-DESCRIPTION:In this timeless romance\, Cass (Naomi Scott) is resigned to a
-  life without love until she meets Virgil (Kit Harington)\, a mapmaker wh
- o charts courses to imaginary places. Their fantastical adventure through
-  London compels Cass to choose between the past she left behind and a fut
- ure she never saw coming\n\nhttps://www.themoviedb.org/movie/1125822
-URL:https://www.themoviedb.org/movie/1125822
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mwwbjeyrnrhc@dracids-lists
-DTSTAMP:20261210T155000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:Focker In-Law (VOD)
-DESCRIPTION:Henry\, son of Greg and Pam Focker\, aims to marry Olivia\, a 
- strong-willed former hostage negotiator who appears to be his complete mi
- smatch. To Greg's shock\, father-in-law Jack Byrnes takes a liking to Oli
- via\, and her unprecedented rise into his Circle of Trust sparks chaos in
-  the family before Jack's 80th birthday party.\n\nhttps://www.themoviedb.
- org/movie/1400336
-URL:https://www.themoviedb.org/movie/1400336
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mq2je8h892cg@dracids-lists
 DTSTAMP:20260606T155740Z
 DTSTART;VALUE=DATE:20261223
@@ -98,21 +67,6 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mwf5gwmpsvju@dracids-lists
-DTSTAMP:20261201T155106Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Ebenezer (VOD)
-DESCRIPTION:An elderly miser embarks on a supernatural journey after visit
- s from the ghost of his former business partner and the Spirits of Christ
- mas Past\, Present\, and Yet to Come force him to confront his past and f
- ight for a second chance at happiness.\n\nhttps://www.themoviedb.org/movi
- e/1567605
-URL:https://www.themoviedb.org/movie/1567605
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mwp5ufe666cy@dracids-lists
 DTSTAMP:20261212T082732Z
 DTSTART;VALUE=DATE:20261228
@@ -136,6 +90,37 @@ DESCRIPTION:A failing and desperate novelist finds his muse in a drunk\, p
  sychotic decorator who sends his life into chaos and murder - but\, just 
  possibly\, genius.\n\nhttps://www.themoviedb.org/movie/1497128
 URL:https://www.themoviedb.org/movie/1497128
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mwf5gwmpsvju@dracids-lists
+DTSTAMP:20261113T154704Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Ebenezer (VOD)
+DESCRIPTION:An elderly miser embarks on a supernatural journey after visit
+ s from the ghost of his former business partner and the Spirits of Christ
+ mas Past\, Present\, and Yet to Come force him to confront his past and f
+ ight for a second chance at happiness.\n\nhttps://www.themoviedb.org/movi
+ e/1567605
+URL:https://www.themoviedb.org/movie/1567605
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mwwbjeyrnrhc@dracids-lists
+DTSTAMP:20261125T160904Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Focker In-Law (VOD)
+DESCRIPTION:Henry\, son of Greg and Pam Focker\, aims to marry Olivia\, a 
+ strong-willed former hostage negotiator who appears to be his complete mi
+ smatch. To Greg's shock\, father-in-law Jack Byrnes takes a liking to Oli
+ via\, and her unprecedented rise into his Circle of Trust sparks chaos in
+  the family before Jack's 80th birthday party.\n\nhttps://www.themoviedb.
+ org/movie/1400336
+URL:https://www.themoviedb.org/movie/1400336
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -444,6 +429,20 @@ DESCRIPTION:Jamie Black investigates her mother's disappearance at Gladsto
   the dark power inside the manor claims her too.\n\nhttps://www.themovied
  b.org/movie/1293255
 URL:https://www.themoviedb.org/movie/1293255
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mxyyu6wak8zz@dracids-lists
+DTSTAMP:20261222T171632Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Play Dead (Netflix)
+DESCRIPTION:After a deadly ambush wipes out his unit in the final days of 
+ World War II\, a shell-shocked Allied soldier must survive the night by p
+ retending to be dead while surrounded by an enemy battalion of Nazis.\n\n
+ https://www.themoviedb.org/movie/1432846
+URL:https://www.themoviedb.org/movie/1432846
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT

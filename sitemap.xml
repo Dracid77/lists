@@ -61,16 +61,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/1400336-focker-in-law</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dracid77.github.io/lists/movie/1125822-eternal-return</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/movie/1517753-split-rock</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -86,12 +76,17 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/movie/1248832-digger</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/movie/1567605-ebenezer</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/1248832-digger</loc>
+    <loc>https://dracid77.github.io/lists/movie/1400336-focker-in-law</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -202,6 +197,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/1170608-dune-part-three</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1432846-play-dead</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
