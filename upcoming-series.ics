@@ -7,20 +7,6 @@ X-WR-CALNAME:Upcoming Series · Dracid's Lists
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mxqeb1is9wnb@dracids-lists
-DTSTAMP:20261216T171937Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:The Secret Diary of Adrian Mole Aged 13¾ (BBC One)
-DESCRIPTION:It’s New Year’s Day 1981 and teenage Adrian Mole starts hi
- s uniquely funny diary about family life and being a teenager before the 
- advent of mobile phones and social media.\n\nhttps://www.themoviedb.org/t
- v/331137
-URL:https://www.themoviedb.org/tv/331137
-CATEGORIES:Upcoming Series
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mq2i4rrze6f4@dracids-lists
 DTSTAMP:20260606T152218Z
 DTSTART;VALUE=DATE:20261225

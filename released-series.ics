@@ -4188,4 +4188,18 @@ URL:https://www.themoviedb.org/tv/207863
 CATEGORIES:2026 Released Series
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:mxqeb1is9wnb@dracids-lists
+DTSTAMP:20261223T115806Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:The Secret Diary of Adrian Mole Aged 13¾ (BBC One)
+DESCRIPTION:It’s New Year’s Day 1981 and teenage Adrian Mole starts hi
+ s uniquely funny diary about family life and being a teenager before the 
+ advent of mobile phones and social media.\n\nhttps://www.themoviedb.org/t
+ v/331137
+URL:https://www.themoviedb.org/tv/331137
+CATEGORIES:2026 Released Series
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -38531,20 +38531,6 @@ CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mxqeb1is9wnb@dracids-lists
-DTSTAMP:20261216T171937Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:The Secret Diary of Adrian Mole Aged 13¾ (BBC One)
-DESCRIPTION:It’s New Year’s Day 1981 and teenage Adrian Mole starts hi
- s uniquely funny diary about family life and being a teenager before the 
- advent of mobile phones and social media.\n\nhttps://www.themoviedb.org/t
- v/331137
-URL:https://www.themoviedb.org/tv/331137
-CATEGORIES:Upcoming Series
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mxy8locxqp1y@dracids-lists
 DTSTAMP:20261222T050205Z
 DTSTART;VALUE=DATE:20261222
@@ -38577,6 +38563,20 @@ DESCRIPTION:Eight years after the events of Once Upon a Time in... Hollywo
  db.org/movie/1457866
 URL:https://www.themoviedb.org/movie/1457866
 CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mxqeb1is9wnb@dracids-lists
+DTSTAMP:20261223T115806Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:The Secret Diary of Adrian Mole Aged 13¾ (BBC One)
+DESCRIPTION:It’s New Year’s Day 1981 and teenage Adrian Mole starts hi
+ s uniquely funny diary about family life and being a teenager before the 
+ advent of mobile phones and social media.\n\nhttps://www.themoviedb.org/t
+ v/331137
+URL:https://www.themoviedb.org/tv/331137
+CATEGORIES:2026 Released Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

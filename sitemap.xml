@@ -236,11 +236,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/tv/331137-the-secret-diary-of-adrian-mole-aged-13</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/tv/224377-harry-potter</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3882,6 +3877,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/1065661-chaperone</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/331137-the-secret-diary-of-adrian-mole-aged-13</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
