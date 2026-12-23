@@ -7,22 +7,6 @@ X-WR-CALNAME:Upcoming Movies · Dracid's Lists
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mq2je8h892cg@dracids-lists
-DTSTAMP:20260606T155740Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:The Adventures of Cliff Booth (Netflix)
-DESCRIPTION:Eight years after the events of Once Upon a Time in... Hollywo
- od\, Cliff Booth returns to a changing Los Angeles. Now working as a fixe
- r in the shadows of the Hollywood studio system\, Cliff finds himself ent
- angled in a dangerous web of secrets\, crimes and betrayals that will tes
- t everything he knows about loyalty and survival.\n\nhttps://www.themovie
- db.org/movie/1457866
-URL:https://www.themoviedb.org/movie/1457866
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mvc5j4hbawp2@dracids-lists
 DTSTAMP:20261017T084546Z
 DTSTART;VALUE=DATE:20261225

@@ -56,11 +56,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/1457866-the-adventures-of-cliff-booth</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/movie/1517753-split-rock</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -472,6 +467,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/125988-silo-s4</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1457866-the-adventures-of-cliff-booth</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
