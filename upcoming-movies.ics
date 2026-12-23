@@ -216,6 +216,20 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:my0gy338ivjf@dracids-lists
+DTSTAMP:20261223T183123Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Dead of Night (VOD)
+DESCRIPTION:A small town is terrorized by a series of brutal murders\, as 
+ a determined sheriff\, his daughter\, and a desperate mayor race to uncov
+ er the truth behind the killings before the town descends into chaos.\n\n
+ https://www.themoviedb.org/movie/1505424
+URL:https://www.themoviedb.org/movie/1505424
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mx97ti9f35c8@dracids-lists
 DTSTAMP:20261204T164556Z
 DTSTART;VALUE=DATE:20270112
