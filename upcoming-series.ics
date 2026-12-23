@@ -629,6 +629,22 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:my08o8ei5n7h@dracids-lists
+DTSTAMP:20261223T143937Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Count My Lies (Hulu)
+DESCRIPTION:When compulsive liar Sloane Caraway fibs her way into a nanny 
+ position for the gorgeous and charismatic Violet and Jay Lockhart\, it se
+ ems she’s finally landed her dream job. But little does Sloane know\, s
+ he’s just entered a household brimming with secrets that are about to e
+ xplode — with potentially catastrophic consequences for all.\n\nhttps:/
+ /www.themoviedb.org/tv/298348
+URL:https://www.themoviedb.org/tv/298348
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mx96xkrdeb8d@dracids-lists
 DTSTAMP:20261204T162107Z
 DTSTART;VALUE=DATE:20270325

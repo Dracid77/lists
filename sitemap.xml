@@ -171,6 +171,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/movie/1375848-the-red-mask</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/848700-minotaur</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/movie/1370191-tender-loving-care</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -437,6 +447,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/247767-the-studio-s2</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/298348-count-my-lies</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

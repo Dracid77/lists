@@ -311,6 +311,21 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:my08yl6eo9ay@dracids-lists
+DTSTAMP:20261223T144740Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Minotaur (VOD)
+DESCRIPTION:When Gleb\, a successful company director\, finds himself unde
+ r siege from mounting corporate pressures\, an increasingly unstable worl
+ d\, and the discovery of his wife's affair\, the collapse of his carefull
+ y ordered life accelerates toward violence.\n\nhttps://www.themoviedb.org
+ /movie/848700
+URL:https://www.themoviedb.org/movie/848700
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwz8irrxqrt1@dracids-lists
 DTSTAMP:20261127T170753Z
 DTSTART;VALUE=DATE:20270122
@@ -337,6 +352,21 @@ DESCRIPTION:A former soldier is forced back to the brutal underground aren
  ure his family's future\, he faces a world where each blow could be his l
  ast.\n\nhttps://www.themoviedb.org/movie/1625783
 URL:https://www.themoviedb.org/movie/1625783
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my08vjrtd4x0@dracids-lists
+DTSTAMP:20261223T144518Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:The Red Mask (VOD)
+DESCRIPTION:Queer screenwriter Allina Green is hired to write the final Re
+ d Mask slasher. Under pressure and facing death threats\, she and her fia
+ ncé retreat to a secluded Airbnb. A twisted game spirals into a deadly f
+ ight when uninvited guests crash.\n\nhttps://www.themoviedb.org/movie/137
+ 5848
+URL:https://www.themoviedb.org/movie/1375848
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT

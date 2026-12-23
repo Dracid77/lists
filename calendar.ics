@@ -38567,7 +38567,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mxqeb1is9wnb@dracids-lists
-DTSTAMP:20261223T115806Z
+DTSTAMP:20261223T143913Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:The Secret Diary of Adrian Mole Aged 13¾ (BBC One)
@@ -39240,6 +39240,21 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:my08yl6eo9ay@dracids-lists
+DTSTAMP:20261223T144740Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Minotaur (VOD)
+DESCRIPTION:When Gleb\, a successful company director\, finds himself unde
+ r siege from mounting corporate pressures\, an increasingly unstable worl
+ d\, and the discovery of his wife's affair\, the collapse of his carefull
+ y ordered life accelerates toward violence.\n\nhttps://www.themoviedb.org
+ /movie/848700
+URL:https://www.themoviedb.org/movie/848700
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mwz8irrxqrt1@dracids-lists
 DTSTAMP:20261127T170753Z
 DTSTART;VALUE=DATE:20270122
@@ -39281,6 +39296,21 @@ DESCRIPTION:Julia Ponce\, daughter of a court painter\, meets crown prince
  .org/tv/296114
 URL:https://www.themoviedb.org/tv/296114
 CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my08vjrtd4x0@dracids-lists
+DTSTAMP:20261223T144518Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:The Red Mask (VOD)
+DESCRIPTION:Queer screenwriter Allina Green is hired to write the final Re
+ d Mask slasher. Under pressure and facing death threats\, she and her fia
+ ncé retreat to a secluded Airbnb. A twisted game spirals into a deadly f
+ ight when uninvited guests crash.\n\nhttps://www.themoviedb.org/movie/137
+ 5848
+URL:https://www.themoviedb.org/movie/1375848
+CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -39699,6 +39729,22 @@ DESCRIPTION:Desperate for celebrity approval\, the newly appointed head of
   corporate demands with creative ambitions as they try to keep movies ali
  ve and relevant.\n\nhttps://www.themoviedb.org/tv/247767
 URL:https://www.themoviedb.org/tv/247767
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my08o8ei5n7h@dracids-lists
+DTSTAMP:20261223T143937Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Count My Lies (Hulu)
+DESCRIPTION:When compulsive liar Sloane Caraway fibs her way into a nanny 
+ position for the gorgeous and charismatic Violet and Jay Lockhart\, it se
+ ems she’s finally landed her dream job. But little does Sloane know\, s
+ he’s just entered a household brimming with secrets that are about to e
+ xplode — with potentially catastrophic consequences for all.\n\nhttps:/
+ /www.themoviedb.org/tv/298348
+URL:https://www.themoviedb.org/tv/298348
 CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
