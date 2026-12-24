@@ -126,12 +126,17 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/1299329-josephine</loc>
+    <loc>https://dracid77.github.io/lists/movie/1045968-the-fox</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/1045968-the-fox</loc>
+    <loc>https://dracid77.github.io/lists/movie/1125403-in-the-shadows</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1299329-josephine</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -307,6 +312,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/248334-portraits-of-delusion</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/345988-tainted</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

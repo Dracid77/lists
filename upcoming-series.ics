@@ -177,6 +177,19 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:my1llhmfk3ow@dracids-lists
+DTSTAMP:20261224T132910Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Tainted (Netflix)
+DESCRIPTION:A gruesome murder during a cold winter in eastern France force
+ s Detective Malin Fors to confront both a ruthless killer and her own rep
+ ressed past.\n\nhttps://www.themoviedb.org/tv/345988
+URL:https://www.themoviedb.org/tv/345988
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:muh3z0i7fqhg@dracids-lists
 DTSTAMP:20260925T152117Z
 DTSTART;VALUE=DATE:20270106

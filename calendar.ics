@@ -38958,6 +38958,19 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:my1llhmfk3ow@dracids-lists
+DTSTAMP:20261224T132910Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Tainted (Netflix)
+DESCRIPTION:A gruesome murder during a cold winter in eastern France force
+ s Detective Malin Fors to confront both a ruthless killer and her own rep
+ ressed past.\n\nhttps://www.themoviedb.org/tv/345988
+URL:https://www.themoviedb.org/tv/345988
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:muh3z0i7fqhg@dracids-lists
 DTSTAMP:20260925T152117Z
 DTSTART;VALUE=DATE:20270106
@@ -39050,6 +39063,36 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:my1lu3dr4doe@dracids-lists
+DTSTAMP:20261224T133551Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:In the Shadows
+DESCRIPTION:Tells the true story of Ramla Ali\, who fled Somalia with her 
+ family as a young girl\, seeking asylum in London from the civil war. As 
+ a teenager\, she pursued her love of boxing\, but did so secretly as she 
+ knew her family would disapprove. Ali became the first boxer\, male or fe
+ male\, to represent Somalia at the 2020 Olympic Games and made history af
+ ter winning the first ever professional female boxing match in Saudi Arab
+ ia.\n\nhttps://www.themoviedb.org/movie/1125403
+URL:https://www.themoviedb.org/movie/1125403
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mx97w4b18j5k@dracids-lists
+DTSTAMP:20261224T133529Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:The Fox (VOD)
+DESCRIPTION:An affable foxhunter encounters a talking Fox who offers him a
+ n opportunity to transform his fiancée into the perfect woman.\n\nhttps:
+ //www.themoviedb.org/movie/1045968
+URL:https://www.themoviedb.org/movie/1045968
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:my0gy338ivjf@dracids-lists
 DTSTAMP:20261223T183123Z
 DTSTART;VALUE=DATE:20270112
@@ -39094,19 +39137,6 @@ DESCRIPTION:Leaving their lives in London behind\, Anna and her teenage da
  6977
 URL:https://www.themoviedb.org/tv/326977
 CATEGORIES:Upcoming Series
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mx97w4b18j5k@dracids-lists
-DTSTAMP:20261211T163105Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-SUMMARY:The Fox (VOD)
-DESCRIPTION:An affable foxhunter encounters a talking Fox who offers him a
- n opportunity to transform his fiancée into the perfect woman.\n\nhttps:
- //www.themoviedb.org/movie/1045968
-URL:https://www.themoviedb.org/movie/1045968
-CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
