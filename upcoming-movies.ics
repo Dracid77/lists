@@ -7,19 +7,6 @@ X-WR-CALNAME:Upcoming Movies · Dracid's Lists
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mvc5j4hbawp2@dracids-lists
-DTSTAMP:20261017T084546Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Split Rock (Shudder)
-DESCRIPTION:A team of geologists uncover a strange anomaly buried deep in 
- the remote badlands and fall prey to a sinister force of destruction.\n\n
- https://www.themoviedb.org/movie/1517753
-URL:https://www.themoviedb.org/movie/1517753
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mxaf6w7n7s8p@dracids-lists
 DTSTAMP:20261205T130039Z
 DTSTART;VALUE=DATE:20261226

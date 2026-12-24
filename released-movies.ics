@@ -10123,4 +10123,35 @@ URL:https://www.themoviedb.org/movie/1182935
 CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:my1stwilu54n@dracids-lists
+DTSTAMP:20261224T165140Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Make Me Feel
+DESCRIPTION:Nach einem Unfall fällt Ellas Ehemann Tito ins Koma. Doch sie
+  gibt ihn nicht auf. Durch ein revolutionäres Verfahren dringt sie in se
+ ine Traumwelten ein\, um dort ihre gemeinsame Liebe neu zu entfachen und 
+ ihn damit ins Leben zurückzuholen. Doch Tito erkennt sie nicht\, denn er
+  lebt im Traum seine nie verfilmten Drehbücher als Mafioso\, Pirat\, Cow
+ boy oder Widerstandskämpfer. Während Realität und Fantasie verschwimme
+ n\, läuft Ella die Zeit davon.\n\nhttps://www.themoviedb.org/movie/14774
+ 29
+URL:https://www.themoviedb.org/movie/1477429
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mvc5j4hbawp2@dracids-lists
+DTSTAMP:20261224T165401Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Split Rock (Shudder)
+DESCRIPTION:A team of geologists uncover a strange anomaly buried deep in 
+ the remote badlands and fall prey to a sinister force of destruction.\n\n
+ https://www.themoviedb.org/movie/1517753
+URL:https://www.themoviedb.org/movie/1517753
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
