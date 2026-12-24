@@ -10094,4 +10094,33 @@ URL:https://www.themoviedb.org/movie/1457866
 CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:my1dnvjzx8y5@dracids-lists
+DTSTAMP:20261224T094704Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Días de agosto AKA Summer Days
+DESCRIPTION:Summer is promising for Juan and Gabriela\, who plan to have a
+  beach house. However\, their plans are disrupted when Juan's father arri
+ ves with his new\, younger girlfriend\, Mónica\, causing tension and a c
+ hallenging coexistence.\n\nhttps://www.themoviedb.org/movie/1514835
+URL:https://www.themoviedb.org/movie/1514835
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my1dt1mmkjjt@dracids-lists
+DTSTAMP:20261224T095105Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:L'inconnue AKA The Unknown
+DESCRIPTION:David Zimmerman\, almost 40\, is a photographer but no one kno
+ ws it. When friends drag him to a wild party\, he spots a woman in the cr
+ owd and can’t take his eyes off her\, he follows her… A few hours lat
+ er\, David wakes up: he’s in the body of the unknown woman.\n\nhttps://
+ www.themoviedb.org/movie/1182935
+URL:https://www.themoviedb.org/movie/1182935
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
