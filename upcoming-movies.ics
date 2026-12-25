@@ -480,6 +480,22 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:my35a0m89nn9@dracids-lists
+DTSTAMP:20261225T152753Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Subversion (Prime Video)
+DESCRIPTION:A once-promising Naval commander is blackmailed by a cartel-li
+ ke operation into piloting a dangerous submarine carrying illegal cargo a
+ cross international waters. Thrust into a high-stakes game of cat and mou
+ se\, the man must outmaneuver blockades and navigate perilous threats bot
+ h in and outside of the submarine.\n\nhttps://www.themoviedb.org/movie/14
+ 73270
+URL:https://www.themoviedb.org/movie/1473270
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mxyyu6wak8zz@dracids-lists
 DTSTAMP:20261222T171632Z
 DTSTART;VALUE=DATE:20270205
