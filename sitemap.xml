@@ -56,11 +56,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/1562642-ghost-soldier</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/movie/1300968-the-hunger-games-sunrise-on-the-reaping</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -502,6 +497,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/125988-silo-s4</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1562642-ghost-soldier</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
