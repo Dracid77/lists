@@ -4202,4 +4202,20 @@ URL:https://www.themoviedb.org/tv/331137
 CATEGORIES:2026 Released Series
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:mq2i4rrze6f4@dracids-lists
+DTSTAMP:20260606T152218Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Harry Potter (HBO Max)
+DESCRIPTION:There is nothing special about Harry Potter - at least that's 
+ what his Aunt Petunia always says. On his 11th birthday\, a letter of adm
+ ittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden w
+ orld for Harry: one of fun\, friendship and magic. But with this new adve
+ nture comes great risk as Harry is forced to face a dangerous enemy from 
+ his past.\n\nhttps://www.themoviedb.org/tv/224377
+URL:https://www.themoviedb.org/tv/224377
+CATEGORIES:2026 Released Series
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

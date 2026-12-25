@@ -216,6 +216,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/movie/1492198-artificial</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1372443-mr-irrelevant</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/movie/1541996-saturn-return</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -247,11 +257,6 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/953295-voltron</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dracid77.github.io/lists/tv/224377-harry-potter</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3922,6 +3927,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/1065661-chaperone</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/224377-harry-potter</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

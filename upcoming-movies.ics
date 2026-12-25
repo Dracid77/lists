@@ -479,6 +479,37 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:my2r2zibsgvw@dracids-lists
+DTSTAMP:20261225T085030Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Artificial (VOD)
+DESCRIPTION:In November 2023\, amidst the height of a global AI boom\, Ope
+ nAI co-founder Ilya Sutskever teamed with the company board to make one o
+ f the defining decisions that has drastically reshaped the company as we 
+ know it\, the firing of current CEO Sam Altman. This controversial decisi
+ on would lead to immense backlash\, ultimately resulting in Altman's retu
+ rn five days later.\n\nhttps://www.themoviedb.org/movie/1492198
+URL:https://www.themoviedb.org/movie/1492198
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my2r3hox3vq8@dracids-lists
+DTSTAMP:20261225T085054Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Mr. Irrelevant (VOD)
+DESCRIPTION:The last player selected in the 1983 NFL draft by the New York
+  Giants\, underdog John Tuggle defies expectations on and off the field f
+ or head coach Bill Parcells\, his newfound love\, and his team\, proving 
+ that remarkable hope and perseverance can transcend even the greatest cha
+ llenges.\n\nhttps://www.themoviedb.org/movie/1372443
+URL:https://www.themoviedb.org/movie/1372443
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mxt8uiv3co0n@dracids-lists
 DTSTAMP:20261218T171007Z
 DTSTART;VALUE=DATE:20270212
