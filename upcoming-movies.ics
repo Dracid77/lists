@@ -417,6 +417,21 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:my344817sedh@dracids-lists
+DTSTAMP:20261225T145536Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:The Debut (VOD)
+DESCRIPTION:When Mona Friedman is cast in a bit part at a small community 
+ theater\, she transforms from a shy\, unassuming housewife into a zealous
+  method actor willing to do anything to protect the artistic integrity of
+  her marginal role—even if it means waging war against the show’s dom
+ ineering director.\n\nhttps://www.themoviedb.org/movie/1391239
+URL:https://www.themoviedb.org/movie/1391239
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mxgb0tpwy367@dracids-lists
 DTSTAMP:20261209T155000Z
 DTSTART;VALUE=DATE:20270129
