@@ -10191,4 +10191,19 @@ URL:https://www.themoviedb.org/movie/1461432
 CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:mxhqgbnbhmxb@dracids-lists
+DTSTAMP:20261226T233631Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Eternal Return
+DESCRIPTION:In this timeless romance\, Cass (Naomi Scott) is resigned to a
+  life without love until she meets Virgil (Kit Harington)\, a mapmaker wh
+ o charts courses to imaginary places. Their fantastical adventure through
+  London compels Cass to choose between the past she left behind and a fut
+ ure she never saw coming\n\nhttps://www.themoviedb.org/movie/1125822
+URL:https://www.themoviedb.org/movie/1125822
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
