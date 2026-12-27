@@ -47,21 +47,6 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mwf5gwmpsvju@dracids-lists
-DTSTAMP:20261113T154704Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Ebenezer (VOD)
-DESCRIPTION:An elderly miser embarks on a supernatural journey after visit
- s from the ghost of his former business partner and the Spirits of Christ
- mas Past\, Present\, and Yet to Come force him to confront his past and f
- ight for a second chance at happiness.\n\nhttps://www.themoviedb.org/movi
- e/1567605
-URL:https://www.themoviedb.org/movie/1567605
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mwwbjeyrnrhc@dracids-lists
 DTSTAMP:20261125T160904Z
 DTSTART;VALUE=DATE:20261229
