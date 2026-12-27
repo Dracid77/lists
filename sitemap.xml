@@ -266,11 +266,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/tv/224021-the-are-murders-s2</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/tv/210178-black-snow-s3</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3947,6 +3942,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/1065661-chaperone</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/224021-the-are-murders-s2</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
