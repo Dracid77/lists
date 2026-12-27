@@ -38740,12 +38740,12 @@ UID:mx2cxzlc9egx@dracids-lists
 DTSTAMP:20261222T161712Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:Digger (VOD)
+SUMMARY:Digger
 DESCRIPTION:The most powerful man in the world embarks on a frantic missio
  n to prove he is humanity's savior before the disaster he's unleashed des
  troys everything.\n\nhttps://www.themoviedb.org/movie/1248832
 URL:https://www.themoviedb.org/movie/1248832
-CATEGORIES:Upcoming Movies
+CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
