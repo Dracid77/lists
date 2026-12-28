@@ -7,20 +7,6 @@ X-WR-CALNAME:Upcoming Movies · Dracid's Lists
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mwp5ufe666cy@dracids-lists
-DTSTAMP:20261212T082732Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:The Hunger Games: Sunrise on the Reaping (VOD)
-DESCRIPTION:Return to the world of Panem 24 years before the events of The
-  Hunger Games\, starting on the morning of the reaping of the 50th Hunger
-  Games\, also known as the Second Quarter Quell.\n\nhttps://www.themovied
- b.org/movie/1300968
-URL:https://www.themoviedb.org/movie/1300968
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mxgasp52kasd@dracids-lists
 DTSTAMP:20261209T154341Z
 DTSTART;VALUE=DATE:20261229
