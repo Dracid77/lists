@@ -56,11 +56,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/movie/1400336-focker-in-law</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/movie/1497128-blockhead</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -477,6 +472,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/125988-silo-s4</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1400336-focker-in-law</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
