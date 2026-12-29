@@ -38763,19 +38763,6 @@ CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mxgasp52kasd@dracids-lists
-DTSTAMP:20261209T154341Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:Blockhead (VOD)
-DESCRIPTION:A failing and desperate novelist finds his muse in a drunk\, p
- sychotic decorator who sends his life into chaos and murder - but\, just 
- possibly\, genius.\n\nhttps://www.themoviedb.org/movie/1497128
-URL:https://www.themoviedb.org/movie/1497128
-CATEGORIES:Upcoming Movies
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mwwbjeyrnrhc@dracids-lists
 DTSTAMP:20261125T160904Z
 DTSTART;VALUE=DATE:20261229
@@ -39320,6 +39307,20 @@ CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:my8j0uifepyf@dracids-lists
+DTSTAMP:20261229T095131Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Blood Covenant (VOD)
+DESCRIPTION:A horror writer\, drowning in debt and on the verge of collaps
+ e\, desperately performs a ritual to summon a demon who promises to deliv
+ er the stories he can no longer write. The pact works\, but at a terrible
+  price.\n\nhttps://www.themoviedb.org/movie/1625673
+URL:https://www.themoviedb.org/movie/1625673
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mv2furw0q4ed@dracids-lists
 DTSTAMP:20261010T133704Z
 DTSTART;VALUE=DATE:20270120
@@ -39566,6 +39567,22 @@ DESCRIPTION:Angelo Doyle lives two totally separate lives — fearsome NYC
  v/291339
 URL:https://www.themoviedb.org/tv/291339
 CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my8iph7pcod7@dracids-lists
+DTSTAMP:20261229T094240Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Pendulum (VOD)
+DESCRIPTION:After a shared tragedy\, married couple Patrick and Abigail tr
+ avel to a secluded new-age retreat in New Mexico for healing. As Abigail 
+ leans deeper into the teachings of enigmatic group leader Ella-Rose\, Pat
+ rick's paranoia mounts over whether they're dealing with a cult—or his 
+ own unraveling grip on reality.\n\nhttps://www.themoviedb.org/movie/13801
+ 63
+URL:https://www.themoviedb.org/movie/1380163
+CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -40017,6 +40034,21 @@ DESCRIPTION:A live-action adaptation that stays true to the heart and the
  spirit of Voltron while introducing an entirely new generation of pilots.
  \n\nhttps://www.themoviedb.org/movie/953295
 URL:https://www.themoviedb.org/movie/953295
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:my8io3jjdjz2@dracids-lists
+DTSTAMP:20261229T094136Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Greyhound 2 (Apple TV+)
+DESCRIPTION:Commander Krause and the Greyhound crew find themselves back a
+ t sea in a destroyer mission\, traveling from the beaches of Normandy to 
+ the Pacific Ocean\, as they attempt to curtail the German invasion effort
+ s in the later stages of World War II.\n\nhttps://www.themoviedb.org/movi
+ e/1051002
+URL:https://www.themoviedb.org/movie/1051002
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT

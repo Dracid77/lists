@@ -1,6 +1,6 @@
 // Dracid's Lists: the title pages' script (the sidebar, What's new and the page). Written by every export.
 var _TPK="7c040edb9c2673bc9faf6701dca8f35c";
-(function(){var s=document.getElementById("sbx");if(!s)return;var t=document.createElement("div");t.innerHTML="<div class=\"sb-topbar\"><a href=\"./\" class=\"sb-tb-brand\">Dracid's Lists</a></div><button class=\"sb-toggle\" id=\"sb-toggle\" onclick=\"toggleSidebar()\" aria-label=\"Menu\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"/></svg></button><div class=\"sb-overlay\" id=\"sb-overlay\" onclick=\"closeSidebar()\"></div><nav class=\"sidebar\" id=\"sidebar\"><a href=\"./\" class=\"logo\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#79b8ff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 4h11v16H8zM5 7v13h11\"/><path d=\"M11 9h5M11 13h5\"/></svg>Dracid's Lists</a><a href=\"./\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 11l9-7 9 7\"/><path d=\"M5 10v10h14V10\"/></svg>Home</a><a href=\"calendar\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 10h18M8 3v4M16 3v4\"/></svg>Calendar</a><a href=\"search\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M20 20l-3.5-3.5\"/></svg>Search all lists</a><a href=\"#\" onclick=\"openStremio();return false;\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l9 9-9 9-9-9z\"/></svg>Add to Stremio</a><a href=\"#\" onclick=\"openWhatsNew();return false;\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9\"/><path d=\"M10 21h4\"/></svg>What's new<span class=\"sb-wn-dot\" id=\"sb-wn-dot\"></span></a><a href=\"#\" class=\"sb-app\" data-pwa=\"item\" hidden onclick=\"return dlInstall()\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"7\" y=\"2.5\" width=\"10\" height=\"19\" rx=\"2.2\"/><path d=\"M11 18h2\"/></svg>Install the app</a><div class=\"sb-divider\"></div><a href=\"upcoming-movies\"><span class=\"sb-name\">Upcoming Movies</span><span class=\"sb-new\" data-nl=\"upcoming-movies\"></span><span class=\"sb-count\" data-lid=\"upcoming-movies\"></span></a><a href=\"upcoming-series\"><span class=\"sb-name\">Upcoming Series</span><span class=\"sb-new\" data-nl=\"upcoming-series\"></span><span class=\"sb-count\" data-lid=\"upcoming-series\"></span></a><a href=\"released-movies\"><span class=\"sb-name\">2026 Released Movies</span><span class=\"sb-new\" data-nl=\"released-movies\"></span><span class=\"sb-count\" data-lid=\"released-movies\"></span></a><a href=\"released-series\"><span class=\"sb-name\">2026 Released Series</span><span class=\"sb-new\" data-nl=\"released-series\"></span><span class=\"sb-count\" data-lid=\"released-series\"></span></a><a href=\"mrgyy2j771tu\"><span class=\"sb-name\">2025 Released Movies</span><span class=\"sb-new\" data-nl=\"mrgyy2j771tu\"></span><span class=\"sb-count\" data-lid=\"mrgyy2j771tu\"></span></a><a href=\"mrgf83ntklo4\"><span class=\"sb-name\">2025 Released Series</span><span class=\"sb-new\" data-nl=\"mrgf83ntklo4\"></span><span class=\"sb-count\" data-lid=\"mrgf83ntklo4\"></span></a><a href=\"mrqie5t83la0\"><span class=\"sb-name\">2024 Released Movies</span><span class=\"sb-new\" data-nl=\"mrqie5t83la0\"></span><span class=\"sb-count\" data-lid=\"mrqie5t83la0\"></span></a><a href=\"mrqf9exnrpn6\"><span class=\"sb-name\">2024 Released Series</span><span class=\"sb-new\" data-nl=\"mrqf9exnrpn6\"></span><span class=\"sb-count\" data-lid=\"mrqf9exnrpn6\"></span></a><div class=\"sb-nwln\" id=\"sb-nwln\"></div><div class=\"sb-coming\" id=\"sb-coming\"></div><div class=\"sb-fresh\" id=\"sb-fresh\"></div><button class=\"sb-feedback-btn\" id=\"sb-feedback-btn\" onclick=\"openFeedback()\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/></svg>Feedback</button></nav><div class=\"sb-fb-overlay fb-ov\" id=\"sb-fb-overlay\" onclick=\"if(event.target===this)closeFeedback()\"><div class=\"fb-in\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"fb-h\"><div class=\"fb-hd\"><span class=\"fb-ic\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/><path d=\"M8 8.5h8M8 12.5h5\"/></svg></span><div class=\"fb-ht\"><h2 id=\"fb-h\">Feedback</h2><span class=\"fb-sub\">Goes straight to Dracid</span></div><button type=\"button\" class=\"fb-x\" onclick=\"closeFeedback()\" aria-label=\"Close Feedback\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 6l12 12M18 6L6 18\"/></svg></button></div><form id=\"feedback-form\" class=\"fb-form\" action=\"https://formspree.io/f/mqeopybq\" method=\"POST\" novalidate><div class=\"fb-k\" id=\"fb-k-t\">What it's about<small>optional</small></div><div class=\"fb-tops\" role=\"group\" aria-labelledby=\"fb-k-t\"><button type=\"button\" class=\"fb-top\" data-t=\"Suggest a title\" aria-pressed=\"false\" style=\"--c:#3fb950\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5v14M5 12h14\"/></svg><span>Suggest a title</span></button><button type=\"button\" class=\"fb-top\" data-t=\"Wrong date or info\" aria-pressed=\"false\" style=\"--c:#e3b341\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 10h18M8 3v4M16 3v4\"/></svg><span>Wrong date or info</span></button><button type=\"button\" class=\"fb-top\" data-t=\"Something's broken\" aria-pressed=\"false\" style=\"--c:#f85149\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3.5l9.5 16.5h-19z\"/><path d=\"M12 10v4.5M12 17.6v.1\"/></svg><span>Something's broken</span></button><button type=\"button\" class=\"fb-top\" data-t=\"Idea or question\" aria-pressed=\"false\" style=\"--c:#79b8ff\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9.5 18h5M10.5 21h3\"/><path d=\"M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.2 1.1 2V16h5v-.2c0-.8.4-1.5 1.1-2A6 6 0 0 0 12 3z\"/></svg><span>Idea or question</span></button></div><div class=\"fb-about\" id=\"fb-about\" hidden><span class=\"fb-ab-po\" id=\"fb-ab-po\" aria-hidden=\"true\"></span><span class=\"fb-ab-tx\"><small>About</small><b id=\"fb-ab-t\"></b></span><button type=\"button\" class=\"fb-ab-x\" id=\"fb-ab-x\" aria-label=\"It isn't about this title\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 6l12 12M18 6L6 18\"/></svg></button></div><label class=\"fb-k\" for=\"fb-msg\">Your message</label><textarea id=\"fb-msg\" name=\"message\" class=\"fb-ta\" rows=\"4\" maxlength=\"5000\" required placeholder=\"Leave a comment, a suggestion or a question…\"></textarea><label class=\"fb-k\" for=\"fb-em\">Your email<small>optional, only for a reply</small></label><input id=\"fb-em\" type=\"email\" name=\"email\" class=\"fb-em\" autocomplete=\"email\" inputmode=\"email\" spellcheck=\"false\" placeholder=\"name@example.com\"><input type=\"text\" name=\"_gotcha\" class=\"fb-hp\" tabindex=\"-1\" autocomplete=\"off\" aria-hidden=\"true\"><input type=\"hidden\" name=\"_subject\" id=\"fb-subj\" value=\"Feedback on: Dracid's Lists\" data-l=\"Dracid's Lists\"><input type=\"hidden\" name=\"topic\" id=\"fb-topic\" disabled><input type=\"hidden\" name=\"about\" id=\"fb-abv\" disabled><input type=\"hidden\" name=\"page\" id=\"fb-page\"><div class=\"fb-err\" id=\"fb-err\" role=\"alert\" hidden></div><div class=\"fb-ft\"><span class=\"fb-kb\" id=\"fb-kb\">Ctrl + Enter sends</span><button type=\"submit\" class=\"fb-send\" id=\"fb-send\" disabled><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 3L10.5 13.5\"/><path d=\"M21 3l-6.5 18-4-7.5-7.5-4z\"/></svg><span>Send</span></button></div></form><div class=\"fb-done\" id=\"feedback-thanks\" hidden><svg class=\"fb-ok\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><circle cx=\"32\" cy=\"32\" r=\"29\"/><path d=\"M20 33l8.5 8.5L45 25\"/></svg><b>Thanks! It's on its way.</b><span id=\"fb-done-t\"></span><div class=\"fb-acts\"><button type=\"button\" class=\"fb-b\" id=\"fb-again\">Write another</button><button type=\"button\" class=\"fb-b pri\" id=\"fb-close2\" onclick=\"closeFeedback()\">Close</button></div></div></div></div><div class=\"sb-fb-overlay fb-ov\" id=\"sb-stremio-overlay\" onclick=\"if(event.target===this)closeStremio()\"><div class=\"fb-in st-in\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"st-h\"><div class=\"fb-hd\"><span class=\"fb-ic st-ic\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><defs><linearGradient id=\"stGh\" x1=\"0\" y1=\"1\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#1d4ed8\"/><stop offset=\"1\" stop-color=\"#7c5cff\"/></linearGradient></defs><rect x=\"10\" y=\"10\" width=\"28\" height=\"28\" rx=\"6\" transform=\"rotate(45 24 24)\" fill=\"url(#stGh)\"/><path d=\"M20 17L32 24L20 31Z\" fill=\"#fff\"/></svg></span><div class=\"fb-ht\"><h2 id=\"st-h\">Add to Stremio</h2><span class=\"fb-sub\">Free, in the Stremio app and on the web</span></div><button type=\"button\" class=\"fb-x\" onclick=\"closeStremio()\" aria-label=\"Close Add to Stremio\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 6l12 12M18 6L6 18\"/></svg></button></div><p class=\"st-p\">Add my released movie &amp; series lists to Stremio as catalogs that stay in sync. Install everything, or pick just the lists you want. No account needed.</p><div class=\"sb-stremio-actions\"><a class=\"sb-stremio-install\" href=\"stremio://dracid77.github.io/lists/addon/manifest.json\">▶ Install all lists</a><a class=\"sb-stremio-config\" href=\"https://dracid-lists-addon.dracid.workers.dev/configure\" target=\"_blank\" rel=\"noopener\">⚙️ Choose which lists →</a></div><div class=\"st-url\"><input class=\"sb-stremio-url\" readonly value=\"https://dracid77.github.io/lists/addon/manifest.json\" onclick=\"this.select()\" title=\"Click to select, then copy\" aria-label=\"The lists' link for Stremio\"><button type=\"button\" class=\"fb-b\" id=\"st-cp\">Copy</button></div><ol class=\"sb-stremio-steps\"><li><b>Install all lists</b> — one click, everything included (or copy the link above for web Stremio).</li><li><b>Choose which lists</b> — tick the lists you want and set their order, then install from there.</li><li>In Stremio, open <b>Discover</b> — the lists appear as catalogs.</li></ol></div></div><div class=\"wn-ov\" id=\"sb-wn-overlay\" onclick=\"if(event.target===this)closeWhatsNew()\"><aside class=\"wn-dr\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"wn-h\"><div class=\"wn-top\"><div class=\"wn-hd\"><span class=\"wn-bell\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9\"/><path d=\"M10 21h4\"/></svg></span><div class=\"wn-ht\"><h2 id=\"wn-h\">What's new</h2><span class=\"wn-sub\" id=\"wn-sub\">Changes to the lists over the last three weeks</span></div><button type=\"button\" class=\"wn-x\" id=\"wn-x\" onclick=\"closeWhatsNew()\" aria-label=\"Close What's new\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 6l12 12M18 6L6 18\"/></svg></button></div><div class=\"wn-tiles\" id=\"sb-wn-chips\" role=\"group\" aria-label=\"Show\"></div><button type=\"button\" class=\"wn-nb\" id=\"wn-nb\" hidden aria-pressed=\"false\"></button></div><div class=\"wn-body\" id=\"sb-wn-body\"></div></aside></div>";while(t.firstChild)s.parentNode.insertBefore(t.firstChild,s);s.parentNode.removeChild(s);})();
+(function(){var s=document.getElementById("sbx");if(!s)return;var t=document.createElement("div");t.innerHTML="<div class=\"sb-topbar\"><a href=\"./\" class=\"sb-tb-brand\">Dracid's Lists</a></div><button class=\"sb-toggle\" id=\"sb-toggle\" onclick=\"toggleSidebar()\" aria-label=\"Menu\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"/></svg></button><div class=\"sb-overlay\" id=\"sb-overlay\" onclick=\"closeSidebar()\"></div><nav class=\"sidebar\" id=\"sidebar\"><a href=\"./\" class=\"logo\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#79b8ff\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 4h11v16H8zM5 7v13h11\"/><path d=\"M11 9h5M11 13h5\"/></svg>Dracid's Lists</a><a href=\"./\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 11l9-7 9 7\"/><path d=\"M5 10v10h14V10\"/></svg>Home</a><a href=\"calendar\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 10h18M8 3v4M16 3v4\"/></svg>Calendar</a><a href=\"search\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M20 20l-3.5-3.5\"/></svg>Search all lists</a><a href=\"#\" onclick=\"openStremio();return false;\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3l9 9-9 9-9-9z\"/></svg>Add to Stremio</a><a href=\"#\" onclick=\"openWhatsNew();return false;\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9\"/><path d=\"M10 21h4\"/></svg>What's new<span class=\"sb-wn-dot\" id=\"sb-wn-dot\"></span></a><a href=\"#\" class=\"sb-app\" data-pwa=\"item\" hidden onclick=\"return dlInstall()\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"7\" y=\"2.5\" width=\"10\" height=\"19\" rx=\"2.2\"/><path d=\"M11 18h2\"/></svg>Install the app</a><div class=\"sb-divider\"></div><a href=\"upcoming-movies\"><span class=\"sb-name\">Upcoming Movies</span><span class=\"sb-new\" data-nl=\"upcoming-movies\"></span><span class=\"sb-count\" data-lid=\"upcoming-movies\"></span></a><a href=\"upcoming-series\"><span class=\"sb-name\">Upcoming Series</span><span class=\"sb-new\" data-nl=\"upcoming-series\"></span><span class=\"sb-count\" data-lid=\"upcoming-series\"></span></a><a href=\"released-movies\"><span class=\"sb-name\">2026 Released Movies</span><span class=\"sb-new\" data-nl=\"released-movies\"></span><span class=\"sb-count\" data-lid=\"released-movies\"></span></a><a href=\"released-series\"><span class=\"sb-name\">2026 Released Series</span><span class=\"sb-new\" data-nl=\"released-series\"></span><span class=\"sb-count\" data-lid=\"released-series\"></span></a><a href=\"mrgyy2j771tu\"><span class=\"sb-name\">2025 Released Movies</span><span class=\"sb-new\" data-nl=\"mrgyy2j771tu\"></span><span class=\"sb-count\" data-lid=\"mrgyy2j771tu\"></span></a><a href=\"mrgf83ntklo4\"><span class=\"sb-name\">2025 Released Series</span><span class=\"sb-new\" data-nl=\"mrgf83ntklo4\"></span><span class=\"sb-count\" data-lid=\"mrgf83ntklo4\"></span></a><a href=\"mrqie5t83la0\"><span class=\"sb-name\">2024 Released Movies</span><span class=\"sb-new\" data-nl=\"mrqie5t83la0\"></span><span class=\"sb-count\" data-lid=\"mrqie5t83la0\"></span></a><a href=\"mrqf9exnrpn6\"><span class=\"sb-name\">2024 Released Series</span><span class=\"sb-new\" data-nl=\"mrqf9exnrpn6\"></span><span class=\"sb-count\" data-lid=\"mrqf9exnrpn6\"></span></a><div class=\"sb-nwln\" id=\"sb-nwln\"></div><div class=\"sb-coming\" id=\"sb-coming\"></div><div class=\"sb-fresh\" id=\"sb-fresh\"></div><button class=\"sb-feedback-btn\" id=\"sb-feedback-btn\" onclick=\"openFeedback()\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/></svg>Feedback</button></nav><div class=\"sb-fb-overlay fb-ov\" id=\"sb-fb-overlay\" onclick=\"if(event.target===this)closeFeedback()\"><div class=\"fb-in\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"fb-h\"><div class=\"fb-hd\"><span class=\"fb-ic\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"/><path d=\"M8 8.5h8M8 12.5h5\"/></svg></span><div class=\"fb-ht\"><h2 id=\"fb-h\">Feedback</h2><span class=\"fb-sub\">Goes straight to Dracid</span></div><button type=\"button\" class=\"fb-x\" onclick=\"closeFeedback()\" aria-label=\"Close Feedback\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 6l12 12M18 6L6 18\"/></svg></button></div><form id=\"feedback-form\" class=\"fb-form\" action=\"https://formspree.io/f/mqeopybq\" method=\"POST\" novalidate><div class=\"fb-k\" id=\"fb-k-t\">What it's about<small>optional</small></div><div class=\"fb-tops\" role=\"group\" aria-labelledby=\"fb-k-t\"><button type=\"button\" class=\"fb-top\" data-t=\"Suggest a title\" aria-pressed=\"false\" style=\"--c:#3fb950\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5v14M5 12h14\"/></svg><span>Suggest a title</span></button><button type=\"button\" class=\"fb-top\" data-t=\"Wrong date or info\" aria-pressed=\"false\" style=\"--c:#e3b341\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 10h18M8 3v4M16 3v4\"/></svg><span>Wrong date or info</span></button><button type=\"button\" class=\"fb-top\" data-t=\"Something's broken\" aria-pressed=\"false\" style=\"--c:#f85149\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3.5l9.5 16.5h-19z\"/><path d=\"M12 10v4.5M12 17.6v.1\"/></svg><span>Something's broken</span></button><button type=\"button\" class=\"fb-top\" data-t=\"Idea or question\" aria-pressed=\"false\" style=\"--c:#79b8ff\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9.5 18h5M10.5 21h3\"/><path d=\"M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.2 1.1 2V16h5v-.2c0-.8.4-1.5 1.1-2A6 6 0 0 0 12 3z\"/></svg><span>Idea or question</span></button></div><div class=\"fb-about\" id=\"fb-about\" hidden><span class=\"fb-ab-po\" id=\"fb-ab-po\" aria-hidden=\"true\"></span><span class=\"fb-ab-tx\"><small>About</small><b id=\"fb-ab-t\"></b></span><button type=\"button\" class=\"fb-ab-x\" id=\"fb-ab-x\" aria-label=\"It isn't about this title\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 6l12 12M18 6L6 18\"/></svg></button></div><label class=\"fb-k\" for=\"fb-msg\">Your message</label><textarea id=\"fb-msg\" name=\"message\" class=\"fb-ta\" rows=\"4\" maxlength=\"5000\" required placeholder=\"Leave a comment, a suggestion or a question…\"></textarea><label class=\"fb-k\" for=\"fb-em\">Your email<small>optional, only for a reply</small></label><input id=\"fb-em\" type=\"email\" name=\"email\" class=\"fb-em\" autocomplete=\"email\" inputmode=\"email\" spellcheck=\"false\" placeholder=\"name@example.com\"><input type=\"text\" name=\"_gotcha\" class=\"fb-hp\" tabindex=\"-1\" autocomplete=\"off\" aria-hidden=\"true\"><input type=\"hidden\" name=\"_subject\" id=\"fb-subj\" value=\"Feedback on: Dracid's Lists\" data-l=\"Dracid's Lists\"><input type=\"hidden\" name=\"topic\" id=\"fb-topic\" disabled><input type=\"hidden\" name=\"about\" id=\"fb-abv\" disabled><input type=\"hidden\" name=\"page\" id=\"fb-page\"><div class=\"fb-err\" id=\"fb-err\" role=\"alert\" hidden></div><div class=\"fb-ft\"><span class=\"fb-kb\" id=\"fb-kb\">Ctrl + Enter sends</span><button type=\"submit\" class=\"fb-send\" id=\"fb-send\" disabled><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 3L10.5 13.5\"/><path d=\"M21 3l-6.5 18-4-7.5-7.5-4z\"/></svg><span>Send</span></button></div></form><div class=\"fb-done\" id=\"feedback-thanks\" hidden><svg class=\"fb-ok\" width=\"64\" height=\"64\" viewBox=\"0 0 64 64\" aria-hidden=\"true\"><circle cx=\"32\" cy=\"32\" r=\"29\"/><path d=\"M20 33l8.5 8.5L45 25\"/></svg><b>Thanks! It's on its way.</b><span id=\"fb-done-t\"></span><div class=\"fb-acts\"><button type=\"button\" class=\"fb-b\" id=\"fb-again\">Write another</button><button type=\"button\" class=\"fb-b pri\" id=\"fb-close2\" onclick=\"closeFeedback()\">Close</button></div></div></div></div><div class=\"sb-fb-overlay fb-ov\" id=\"sb-stremio-overlay\" onclick=\"if(event.target===this)closeStremio()\"><div class=\"fb-in st-in\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"st-h\"><div class=\"fb-hd\"><span class=\"fb-ic st-ic\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 48 48\" aria-hidden=\"true\"><defs><linearGradient id=\"stGh\" x1=\"0\" y1=\"1\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#1d4ed8\"/><stop offset=\"1\" stop-color=\"#7c5cff\"/></linearGradient></defs><rect x=\"10\" y=\"10\" width=\"28\" height=\"28\" rx=\"6\" transform=\"rotate(45 24 24)\" fill=\"url(#stGh)\"/><path d=\"M20 17L32 24L20 31Z\" fill=\"#fff\"/></svg></span><div class=\"fb-ht\"><h2 id=\"st-h\">Add to Stremio</h2><span class=\"fb-sub\">Free, in the Stremio app and on the web</span></div><button type=\"button\" class=\"fb-x\" onclick=\"closeStremio()\" aria-label=\"Close Add to Stremio\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 6l12 12M18 6L6 18\"/></svg></button></div><p class=\"st-p\">Add my released movie &amp; series lists to Stremio as catalogs that stay in sync. Install everything, or pick just the lists you want. No account needed.</p><div class=\"sb-stremio-actions\"><a class=\"sb-stremio-install\" href=\"stremio://dracid77.github.io/lists/addon/manifest.json\">▶ Install all lists</a><a class=\"sb-stremio-config\" href=\"https://dracid-lists-addon.dracid.workers.dev/configure\" target=\"_blank\" rel=\"noopener\">⚙️ Choose which lists →</a></div><div class=\"st-url\"><input class=\"sb-stremio-url\" readonly value=\"https://dracid77.github.io/lists/addon/manifest.json\" onclick=\"this.select()\" title=\"Click to select, then copy\" aria-label=\"The lists' link for Stremio\"><button type=\"button\" class=\"fb-b\" id=\"st-cp\">Copy</button></div><ol class=\"sb-stremio-steps\"><li><b>Install all lists</b> — one click, everything included (or copy the link above for web Stremio).</li><li><b>Choose which lists</b> — tick the lists you want and set their order, then install from there.</li><li>In Stremio, open <b>Discover</b> — the lists appear as catalogs.</li></ol></div></div>";while(t.firstChild)s.parentNode.insertBefore(t.firstChild,s);s.parentNode.removeChild(s);})();
 function _tpSlug(t) {
             var s = String(t == null ? '' : t).replace(/\s+AKA\s+[\s\S]*$/i, '');
             try { s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch (e) {}
@@ -82,255 +82,42 @@ if (!window.IntersectionObserver || !window.ResizeObserver) { start(); return; }
 var on = false, chk = function() { if (on && box.clientWidth > 120) { io.disconnect(); ro.disconnect(); start(); } }, io = new IntersectionObserver(function(es) { on = es[es.length - 1].isIntersecting; chk(); }), ro = new ResizeObserver(chk); io.observe(box); ro.observe(box);
 };
 var b=document.getElementById("sb-coming"),k=b&&b.hasAttribute("data-back");fetch(CMURL,{cache:"no-store"}).then(function(r){return r.json();}).then(function(d){_cmRenderFresh(d);if(!k)_cmNext(d);}).catch(function(){});if(k)_cmBack(BKURL);})();
-var _wnData = null, _wnFilter = 'all', _wnSeenAtOpen = 0, _wnOnlyNew = false, _wnAll = false, _wnPlay = '', _wnBack = null;
-var _wnMS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-var _wnDS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
-var _wnDL = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-var _wnIc = function (d, w, sw, fill) { return '<svg width="' + w + '" height="' + w + '" viewBox="0 0 24 24" fill="' + (fill || 'none') + '" stroke="' + (fill ? 'none' : 'currentColor') + '" stroke-width="' + (sw || 2) + '" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>'; };
-var _wnPlayIc = _wnIc('<path d="M7 4.5v15l12.5-7.5z"/>', 11, 0, 'currentColor');
+var _wnData = null, _wnGet = null, _wnBase = WNURL.replace('whatsnew.json', '');
 function _wnSeen() { try { return parseInt(localStorage.getItem('dl_wn_seen') || '0', 10) || 0; } catch (e) { return 0; } }
-function _wnEsc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
-function _wnP2(n) { return (n < 10 ? '0' : '') + n; }
-function _wnDayKey(ts) { var d = new Date(ts); return d.getFullYear() + '-' + _wnP2(d.getMonth() + 1) + '-' + _wnP2(d.getDate()); }
-function _wnOf(iso) { var a = String(iso).split('-'); return new Date(+a[0], +a[1] - 1, +a[2]); }
-function _wnDate(iso) {
-if (!iso) return 'TBA';
-var d = _wnOf(iso);
-return _wnDS[d.getDay()] + ' ' + d.getDate() + ' ' + _wnMS[d.getMonth()] + (d.getFullYear() !== new Date().getFullYear() ? ' ' + d.getFullYear() : '');
-}
-function _wnHead(ts) {
-var t = new Date(); t.setHours(0, 0, 0, 0);
-var d = new Date(ts), a = new Date(ts); a.setHours(0, 0, 0, 0);
-var n = Math.round((t - a) / 86400000), dm = d.getDate() + ' ' + _wnMS[d.getMonth()];
-if (n <= 0) return ['Today', _wnDS[d.getDay()] + ' ' + dm];
-if (n === 1) return ['Yesterday', _wnDS[d.getDay()] + ' ' + dm];
-if (n < 7) return [_wnDL[d.getDay()], dm];
-return [_wnDS[d.getDay()] + ' ' + dm + (d.getFullYear() !== new Date().getFullYear() ? ' ' + d.getFullYear() : ''), ''];
-}
-function _wnTags(e) {
-var tg = (e.tags || []).filter(function (t) { return t && t.k && !(t.k === 'date' && t.from === t.to); });
-if (tg.some(function (t) { return t.k === 'added'; })) tg = tg.filter(function (t) { return t.k !== 'date'; });
-return tg;
-}
-function _wnHas(e, k) { return e.tags.some(function (t) { return t.k === k; }); }
-function _wnKind(e) { return _wnFilter !== 'all' ? _wnFilter : _wnHas(e, 'released') ? 'released' : _wnHas(e, 'added') ? 'added' : _wnHas(e, 'date') ? 'date' : 'trailer'; }
-function _wnImg(p, w) { return !p ? '' : p.charAt(0) === '/' ? 'https://image.tmdb.org/t/p/' + w + p : String(p).replace(/\/t\/p\/w\d+\//, '/t/p/' + w + '/'); }
-function _wnHref(e) { return _tpPath(e.ty, e.id, e.ti, e.s); }
-function _wnList(id) {
-var ls = (_wnData && _wnData.lists) || [];
-for (var i = 0; i < ls.length; i++) if (ls[i].id === id) return { i: i, n: ls[i].n, c: ls[i].c || '#58a6ff' };
-return { i: 99, n: '', c: '#58a6ff' };
-}
-function _wnName(e) {
-var m = String(e.ti || '').split(/\s+AKA\s+/i);
-return { t: m[0], aka: m.slice(1).join(' AKA ') };
-}
-function _wnLn(e) { var l = _wnList(e.l); return '<span class="wn-ln"><i style="background:' + _wnEsc(l.c) + '"></i>' + _wnEsc(e.ln || l.n) + '</span>'; }
-function _wnSn(e) { return e.ty === 'tv' && e.s ? '<span class="wn-sn">S' + _wnP2(+e.s) + '</span>' : ''; }
-function _wnWhen(e) {
-var up = /upcoming/i.test(e.l || ''), pl = e.pl || (!up && e.ty !== 'tv' && e.d && (new Date() - _wnOf(e.d)) / 86400000 <= 31 ? 'VOD' : '');
-return (up ? 'Coming ' : 'Out ') + _wnDate(e.d) + (pl ? ' · <em>' + _wnEsc(pl) + '</em>' : '');
-}
-function _wnMove(t) {
-if (!t.from) return { a: '', b: _wnDate(t.to), s: 'Date set' };
-if (!t.to) return { a: _wnDate(t.from), b: 'TBA', s: 'Date pulled' };
-var n = Math.round((_wnOf(t.to) - _wnOf(t.from)) / 86400000), m = Math.abs(n), w = n > 0 ? 'later' : 'earlier';
-var s = m === 1 ? 'a day ' + w : m % 7 === 0 && m <= 28 ? (m === 7 ? 'a week ' : m / 7 + ' weeks ') + w : m < 60 ? m + ' days ' + w : m < 330 ? 'about ' + Math.round(m / 30.4) + ' months ' + w : 'about a year ' + w;
-if (_wnOf(t.from).getFullYear() !== _wnOf(t.to).getFullYear()) {
-var f = _wnOf(t.from), g = _wnOf(t.to);
-return { a: _wnDS[f.getDay()] + ' ' + f.getDate() + ' ' + _wnMS[f.getMonth()] + ' ' + f.getFullYear(), b: _wnDS[g.getDay()] + ' ' + g.getDate() + ' ' + _wnMS[g.getMonth()] + ' ' + g.getFullYear(), s: s };
-}
-return { a: _wnDate(t.from), b: _wnDate(t.to), s: s };
-}
-function _wnGl(cls, label, n) {
-var ic = cls === 'rel' ? _wnIc('<path d="M7 4.5v15l12.5-7.5z"/>', 12, 0, 'currentColor')
-: cls === 'add' ? _wnIc('<path d="M12 5v14M5 12h14"/>', 12, 3)
-: cls === 'date' ? _wnIc('<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>', 12, 2.6)
-: _wnIc('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/>', 12, 2.4);
-return '<div class="wn-gl"><span class="wn-gi ' + cls + '">' + ic + '</span>' + label + '<small>' + n + '</small></div>';
-}
-function _wnRel(e, nw) {
-var nm = _wnName(e), h = _wnEsc(_wnHref(e)), key = _wnEsc(e.key || '');
-return '<div class="wn-row wn-rel" data-key="' + key + '">' + (nw ? '<i class="wn-nd" title="New since your last visit"></i>' : '')
-+ '<a class="wn-po" href="' + h + '" tabindex="-1" aria-hidden="true">' + (e.p ? '<img src="' + _wnEsc(_wnImg(e.p, 'w185')) + '" alt="" loading="lazy">' : '') + '</a>'
-+ '<div class="wn-tx"><a class="wn-ti" href="' + h + '">' + _wnEsc(nm.t) + _wnSn(e) + '</a>' + (nm.aka ? '<span class="wn-aka">AKA ' + _wnEsc(nm.aka) + '</span>' : '')
-+ _wnLn(e) + '<span class="wn-mt">' + _wnWhen(e) + (_wnFilter === 'all' && _wnHas(e, 'trailer') ? ' · <b>new trailer</b>' : '') + '</span></div>'
-+ '<div class="wn-rs">' + (e.sc ? '<span class="wn-sc" style="color:' + _wnEsc(e.cl || '#e6edf3') + '">&#9733; ' + Number(e.sc).toFixed(1) + '</span>' : '<span class="wn-nosc">no score yet</span>')
-+ (e.k ? '<button type="button" class="wn-tb" data-play="' + key + '" data-k="' + _wnEsc(e.k) + '" aria-expanded="false">' + _wnPlayIc + 'Trailer</button>' : '') + '</div></div>';
-}
-function _wnPc(e, nw) {
-var nm = _wnName(e);
-return '<a class="wn-pc" href="' + _wnEsc(_wnHref(e)) + '" title="' + _wnEsc(e.ti) + '"><span class="wn-pp">' + (e.p ? '<img src="' + _wnEsc(_wnImg(e.p, 'w185')) + '" alt="" loading="lazy">' : '')
-+ (nw ? '<i class="wn-nd2" title="New since your last visit"></i>' : '') + (e.ty === 'tv' && e.s ? '<span class="wn-ss">S' + _wnP2(+e.s) + '</span>' : '')
-+ (e.sc ? '<span class="wn-sb" style="color:' + _wnEsc(e.cl || '#e6edf3') + '">&#9733; ' + Number(e.sc).toFixed(1) + '</span>' : '') + '</span>'
-+ '<b>' + _wnEsc(nm.t) + '</b><span class="wn-d">' + _wnDate(e.d) + '</span>' + (e.pl ? '<span class="wn-pl">' + _wnEsc(e.pl) + '</span>' : '') + '</a>';
-}
-function _wnDt(e, nw) {
-var nm = _wnName(e), h = _wnEsc(_wnHref(e)), t = e.tags.filter(function (x) { return x.k === 'date'; })[0] || {}, mv = _wnMove(t);
-return '<div class="wn-row wn-dt">' + (nw ? '<i class="wn-nd" title="New since your last visit"></i>' : '')
-+ '<a class="wn-po" href="' + h + '" tabindex="-1" aria-hidden="true">' + (e.p ? '<img src="' + _wnEsc(_wnImg(e.p, 'w185')) + '" alt="" loading="lazy">' : '') + '</a>'
-+ '<div class="wn-tx"><a class="wn-ti" href="' + h + '">' + _wnEsc(nm.t) + _wnSn(e) + '</a>' + _wnLn(e) + '</div>'
-+ '<div class="wn-chg">' + (mv.a ? '<s>' + _wnEsc(mv.a) + '</s>' + _wnIc('<path d="M5 12h14M13 6l6 6-6 6"/>', 14, 2.4) : '') + '<b>' + _wnEsc(mv.b) + '</b><small>' + _wnEsc(mv.s) + '</small></div></div>';
-}
-function _wnTr(e, nw) {
-var nm = _wnName(e), h = _wnEsc(_wnHref(e)), key = _wnEsc(e.key || ''), th = e.b ? 'https://image.tmdb.org/t/p/w300' + e.b : _wnImg(e.p, 'w185');
-return '<div class="wn-row wn-trr" data-key="' + key + '">' + (nw ? '<i class="wn-nd" title="New since your last visit"></i>' : '')
-+ (e.k ? '<button type="button" class="wn-th" data-play="' + key + '" data-k="' + _wnEsc(e.k) + '" aria-expanded="false" aria-label="Play the trailer: ' + _wnEsc(nm.t) + '"' + (th ? ' style="background-image:url(\'' + _wnEsc(th) + '\')"' : '') + '><span>' + _wnIc('<path d="M7 4.5v15l12.5-7.5z"/>', 13, 0, '#fff') + '</span></button>'
-: '<a class="wn-th" href="' + h + '"' + (th ? ' style="background-image:url(\'' + _wnEsc(th) + '\')"' : '') + ' aria-hidden="true" tabindex="-1"></a>')
-+ '<div class="wn-tx"><a class="wn-ti" href="' + h + '">' + _wnEsc(nm.t) + _wnSn(e) + '</a>' + _wnLn(e) + '<span class="wn-mt">' + _wnWhen(e) + '</span></div></div>';
-}
-function _wnDay(d, isNew) {
-var hd = _wnHead(d.ts), rel = [], adds = {}, ao = [], dates = [], trs = [];
-d.items.forEach(function (e) {
-var k = _wnKind(e);
-if (k === 'released') rel.push(e);
-else if (k === 'added') { if (!adds[e.l]) { adds[e.l] = []; ao.push(e.l); } adds[e.l].push(e); }
-else if (k === 'date') dates.push(e);
-else trs.push(e);
-});
-var h = '<section class="wn-day"><div class="wn-dh"><b>' + _wnEsc(hd[0]) + '</b>' + (hd[1] ? '<span>' + _wnEsc(hd[1]) + '</span>' : '') + '<i></i><small>' + d.items.length + (d.items.length === 1 ? ' change' : ' changes') + '</small></div>';
-if (rel.length) h += _wnGl('rel', 'Out now', rel.length) + rel.map(function (e) { return _wnRel(e, isNew(e)); }).join('');
-ao.sort(function (a, b) { return _wnList(a).i - _wnList(b).i; }).forEach(function (l) {
-var its = adds[l].slice().sort(function (a, b) { return (a.d || '9999') < (b.d || '9999') ? -1 : (a.d || '9999') > (b.d || '9999') ? 1 : 0; });
-var li = _wnList(l);
-h += _wnGl('add', 'Added to <span style="color:' + _wnEsc(li.c) + '">' + _wnEsc(its[0].ln || li.n) + '</span>', its.length)
-+ '<div class="wn-strip">' + its.map(function (e) { return _wnPc(e, isNew(e)); }).join('') + '</div>';
-});
-if (dates.length) h += _wnGl('date', 'New dates', dates.length) + dates.map(function (e) { return _wnDt(e, isNew(e)); }).join('');
-if (trs.length) h += _wnGl('tr', 'New trailers', trs.length) + trs.map(function (e) { return _wnTr(e, isNew(e)); }).join('');
-return h + '</section>';
-}
-function _wnRender() {
-var box = document.getElementById('sb-wn-body'), tiles = document.getElementById('sb-wn-chips'), nb = document.getElementById('wn-nb');
-if (!box) return;
-_wnPlay = '';
-var all = ((_wnData && _wnData.items) || []).map(function (e) { var x = {}; for (var k in e) x[k] = e[k]; x.tags = _wnTags(e); return x; })
-.filter(function (e) { return e.tags.length; });
-if (!all.length) {
-box.innerHTML = '<div class="wn-empty">' + (_wnData ? 'Nothing new in the last few weeks.' : 'Loading…') + '</div>';
-if (tiles) tiles.innerHTML = '';
-if (nb) nb.hidden = true;
-return;
-}
-var cnt = { all: all.length };
-all.forEach(function (e) { e.tags.forEach(function (t) { cnt[t.k] = (cnt[t.k] || 0) + 1; }); });
-var kinds = [['all', 'All', '#e6edf3'], ['added', 'Added', '#3fb950'], ['released', 'Released', '#58a6ff'], ['date', 'Dates', '#e3b341'], ['trailer', 'Trailers', '#f778ba']];
-if (!cnt[_wnFilter]) _wnFilter = 'all';
-if (tiles) tiles.innerHTML = kinds.filter(function (k) { return k[0] === 'all' || cnt[k[0]]; }).map(function (k) {
-var on = _wnFilter === k[0];
-return '<button type="button" class="wn-tile' + (on ? ' on' : '') + '" data-k="' + k[0] + '" aria-pressed="' + on + '" style="--c:' + k[2] + '"><b>' + cnt[k[0]] + '</b><span>' + k[1] + '</span></button>';
-}).join('');
-var isNew = function (e) { return !!_wnSeenAtOpen && e.ts > _wnSeenAtOpen; };
-var nNew = all.filter(isNew).length;
-if (nb) {
-if (nNew) {
-var sd = new Date(_wnSeenAtOpen);
-nb.hidden = false;
-nb.classList.toggle('on', _wnOnlyNew);
-nb.setAttribute('aria-pressed', _wnOnlyNew ? 'true' : 'false');
-nb.innerHTML = '<i></i><span><b>' + nNew + ' new</b> since your last visit, ' + _wnDS[sd.getDay()] + ' ' + sd.getDate() + ' ' + _wnMS[sd.getMonth()] + '</span><em>' + (_wnOnlyNew ? 'Show everything' : 'Show only these') + '</em>';
-} else { nb.hidden = true; _wnOnlyNew = false; }
-}
-var list = all.filter(function (e) { return (!_wnOnlyNew || isNew(e)) && (_wnFilter === 'all' || _wnHas(e, _wnFilter)); });
-var days = [], by = {};
-list.forEach(function (e) {
-var k = _wnDayKey(e.ts);
-if (!by[k]) { by[k] = { ts: e.ts, items: [] }; days.push(by[k]); }
-by[k].items.push(e);
-});
-var shown = days, rest = 0, restTs = 0;
-if (!_wnAll && days.length > 1) {
-var lim = Date.now() - 7 * 86400000, n = 0, cut = days.length;
-for (var i = 0; i < days.length; i++) {
-if (i > 0 && (days[i].ts < lim || n >= 40)) { cut = i; break; }
-n += days[i].items.length;
-}
-shown = days.slice(0, cut);
-days.slice(cut).forEach(function (d) { rest += d.items.length; restTs = d.ts; });
-}
-var h = list.length ? shown.map(function (d) { return _wnDay(d, isNew); }).join('')
-: '<div class="wn-empty">' + (_wnOnlyNew ? 'Nothing like that since your last visit.' : 'Nothing like that in the last three weeks.') + '</div>';
-if (rest) {
-var rd = new Date(restTs);
-h += '<button type="button" class="wn-more" data-act="more">' + _wnIc('<path d="M6 9l6 6 6-6"/>', 14, 2.4) + 'Show earlier: ' + rest + ' more, back to ' + _wnDS[rd.getDay()] + ' ' + rd.getDate() + ' ' + _wnMS[rd.getMonth()] + '</button>';
-}
-h += '<div class="wn-rss">' + _wnIc('<path d="M5 5a14 14 0 0 1 14 14M5 11a8 8 0 0 1 8 8"/><circle cx="6" cy="18" r="1.5"/>', 14, 2.2) + '<span>The same changes come in the <a href="feed.xml">RSS feed</a>, for a feed reader.</span></div>';
-box.innerHTML = h;
-}
-function _wnStop() {
-var b = document.getElementById('sb-wn-body');
-if (b) {
-b.querySelectorAll('.wn-vid').forEach(function (v) { v.parentNode.removeChild(v); });
-b.querySelectorAll('[data-play]').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); x.classList.remove('on'); });
-}
-_wnPlay = '';
-}
-function _wnToggle(btn) {
-var key = btn.getAttribute('data-play'), k = btn.getAttribute('data-k'), was = _wnPlay === key;
-_wnStop();
-if (was || !k) return;
-var row = btn.closest('.wn-row'); if (!row) return;
-var v = document.createElement('div');
-v.className = 'wn-vid';
-v.innerHTML = '<iframe src="https://www.youtube.com/embed/' + encodeURIComponent(k) + '?autoplay=1&rel=0" title="Trailer" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe><button type="button" class="wn-vx" aria-label="Close the trailer">&#10005;</button>';
-row.parentNode.insertBefore(v, row.nextSibling);
-btn.setAttribute('aria-expanded', 'true'); btn.classList.add('on');
-_wnPlay = key;
-}
-function openWhatsNew() {
-var o = document.getElementById('sb-wn-overlay');
-if (!o) return;
-_wnSeenAtOpen = _wnSeen(); _wnOnlyNew = false; _wnAll = false;
-_wnBack = document.activeElement;
-_wnRender();
-var b = document.getElementById('sb-wn-body'); if (b) b.scrollTop = 0;
-o.classList.add('open');
-document.documentElement.classList.add('wn-lock');
-if (typeof closeSidebar === 'function') closeSidebar();
-try { if (_wnData && _wnData.latest) localStorage.setItem('dl_wn_seen', String(_wnData.latest)); } catch (e) {}
-var dot = document.getElementById('sb-wn-dot'); if (dot) dot.style.display = 'none';
-setTimeout(function () { var x = document.getElementById('wn-x'); if (x) try { x.focus({ preventScroll: true }); } catch (e) { x.focus(); } }, 40);
-}
-function closeWhatsNew() {
-var o = document.getElementById('sb-wn-overlay');
-if (!o || !o.classList.contains('open')) return;
-_wnStop();
-o.classList.remove('open');
-document.documentElement.classList.remove('wn-lock');
-if (_wnBack && _wnBack.focus && document.contains(_wnBack)) try { _wnBack.focus({ preventScroll: true }); } catch (e) {}
-_wnBack = null;
-}
-fetch(WNURL, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
+var _wnNews = fetch(WNURL, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
 _wnData = d;
 (window._wnHooks || []).forEach(function (f) { try { f(d); } catch (e) {} });
 var dot = document.getElementById('sb-wn-dot');
 if (dot && d && d.latest && d.latest > _wnSeen()) dot.style.display = 'inline-block';
-var o = document.getElementById('sb-wn-overlay');
-if (o && o.classList.contains('open')) _wnRender();
 }).catch(function () {});
-(function () {
-var o = document.getElementById('sb-wn-overlay');
-if (!o) return;
-o.addEventListener('click', function (ev) {
-var t = ev.target;
-if (!t || !t.closest) return;
-var b = t.closest('.wn-tile');
-if (b) { _wnFilter = b.getAttribute('data-k') || 'all'; _wnAll = false; _wnRender(); return; }
-if (t.closest('#wn-nb')) { _wnOnlyNew = !_wnOnlyNew; _wnAll = false; _wnRender(); return; }
-if (t.closest('[data-act="more"]')) { _wnAll = true; var y = document.getElementById('sb-wn-body').scrollTop; _wnRender(); document.getElementById('sb-wn-body').scrollTop = y; return; }
-if (t.closest('.wn-vx')) { _wnStop(); return; }
-b = t.closest('[data-play]');
-if (b) { ev.preventDefault(); _wnToggle(b); return; }
-var a = t.closest('a[href]');
-if (a && !ev.defaultPrevented && !ev.ctrlKey && !ev.metaKey && !ev.shiftKey && !ev.altKey && !ev.button) _wnStop();
+function _wnLoad() {
+return _wnGet = _wnGet || new Promise(function (ok, no) {
+if (window.DLPaper) { ok(); return; }
+var s = document.createElement('script');
+s.src = window.DL_PAPER || _wnBase + 'assets/paper.js';
+s.onload = ok; s.onerror = function () { _wnGet = null; s.remove(); no(); };
+document.head.appendChild(s);
 });
-})();
-document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeWhatsNew(); });
+}
+function openWhatsNew(at) {
+if (typeof closeSidebar === 'function') closeSidebar();
+Promise.all([_wnLoad(), _wnNews]).then(function () {
+window.DLPaper.open({ data: _wnData, seen: at && at.c ? at.seen : _wnSeen(), base: _wnBase, path: _tpPath, at: at && at.c ? at : null });
+try { if (_wnData && _wnData.latest) localStorage.setItem('dl_wn_seen', String(_wnData.latest)); } catch (e) {}
+var dot = document.getElementById('sb-wn-dot'); if (dot) dot.style.display = 'none';
+}, function () {});
+}
+try {
+var _wnAt = JSON.parse(sessionStorage.getItem('dl_pp_at') || 'null'), _wnNav = performance.getEntriesByType('navigation')[0];
+if (_wnAt && _wnAt.u === location.href.split('#')[0]) { sessionStorage.removeItem('dl_pp_at'); if (_wnNav && _wnNav.type === 'back_forward') setTimeout(function () { openWhatsNew(_wnAt); }, 0); }
+} catch (e) {}
+document.querySelectorAll('[onclick^="openWhatsNew"]').forEach(function (a) { ['pointerenter', 'touchstart', 'focus'].forEach(function (k) { a.addEventListener(k, function () { _wnLoad().catch(function () {}); }, { once: true, passive: true }); }); });
 fetch("/lists/counts.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(c){document.querySelectorAll(".sb-count[data-lid]").forEach(function(el){var v=c[el.dataset.lid];if(v!==undefined)el.textContent=v;});}).catch(function(){});var _isMobileNav=function(){return window.innerWidth<=768;};function toggleSidebar(){if(_isMobileNav()){var s=document.getElementById("sidebar");var o=document.getElementById("sb-overlay");if(s)s.classList.toggle("open");if(o)o.classList.toggle("open");}else{var pl=document.querySelector(".page-layout");if(pl)pl.classList.toggle("sb-collapsed");}}function closeSidebar(){if(!_isMobileNav())return;var s=document.getElementById("sidebar");var o=document.getElementById("sb-overlay");if(s)s.classList.remove("open");if(o)o.classList.remove("open");}document.querySelectorAll(".sidebar a").forEach(function(a){a.addEventListener("click",closeSidebar);});
 var _fbOv = document.getElementById('sb-fb-overlay'), _stOv = document.getElementById('sb-stremio-overlay');
 var _fbF = document.getElementById('feedback-form'), _fbTa = document.getElementById('fb-msg'), _fbEm = document.getElementById('fb-em');
 var _fbSendB = document.getElementById('fb-send'), _fbErrB = document.getElementById('fb-err'), _fbDoneB = document.getElementById('feedback-thanks');
-var _fbBack = null, _stBack = null, _fbTimer = 0, _fbBusy = false, _fbTopic = '', _fbAboutT = '', _fbAboutX = false;
+var _fbBack = null, _stBack = null, _fbTimer = 0, _fbBusy = false, _fbTopic = '', _fbAboutT = '', _fbAboutX = false, _fbM = null, _fbW = {};   // _fbM (v316): { hi, sub, send, busy: its words, close(done, sentTo) }
+function _fbWords(m) { _fbW = m || {}; var h = document.getElementById('fb-h'), u = _fbOv.querySelector('.fb-sub'); if (h) h.textContent = _fbW.hi || 'Feedback'; if (u) u.textContent = _fbW.sub || 'Goes straight to Dracid'; if (_fbSendB) _fbSendB.querySelector('span').textContent = _fbW.send || 'Send'; }
 var _fbPh = { '': 'Leave a comment, a suggestion or a question…', 'Suggest a title': 'Which title? Its year or a link helps find the right one.', 'Wrong date or info': 'Which title, and what\'s wrong? Where did you see it?', 'Something\'s broken': 'What happened, and on which page? On a phone or a computer?', 'Idea or question': 'What\'s on your mind?' };
 var _fbPhAb = { '': 'Anything about this title: a comment, a correction, a question…', 'Wrong date or info': 'What\'s wrong with it? Where did you see the right date or info?', 'Something\'s broken': 'What happened on this page? On a phone or a computer?' };
 var _fbWarn = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l9.5 16.5h-19z"/><path d="M12 10v4.5M12 17.6v.1"/></svg>';
@@ -387,8 +174,9 @@ if (box.contains(document.activeElement) === false) { e.preventDefault(); _fbFoc
 else if (e.shiftKey && document.activeElement === a) { e.preventDefault(); _fbFocus(z); }
 else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); _fbFocus(a); }
 }
-function openFeedback() {
+function openFeedback(m) {
 if (!_fbOv) return;
+_fbM = m && m.close ? m : null; _fbWords(_fbM);
 if (typeof closeSidebar === 'function') closeSidebar();
 if (_fbIsOpen(_stOv)) closeStremio();
 _fbBack = document.activeElement;
@@ -397,12 +185,32 @@ _fbOv.classList.add('open'); document.documentElement.classList.add('fb-lock');
 _fbVV(); _fbGrow();
 if (_fbFine()) setTimeout(function () { _fbFocus(_fbTa); }, 60);
 }
-function closeFeedback() {
+function closeFeedback(now) {
 if (!_fbIsOpen(_fbOv)) return;
+if (_fbM && now !== 1) { var m = _fbM; _fbM = null; m.close(function () { closeFeedback(1); }); return; }
 clearTimeout(_fbTimer);
 _fbOv.classList.remove('open'); _fbUnlock();
 if (_fbDoneB && !_fbDoneB.hidden) setTimeout(_fbReset, 250);
 if (_fbFine() && _fbBack && _fbBack.focus && _fbBack !== document.body) _fbFocus(_fbBack);
+}
+var _leFx = [], _leStamp = null;
+function _leDrop(F) { _leFx.forEach(function (a) { a.cancel(); }); _leFx = []; [].forEach.call(document.querySelectorAll('.bt-r'), function (r) { r.remove(); }); F.classList.remove('un'); F.style.visibility = ''; }
+function _leRolls(F, from, back, half, done) {
+_leDrop(F); var r = F.getBoundingClientRect(), p = from ? from() : null, cy = r.top + r.height / 2, H = r.height / 2 - 9, ea = 'cubic-bezier(.3,0,.2,1)', ms = back ? 700 : 1020, m = back ? .5 : .42, k = back ? 1 - m : m, n = 0;
+var far = p ? 'translate(' + (p[0] - r.left - r.width / 2).toFixed(1) + 'px,' + (p[1] - cy).toFixed(1) + 'px) rotate(-24deg) scale(.1,.5)' : 'translateY(' + Math.round(innerHeight * .3) + 'px) rotate(-7deg) scale(.5,.8)';
+var kf = function (q) { return back ? q.slice().reverse().map(function (f) { return Object.assign({}, f, { offset: 1 - f.offset }); }) : q; }, fin = function () { if (++n === 3) { _leDrop(F); done(); } }; F.classList.add('un');
+[-1, 1].forEach(function (s) { var e = document.createElement('div'); e.className = 'bt-r'; e.style.cssText = 'left:' + r.left + 'px;width:' + r.width + 'px;top:' + (cy - 9) + 'px'; document.body.appendChild(e); var a = e.animate(kf([{ transform: far, opacity: p ? .7 : 0, offset: 0, easing: ea }, { transform: 'none', opacity: 1, offset: k, easing: ea }, { transform: 'translateY(' + s * H + 'px)', opacity: 1, offset: 1, easing: ea }]), { duration: ms, fill: 'both' }); a.onfinish = fin; _leFx.push(a); });
+var c = F.animate(kf([{ clipPath: 'inset(50% 0 50% 0)', offset: 0 }, { clipPath: 'inset(50% 0 50% 0)', offset: k, easing: ea }, { clipPath: 'inset(0% 0 0% 0)', offset: 1, easing: ea }]), { duration: ms, fill: 'both' }); c.onfinish = fin; _leFx.push(c); if (half) setTimeout(half, ms * m);
+}
+function openLetter(o) {
+var F = _fbOv && _fbOv.querySelector('.fb-in'); if (!F) return; o = o || {}; var still = !F.animate || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+if (!_leStamp) { _leStamp = document.createElement('i'); _leStamp.className = 'bt-st'; _leStamp.setAttribute('aria-hidden', 'true'); _leStamp.innerHTML = '<svg width="100%" height="100%" viewBox="0 0 58 70"><path d="' + (function() { var d = 'M0 0', i; for (i = 0; i < 9; i++) d += 'h2.200a2.100 2.100 0 0 0 4.044 0'; d += 'H58V0'; for (i = 0; i < 11; i++) d += 'v2.100a2.100 2.100 0 0 0 0 4.200'; d += 'V70'; for (i = 0; i < 9; i++) d += 'h-2.200a2.100 2.100 0 0 0-4.044 0'; d += 'H0V70'; for (i = 0; i < 11; i++) d += 'v-2.100a2.100 2.100 0 0 0 0-4.200'; return d + 'z'; })() + '" fill="#f7f8fa"/><rect x="6" y="6" width="46" height="58" fill="#1d4d7c"/><rect x="6" y="46" width="46" height="18" fill="#0f2f4a"/><path d="M29 23L6 14v18zM29 23l23-9v18z" fill="#ffe3a3" opacity=".55"/><path d="M26 27h6l2.500 19h-11z" fill="#e8edf4"/><path d="M25.300 32h7.400l.6 5h-8.600zM24.200 41h9.600l.6 5H23.600z" fill="#c2342f"/><path d="M26 19.500h6v6h-6z" fill="#ffe9ae"/><path d="M24.500 19.500L29 15l4.500 4.500zM24 25.500h10v2H24z" fill="#14203a"/><path d="M15 47q14-4 28 0" fill="#0a1a2a"/><text x="47" y="60" text-anchor="end" font-family="Georgia,serif" font-size="8" font-weight="700" fill="#e8edf4">DL</text></svg>'; F.querySelector('.fb-hd').insertBefore(_leStamp, F.querySelector('.fb-x')); }
+_fbOv.classList.add('bt');
+openFeedback({ hi: o.hi, sub: o.sub, send: o.send, busy: o.busy, fly: o.fly, close: function (fin, mail) {
+var end = function () { _fbOv.classList.remove('bt'); _fbWords(null); if (o.closed) o.closed(mail); }, once = function () { if (fin) { var f = fin; fin = null; F.style.visibility = still ? '' : 'hidden'; f(); } };
+if (still) { once(); setTimeout(end, 220); return; } _leRolls(F, o.from, true, once, function () { once(); end(); });
+} });
+if (still) { if (o.there) o.there(); return; } _leRolls(F, o.from, false, null, function () { if (o.there) o.there(); });
 }
 function openStremio() {
 if (!_stOv) return;
@@ -440,6 +248,7 @@ else old();
 function _fbSent() {
 var em = _fbEm.value;
 _fbStore(null);
+if (_fbM && _fbM.fly) { var m = _fbM; _fbM = null; m.close(function () { closeFeedback(1); _fbReset(); }, em || true); return; }
 document.getElementById('fb-done-t').innerHTML = em ? 'If there\'s something to answer, the reply goes to <b>' + _fbEsc(em) + '</b>.' : '';
 _fbF.hidden = true; _fbDoneB.hidden = false;
 if (_fbFine()) _fbFocus(document.getElementById('fb-close2'));
@@ -464,8 +273,8 @@ document.getElementById('fb-page').value = location.origin + location.pathname;
 _fbSync();
 var fd = new FormData(_fbF);
 if (!_fbEm.value && fd.delete) fd.delete('email');
-_fbBusy = true; _fbSendB.classList.add('busy'); _fbSendB.querySelector('span').textContent = 'Sending…'; _fbSync();
-var idle = function () { _fbBusy = false; _fbSendB.classList.remove('busy'); _fbSendB.querySelector('span').textContent = 'Send'; _fbSync(); };
+_fbBusy = true; _fbSendB.classList.add('busy'); _fbSendB.querySelector('span').textContent = _fbW.busy || 'Sending…'; _fbSync();
+var idle = function () { _fbBusy = false; _fbSendB.classList.remove('busy'); _fbSendB.querySelector('span').textContent = _fbW.send || 'Send'; _fbSync(); };
 fetch(_fbF.action, { method: 'POST', body: fd, headers: { Accept: 'application/json' } })
 .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j || {} }; }); })
 .then(function (x) { idle(); if (x.ok) _fbSent(); else _fbFail(x.j); })
@@ -823,9 +632,11 @@ try { P = parent.PV.pages; for (i = 0; i < P.length; i++) if (P[i].u === h) { m 
 function of(a) { return key(a.getAttribute('href')); }
 var here = key(location.href);
 function pick(a) {
-var c = a.closest('.fy-i'), i = null, q;
+var c = a.closest('.fy-i'), i = null, q; if ((q = a.closest('.ds-s'))) { c = a.closest('.dpi'); i = q.querySelector('.ds-v img.on'); if (i && i.offsetWidth > 60 && !i.classList.contains('po') && (!c || c.classList.contains('on'))) return [i, 'dl-bd']; return [c ? c.querySelector('.dpp img') : null, 'dl-po']; }   // v319
+if ((q = a.closest('[data-pp]'))) { c = q.querySelector('.pp-ph.wake') ? '.co' : '.bw'; i = q.querySelector('.pp-im:not(.po) img' + c); return i && i.offsetWidth > 60 ? [i, 'dl-bd'] : [q.querySelector('.pp-im img' + c), 'dl-po']; }   // out of the paper: black and white, its colours come on the way (v315)
 if (c) { i = c.classList.contains('on') && !c.classList.contains('no') ? c.querySelector('.fy-w img') : null; return i ? [i, 'dl-bd'] : [c.querySelector('.fy-p'), 'dl-po']; }
 if (a.closest('.wk-tx')) { q = document.querySelector('.wk-po'); return q ? [q, 'dl-po'] : [document.querySelector('.wk-pics img.on'), 'dl-bd']; }
+if (a.classList.contains('hero-c')) return [document.querySelector('.hero img.on'), 'dl-bd'];   // v321: the picture at the top of a list
 if (a.classList.contains('ag-p')) { q = a.querySelector('img.on'); return [q, q && q.classList.contains('po') ? 'dl-po' : 'dl-bd']; }
 i = a.querySelector('.pd-p img') || a.querySelector('img:not([src*="flagcdn"])'); c = a.closest('.card'); if (!i && c) i = c.querySelector('.poster img'); return [i, 'dl-po'];
 }
