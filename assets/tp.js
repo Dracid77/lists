@@ -12,15 +12,8 @@ function _tpPath(ty, id, t, s) {
             var tv = ty === 'tv' || ty === 1 || ty === true, g = _tpSlug(t);
             return (tv ? 'tv' : 'movie') + '/' + id + (g ? '-' + g : '') + (tv && s ? '-s' + s : '');
         }
-var WNURL="/lists/whatsnew.json";var CMURL="/lists/coming.json";function _cmIso(d) { var z = new Date(d); z.setMinutes(z.getMinutes() - z.getTimezoneOffset()); return z.toISOString().slice(0, 10); }
+var WNURL="/lists/whatsnew.json";var CMURL="/lists/coming.json";var BKURL="/lists/back.json";function _cmIso(d) { var z = new Date(d); z.setMinutes(z.getMinutes() - z.getTimezoneOffset()); return z.toISOString().slice(0, 10); }
 function _cmEsc(s) { return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); }
-function _cmDayLabel(iso) {
-  var t = new Date(); t.setHours(0, 0, 0, 0);
-  var d = new Date(iso + "T00:00:00"), diff = Math.round((d - t) / 86400000);
-  if (diff === 0) return "Today";
-  if (diff === 1) return "Tomorrow";
-  return d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
-}
 function _cmRenderFresh(d) {
   var el = document.getElementById("sb-fresh");
   if (!el || !d || !d.updated) return;
@@ -30,53 +23,65 @@ function _cmRenderFresh(d) {
   var when = days <= 0 ? "today" : days === 1 ? "yesterday" : days < 7 ? days + " days ago" : u.toLocaleDateString("en-GB", { day: "numeric", month: "short" });
   el.innerHTML = "<span class=\"sb-fresh-dot\"></span>Updated " + when + (d.total ? " &middot; " + Number(d.total).toLocaleString("en-GB") + " titles" : "");
 }
-function _cmRender(d) {
-  var box = document.getElementById("sb-coming");
-  if (!box || !d || !d.items) return;
-  var today = _cmIso(new Date()), end = _cmIso(new Date(Date.now() + 7 * 86400000));
-  var items = d.items.filter(function (e) { return e.d >= today && e.d <= end; })
-    .sort(function (a, b) { return a.d.localeCompare(b.d) || String(a.ti).localeCompare(String(b.ti)); });
-  if (!items.length) return;
-  var html = "", last = "";
-  items.forEach(function (e) {
-    if (e.d !== last) { html += "<div class=\"cm-day\">" + _cmDayLabel(e.d) + "</div>"; last = e.d; }
-    var type = e.ty === "tv"
-      ? "<span class=\"cm-type cm-tv\">Series" + (e.s ? " &middot; S" + e.s : "") + "</span>"
-      : "<span class=\"cm-type cm-mv\">Movie</span>";
-    html += "<a class=\"cm-row\" href=\"" + _cmEsc(_tpPath(e.ty, e.id, e.ti, e.s)) + "\" title=\"" + _cmEsc(e.ti) + "\">"
-      + (e.p ? "<img src=\"" + _cmEsc(e.p) + "\" alt=\"\" loading=\"lazy\">" : "<span class=\"cm-noimg\"></span>")
-      + (function () {
-          var m = String(e.ti || "").split(/\s+AKA\s+/i);
-          return "<span class=\"cm-info\"><span class=\"cm-ti\">" + _cmEsc(m[0]) + "</span>"
-            + (m[1] ? "<span class=\"cm-aka\">" + _cmEsc(m.slice(1).join(" AKA ")) + "</span>" : "");
-        })()
-      + "<span class=\"cm-meta\">" + type + (e.pl ? "<span class=\"cm-pl\">" + _cmEsc(e.pl) + "</span>" : "") + "</span></span></a>";
-  });
-  box.innerHTML = "<div class=\"cm-hdr\">Next 7 days</div>"
-    + "<div class=\"cm-view\" id=\"cm-view\"><div class=\"cm-track\" id=\"cm-track\">" + html + "</div></div>"
-    + "<a class=\"cm-all\" href=\"calendar\">Full calendar &rarr;</a>";
-  box.classList.add("on");
-  var view = document.getElementById("cm-view"), track = document.getElementById("cm-track");
-  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  function setup() {
-    track.classList.remove("roll"); track.style.animationDuration = "";
-    track.innerHTML = html;
-    view.classList.remove("static");
-    if (reduce) { view.classList.add("static"); return; }
-    var h = track.scrollHeight;
-    if (h <= view.clientHeight + 4) { view.classList.add("fits"); return; }   // fits → no need to move
-    view.classList.remove("fits");
-    // two identical copies (each followed by the same gap) → -50% loops seamlessly
-    track.innerHTML = html + "<div class=\"cm-gap\"></div><div aria-hidden=\"true\">" + html + "</div><div class=\"cm-gap\"></div>";
-    track.style.animationDuration = Math.max(20, Math.round((h + 40) / 16)) + "s";   // ~16 px per second
-    track.classList.add("roll");
-  }
-  setup();
-  var rt; window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(setup, 250); });
-  // touch devices: tap the empty area to pause/resume (links still work)
-  view.addEventListener("touchstart", function (ev) { if (!ev.target.closest("a")) view.classList.toggle("paused"); }, { passive: true });
+(function(){
+var IM = 'https://image.tmdb.org/t/p/', MO = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+function agD(s) { var a = String(s).split('-'); return new Date(+a[0], +a[1] - 1, +a[2], 12); }
+function agN(t) { return String(t || '').split(/\s+AKA\s+/i)[0]; }
+function agI(p, w) { return !p ? '' : p.charAt(0) === '/' ? IM + w + p : p; }
+function agPic(e, on) { var b = e.b, p = e.p ? agI(e.p, 'w342').replace('/t/p/w92/', '/t/p/w342/') : ''; return b ? '<img' + (on ? ' class="on"' : '') + ' src="' + _cmEsc(IM + 'w300' + b) + '" srcset="' + _cmEsc(IM + 'w300' + b + ' 1x, ' + IM + 'w780' + b + ' 2x') + '" alt="" onerror="this.remove()">' : p ? '<img class="po' + (on ? ' on' : '') + '" src="' + _cmEsc(p) + '" alt="" onerror="this.remove()">' : ''; }
+function agCalm() { return !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches); }
+function agTurn(box, ms, f) { var seen = true, wait = 0; if (window.IntersectionObserver) new IntersectionObserver(function(es) { seen = es[es.length - 1].isIntersecting; }, { threshold: .4 }).observe(box); box.addEventListener('pointerdown', function() { wait = Date.now() + 12000; }); setInterval(function() { if (seen && box.clientWidth > 120 && !document.hidden && Date.now() > wait && !box.matches(':hover') && !agCalm()) f(); }, ms); }
+function agRow(R) {
+var B = R.parentNode, on = false, mv = false, x0 = 0, s0 = 0; B.insertAdjacentHTML('beforeend', '<button type="button" class="l" aria-label="Back">&lsaquo;</button><button type="button" class="r" aria-label="On">&rsaquo;</button>'); var l = B.querySelector('.l'), r = B.querySelector('.r');
+function see() { l.disabled = R.scrollLeft < 4; r.disabled = R.scrollLeft + R.clientWidth >= R.scrollWidth - 4; }
+l.addEventListener('click', function() { R.scrollBy({ left: -(R.clientWidth - 40), behavior: agCalm() ? 'auto' : 'smooth' }); }); r.addEventListener('click', function() { R.scrollBy({ left: R.clientWidth - 40, behavior: agCalm() ? 'auto' : 'smooth' }); });
+R.addEventListener('scroll', see, { passive: true }); R.addEventListener('dragstart', function(e) { e.preventDefault(); });
+R.addEventListener('pointerdown', function(e) { if (e.pointerType !== 'mouse' || e.button) return; on = true; mv = false; x0 = e.clientX; s0 = R.scrollLeft; }); window.addEventListener('pointermove', function(e) { if (!on) return; if (Math.abs(e.clientX - x0) > 5) { mv = true; R.classList.add('dg'); } if (mv) R.scrollLeft = s0 - (e.clientX - x0); });
+window.addEventListener('pointerup', function() { if (!on) return; on = false; setTimeout(function() { mv = false; R.classList.remove('dg'); }, 30); }); R.addEventListener('click', function(e) { if (mv) { e.preventDefault(); e.stopPropagation(); } }, true); return see;
 }
-fetch(CMURL, { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) { _cmRenderFresh(d); _cmRender(d); }).catch(function () {});
+window._cmNext = function(d) {
+var box = document.getElementById('sb-coming'); if (!box || !d || !d.items) return; var t0 = new Date(); t0.setHours(12, 0, 0, 0); var days = [], L = [];
+for (var k = 0; k < 7; k++) { var x = new Date(t0); x.setDate(x.getDate() + k); var s = _cmIso(x), its = d.items.filter(function(e) { return e.d === s; }).sort(function(a, b) { return String(a.ti).localeCompare(String(b.ti)); }); days.push({ s: s, x: x, i: its.map(function(e) { return L.push(e) - 1; }) }); }
+if (!L.length) return; var cur = 0;
+box.innerHTML = '<div class="ag"><div class="ag-h">Next 7 days<small>' + L.length + (L.length === 1 ? ' title' : ' titles') + '</small></div><a class="ag-p tall" href="#"></a><div class="ag-w" role="group" aria-label="The next 7 days">'
++ days.map(function(D, j) { var n = D.i.length, tip = WD[D.x.getDay()] + ' ' + D.x.getDate() + ' ' + MO[D.x.getMonth()] + ': ' + (n ? D.i.map(function(i) { return agN(L[i].ti) + (L[i].ty === 'tv' ? ' (series)' : ''); }).join(', ') : 'nothing on the lists'); return '<button type="button" data-j="' + j + '"' + (n ? ' class="has"' : ' disabled') + ' title="' + _cmEsc(tip) + '" aria-label="' + _cmEsc(tip) + '"><span>' + WD[D.x.getDay()].charAt(0) + '</span><b>' + D.x.getDate() + '</b><i>' + D.i.slice(0, 4).map(function(i) { return '<u' + (L[i].ty === 'tv' ? ' class="tv"' : '') + '></u>'; }).join('') + '</i></button>'; }).join('')
++ '</div><a class="cm-all" href="calendar">Full calendar &rarr;</a></div>'; box.classList.add('on'); var P = box.querySelector('.ag-p'), ims = {};
+function show(i) {
+cur = i; var e = L[i], j = days.map(function(D) { return D.i.indexOf(i) !== -1; }).indexOf(true), D = days[j]; P.href = _tpPath(e.ty, e.id, e.ti, e.s); P.querySelectorAll('.ch,.ty,.tx').forEach(function(q) { q.remove(); }); P.querySelectorAll('img').forEach(function(q) { q.classList.remove('on'); });
+if (!ims[i]) { var h = document.createElement('div'); h.innerHTML = agPic(e); if ((ims[i] = h.firstChild)) { P.appendChild(ims[i]); void ims[i].offsetWidth; } } if (ims[i]) ims[i].classList.add('on');
+P.insertAdjacentHTML('beforeend', '<span class="ch">' + (j === 0 ? 'Today' : j === 1 ? 'Tomorrow' : 'In ' + j + ' days') + '</span><span class="ty' + (e.ty === 'tv' ? ' tv">Series' : '">Movie') + '</span><span class="tx"><b>' + _cmEsc(agN(e.ti)) + (e.ty === 'tv' && e.s ? ' S' + e.s : '') + '</b><small>' + WD[D.x.getDay()] + ' ' + D.x.getDate() + ' ' + MO[D.x.getMonth()] + (e.pl ? ' &middot; ' + _cmEsc(e.pl === 'Paramount+ with Showtime' ? 'Paramount+' : e.pl) : '') + '</small></span>');
+box.querySelectorAll('.ag-w button').forEach(function(b, q) { b.classList.toggle('on', q === j); });
+}
+box.querySelector('.ag-w').addEventListener('click', function(ev) { var b = ev.target.closest('button.has'); if (!b) return; var I = days[+b.getAttribute('data-j')].i; show(I[(I.indexOf(cur) + 1) % I.length]); });
+show(0); if (L.length > 1) agTurn(box, 5500, function() { show((cur + 1) % L.length); });
+};
+window._cmBack = function(url) {
+var box = document.getElementById('sb-coming'), done = false; if (!box) return;
+function start() {
+if (done) return; done = true;
+fetch(url, { cache: 'no-store' }).then(function(r) { return r.json(); }).then(function(d) {
+var n = new Date(), Y = [], cur = 0, at = 0, ims = {}, U = function(x) { return Date.UTC(x.getFullYear(), x.getMonth(), x.getDate()); };
+for (var k = 1; n.getFullYear() - k >= (d.y0 || 0) && k <= 6 && Y.length < 4; k++) { var c = U(new Date(n.getFullYear() - k, n.getMonth(), n.getDate())), L = (d.I || []).filter(function(e) { return Math.abs(U(agD(e.d)) - c) <= 3.5 * 864e5; }).sort(function(a, b) { return (b.ss || 0) - (a.ss || 0) || String(b.d).localeCompare(String(a.d)); }); if (L.length) Y.push({ k: k, y: n.getFullYear() - k, L: L }); }
+if (!Y.length) return;
+box.innerHTML = '<div class="ag"><div class="ag-h">This week, back then<small></small></div><a class="ag-p" href="#"></a><div class="ag-rb"><div class="ag-r"></div></div>' + (Y.length > 1 ? '<div class="ag-y" role="group" aria-label="Which year">' + Y.map(function(q, j) { return '<button type="button" data-j="' + j + '">' + q.y + '</button>'; }).join('') + '</div>' : '') + '</div>'; box.classList.add('on');
+var P = box.querySelector('.ag-p'), R = box.querySelector('.ag-r'), see = agRow(R);
+function show(j, i) {
+var q = Y[j], e = q.L[i], id = j + '.' + i, new_ = j !== cur || !R.firstChild; cur = j; at = i; P.href = _tpPath(e.tv ? 'tv' : 'movie', e.id, e.t, e.s); P.classList.toggle('sc', !!e.sc); P.title = e.t;
+box.querySelector('.ag-h small').textContent = q.k === 1 ? 'A year ago' : q.k + ' years ago'; box.querySelectorAll('.ag-y button').forEach(function(b, x) { b.classList.toggle('on', x === j); b.setAttribute('aria-pressed', x === j ? 'true' : 'false'); });
+if (new_) R.innerHTML = q.L.map(function(e, x) { return '<button type="button" data-i="' + x + '" title="' + _cmEsc(agN(e.t)) + '" aria-label="' + _cmEsc(agN(e.t)) + '">' + (e.p ? '<img src="' + _cmEsc(agI(e.p, 'w154')) + '" alt="" loading="lazy" onerror="this.remove()">' : '') + '</button>'; }).join(''); if (new_) R.scrollLeft = 0; R.querySelectorAll('button').forEach(function(b, x) { b.classList.toggle('on', x === i); if (x === i && !R.classList.contains('dg')) R.scrollTo({ left: b.offsetLeft + b.offsetWidth / 2 - R.clientWidth / 2, behavior: agCalm() ? 'auto' : 'smooth' }); }); see();
+P.querySelectorAll('.ch,.tx,.ag-g').forEach(function(x) { x.remove(); }); P.querySelectorAll('img').forEach(function(x) { x.classList.remove('on'); }); if (!ims[id]) { var h = document.createElement('div'); h.innerHTML = agPic(e); if ((ims[id] = h.firstChild)) { P.appendChild(ims[id]); void ims[id].offsetWidth; } } if (ims[id]) ims[id].classList.add('on');
+var dd = agD(e.d), CI = 2 * Math.PI * 13;
+P.insertAdjacentHTML('beforeend', (q.L.length > 1 ? '<span class="ch n">' + (i + 1) + ' of ' + q.L.length + '</span>' : '') + '<span class="tx"><b>' + _cmEsc(agN(e.t)) + (e.tv && e.s ? ' S' + e.s : '') + '</b><small>' + WD[dd.getDay()] + ' ' + dd.getDate() + ' ' + MO[dd.getMonth()] + ' ' + dd.getFullYear() + ' &middot; ' + (e.tv ? 'Series' : 'Movie') + '</small></span>'
++ (e.sc ? '<span class="ag-g"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="13" fill="rgba(8,15,28,.86)" stroke="#22324d" stroke-width="3"/><circle cx="17" cy="17" r="13" fill="none" stroke="' + _cmEsc(e.cl || '#3fb950') + '" stroke-width="3" stroke-linecap="round" stroke-dasharray="' + (CI * Math.min(10, e.sc) / 10).toFixed(1) + ' ' + CI.toFixed(1) + '" transform="rotate(-90 17 17)"/></svg><b>' + e.sc.toFixed(1) + '</b></span>' : ''));
+}
+box.addEventListener('click', function(ev) { var b = ev.target.closest('.ag-r button'); if (b) { show(cur, +b.getAttribute('data-i')); return; } b = ev.target.closest('.ag-y button'); if (b && +b.getAttribute('data-j') !== cur) show(+b.getAttribute('data-j'), 0); });
+show(0, 0); agTurn(box, 6500, function() { show(cur, (at + 1) % Y[cur].L.length); });
+}).catch(function() { done = false; });
+}
+if (!window.IntersectionObserver || !window.ResizeObserver) { start(); return; }
+var on = false, chk = function() { if (on && box.clientWidth > 120) { io.disconnect(); ro.disconnect(); start(); } }, io = new IntersectionObserver(function(es) { on = es[es.length - 1].isIntersecting; chk(); }), ro = new ResizeObserver(chk); io.observe(box); ro.observe(box);
+};
+var b=document.getElementById("sb-coming"),k=b&&b.hasAttribute("data-back");fetch(CMURL,{cache:"no-store"}).then(function(r){return r.json();}).then(function(d){_cmRenderFresh(d);if(!k)_cmNext(d);}).catch(function(){});if(k)_cmBack(BKURL);})();
 var _wnData = null, _wnFilter = 'all', _wnSeenAtOpen = 0, _wnOnlyNew = false, _wnAll = false, _wnPlay = '', _wnBack = null;
 var _wnMS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 var _wnDS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
@@ -660,7 +665,7 @@ function trailer(on) {
 var ov = $('trailer-overlay'), fr = $('trailer-frame');
 if (!ov || !fr) return;
 if (!on) { fr.innerHTML = ''; ov.classList.remove('open'); return; }
-var w = Math.min(960, Math.round(window.innerWidth * 0.95)), h = Math.round(w * 9 / 16);
+var w = Math.round(Math.min(1400, window.innerWidth * 0.94, (window.innerHeight - 110) * 16 / 9)), h = Math.round(w * 9 / 16); $('trailer-popup').style.width = (w + 2) + 'px';   // v307: lights down
 fr.innerHTML = '<iframe width="' + w + '" height="' + h + '" src="https://www.youtube.com/embed/' + encodeURIComponent(TP.k) + '?autoplay=1&rel=0" frameborder="0" allow="autoplay;encrypted-media" allowfullscreen></iframe>';
 var tt = $('trailer-title'); if (tt) tt.textContent = TP.t + ' · Trailer';
 ov.classList.add('open');
@@ -744,6 +749,46 @@ if (d.excluded > 0) h += '<div class="tp-sx w">⚠ ' + d.excluded + (d.excluded 
 box.innerHTML = h;
 }).catch(function () { box.innerHTML = '<span class="tp-wait">The sources couldn’t load.</span>'; });
 })();
+function ecFilm(R, X, v, done) {
+var H = 0, h = 0, tb = 0, hand = false, over = false, touch = false, wait = 500, moved = 0, page = 0, w0 = 0, w1 = 0, tm = 0, now = function () { return performance.now(); };
+function film() { return X.getAnimations ? X.getAnimations().filter(function (a) { return a.animationName === 'ecUp'; })[0] : null; }
+function roll(s) {
+hand = false; clearTimeout(tm); R.classList.remove('hand'); X.classList.remove('go'); X.style.borderWidth = ''; R.scrollTop = 0; void X.offsetWidth; H = R.clientHeight; h = X.offsetHeight; if (!H) return;
+X.style.setProperty('--h', H + 'px'); X.style.setProperty('--t', ((H + h) / v).toFixed(2) + 's'); X.classList.add('go'); var a = s > 0 && film(); if (a) a.currentTime = s / v * 1000;
+}
+function grab() {   // s: how far it has rolled. Its ends stay in sight: the name at the top, The end at the bottom
+var a = hand ? null : film(), s; if (!a) return false; s = Math.min(H + h, (a.currentTime || 0) / 1000 * v); hand = true; tb = Math.min(H, Math.max(H * .38, H - s)); X.classList.remove('go'); X.style.borderWidth = tb.toFixed(2) + 'px 0 ' + Math.max(H * .45, s - h).toFixed(2) + 'px';
+R.classList.add('hand'); R.scrollTop = tb - H + s; moved = now(); look(); return true;
+}
+function look() { clearTimeout(tm); tm = setTimeout(function () { if (!hand) return; if (over || touch || now() - moved < wait) look(); else roll(R.scrollTop + H - tb); }, 200); }
+R.addEventListener('pointermove', function (e) { if (e.pointerType !== 'mouse' || (!over && !e.movementX && !e.movementY)) return; over = true; wait = 500; grab(); });   // (a page that scrolled under a mouse that rests isn't a hand on it)
+R.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') { over = false; moved = now(); } });
+R.addEventListener('touchstart', function () { touch = true; wait = 2600; grab(); }, { passive: true });
+['touchend', 'touchcancel'].forEach(function (n) { R.addEventListener(n, function (e) { if (!e.touches.length) { touch = false; moved = now(); } }, { passive: true }); });
+R.addEventListener('scroll', function () { moved = now(); }, { passive: true }); window.addEventListener('scroll', function () { page = now(); }, { passive: true });
+window.addEventListener('wheel', function () { w0 = w1; w1 = now(); }, { capture: true, passive: true });   // one long turn of the wheel stays the page's: only a new one takes the credits
+R.addEventListener('wheel', function (e) { if (hand || e.ctrlKey || !e.deltaY || now() - page < 350 || now() - w0 < 350) return; var D = document.documentElement; if (e.deltaY < 0 ? scrollY > 2 : scrollY < D.scrollHeight - innerHeight - 2) return;   // (the page itself still has somewhere to go)
+if (grab()) { e.preventDefault(); wait = 2600; R.scrollBy({ top: e.deltaMode === 1 ? e.deltaY * 32 : e.deltaY, behavior: 'smooth' }); } }, { passive: false });
+X.addEventListener('animationend', function (e) { if (e.target === X && !hand) done(); });
+return roll;
+}
+function ecRoll(d) {
+var M = $('tp'), F = M && M.querySelector('.credits'), tv = TP.ty === 'tv', A = d.aggregate_credits || {}, by = {}, ord = [], n = 0, h = ''; if (!F || !window.IntersectionObserver || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+var add = function (j, w) { if (!j || !w) return; if (!by[j]) { by[j] = []; ord.push(j); } if (by[j].indexOf(w) === -1) by[j].push(w); };
+(tv ? A.crew || [] : d.crew || []).forEach(function (c) { (tv ? c.jobs || [] : [c]).forEach(function (j) { add(j.job, c.name); }); });
+var take = function () { var o = []; [].forEach.call(arguments, function (j) { (by[j] || []).forEach(function (w) { if (o.indexOf(w) === -1) o.push(w); }); delete by[j]; }); return o; };
+var row = function (a, L, mx) { if (!L.length) return; n += L.length; h += '<div class="r"><span>' + esc(a) + '</span><b>' + L.slice(0, mx || 8).map(esc).join('<br>') + '</b></div>'; };
+if (tv) row('Created by', (d.created_by || []).map(function (c) { return c.name; }));
+row('Directed by', take('Director', 'Co-Director')); row('Written by', take('Screenplay', 'Writer', 'Teleplay', 'Co-Writer', 'Story', 'Adaptation')); row('Based on the work of', take('Novel', 'Book', 'Short Story', 'Comic Book', 'Graphic Novel', 'Theatre Play', 'Original Story', 'Characters'));
+row('Produced by', take('Producer', 'Co-Producer')); row('Executive producers', take('Executive Producer', 'Co-Executive Producer')); row('Director of photography', take('Director of Photography', 'Cinematography')); row('Music by', take('Original Music Composer', 'Music')); row('Edited by', take('Editor')); row('Production design', take('Production Design', 'Production Designer')); row('Costumes', take('Costume Design', 'Costume Designer')); row('Casting', take('Casting', 'Casting Director'));
+var C = (tv ? A.cast || [] : d.cast || []).slice(0, 44); if (C.length) h += '<div class="d">The cast</div>'; C.forEach(function (c) { n++; h += '<div class="r"><span>' + esc((tv ? c.roles && c.roles[0] && c.roles[0].character : c.character) || '') + '</span><b>' + esc(c.name) + '</b></div>'; });
+var L = ord.filter(function (j) { return by[j]; }).slice(0, 34); if (L.length) h += '<div class="d">And behind them</div>'; L.forEach(function (j) { row(j, by[j], 5); });
+if (n < 6) return;
+var bd = document.querySelector('.tp-bd img'), po = document.querySelector('.tp-po img'), s = document.createElement('section'); s.className = 'tp-ec off' + (bd ? '' : ' po'); s.setAttribute('aria-hidden', 'true');
+s.innerHTML = '<div class="tp-ep">' + (bd || po ? '<span><img src="' + esc((bd || po).src.replace('/w1280/', '/w780/')) + '" alt="" loading="lazy"></span>' : '') + '</div><div class="ec-r"><div class="ec-t"><div class="h">' + esc(TP.t) + '</div>' + (TP.s ? '<div class="s">Season ' + TP.s + '</div>' : '<div class="s"></div>') + h + '<div class="p">Cast and crew from TMDB.</div><div class="e">The end</div></div></div>';
+F.parentNode.insertBefore(s, F); var on = false, roll = ecFilm(s.querySelector('.ec-r'), s.querySelector('.ec-t'), 46, function () { setTimeout(roll, 1500); });
+new IntersectionObserver(function (es) { var v = es[es.length - 1].isIntersecting; s.classList.toggle('off', !v); if (v && !on) { on = true; roll(); } }, { threshold: .3 }).observe(s);
+}
 (function () {
 var ppl = document.querySelectorAll('.tp-pp[data-n]');
 if (!ppl.length || !window._TPK) return;
@@ -765,6 +810,45 @@ if (!x) return;
 if (x.ph) { var av = a.querySelector('.tp-av'); if (av) av.innerHTML = '<img src="https://image.tmdb.org/t/p/w185' + esc(x.ph) + '" alt="" loading="lazy" onerror="this.remove()">'; }
 if (x.ch && a.getAttribute('data-r') === 'cast') { var sm = a.querySelector('small'); if (sm) sm.textContent = x.ch; }
 });
+try { ecRoll(d); } catch (e) {}   // v307
 }).catch(function () {});
 })();
+})();
+(function(){
+var last = null, was = null;
+function key(u) {
+var h = String(u || '').split(/[?#]/)[0], m = /(?:^|\/)((?:movie|tv)\/\d+)/.exec(h), i, P; if (m || !window.DL_PREVIEW) return m ? m[1] : '';
+try { P = parent.PV.pages; for (i = 0; i < P.length; i++) if (P[i].u === h) { m = /^(?:movie|tv)\/\d+/.exec(P[i].p); return m ? m[0] : ''; } } catch (e) {} return '';
+}
+function of(a) { return key(a.getAttribute('href')); }
+var here = key(location.href);
+function pick(a) {
+var c = a.closest('.fy-i'), i = null, q;
+if (c) { i = c.classList.contains('on') && !c.classList.contains('no') ? c.querySelector('.fy-w img') : null; return i ? [i, 'dl-bd'] : [c.querySelector('.fy-p'), 'dl-po']; }
+if (a.closest('.wk-tx')) { q = document.querySelector('.wk-po'); return q ? [q, 'dl-po'] : [document.querySelector('.wk-pics img.on'), 'dl-bd']; }
+if (a.classList.contains('ag-p')) { q = a.querySelector('img.on'); return [q, q && q.classList.contains('po') ? 'dl-po' : 'dl-bd']; }
+i = a.querySelector('.pd-p img') || a.querySelector('img:not([src*="flagcdn"])'); c = a.closest('.card'); if (!i && c) i = c.querySelector('.poster img'); return [i, 'dl-po'];
+}
+function seen(e) { var r = e && e.getClientRects().length ? e.getBoundingClientRect() : null; return !!r && r.width > 8 && r.bottom > 0 && r.top < innerHeight && r.right > 0 && r.left < innerWidth; }
+function quiet(t) { if (t) ['ready', 'finished', 'updateCallbackDone'].forEach(function (k) { if (t[k] && t[k].catch) t[k].catch(function () {}); }); }   // a move the browser gives up isn't an error
+function own(v) { document.querySelectorAll('.tp-po,.tp-bd,.tp-in').forEach(function (x) { x.style.viewTransitionName = v; }); }
+function clear() { if (was) was.style.viewTransitionName = ''; was = null; own(''); }
+function name(p, vt) { clear(); own('none'); was = p[0]; was.style.viewTransitionName = p[1]; vt.finished.then(clear, clear); }
+var PO = document.querySelector('.tp-po'), BD = document.querySelector('.tp-bd'), q = null; try { q = JSON.parse(sessionStorage.getItem('dl_pic') || 'null'); } catch (e) {}
+if (PO) { [PO, BD].forEach(function (x) { var i = x && x.querySelector('img'); if (i) i.decoding = 'sync'; }); if (q && here && q[0] === here && q[2] === 'dl-po' && /^https:/.test(q[1])) PO.style.background = '#13213a url("' + q[1].replace(/["\\\n]/g, '') + '") 50% 25%/cover'; }
+document.addEventListener('click', function (e) {
+var a = e.target && e.target.closest ? e.target.closest('a[href]') : null, p; if (!a) return; last = { a: a, t: Date.now() };
+if (of(a)) { p = pick(a); if (p[0] && p[0].src) try { sessionStorage.setItem('dl_pic', JSON.stringify([of(a), p[0].currentSrc || p[0].src, p[1]])); } catch (x) {} }
+}, true);
+window.addEventListener('pageswap', function (e) {
+quiet(e.viewTransition);
+var to = e.viewTransition && e.activation && e.activation.entry ? key(e.activation.entry.url) : ''; clear(); if (!to || !last || Date.now() - last.t > 9000 || of(last.a) !== to) return;
+var p = pick(last.a); if (seen(p[0])) name(p, e.viewTransition);
+});
+window.addEventListener('pagereveal', function (e) {
+quiet(e.viewTransition);
+var n = window.navigation && navigation.activation, f = e.viewTransition && n && n.from ? key(n.from.url) : ''; clear(); if (!f || document.querySelector('.tp-po')) return;
+var L = Array.prototype.slice.call(document.querySelectorAll('a[href]')); if (last && last.a.isConnected) L.unshift(last.a);   // the one that was clicked first, when the page is as it was left
+for (var i = 0; i < L.length; i++) if (of(L[i]) === f) { var p = pick(L[i]); if (seen(p[0])) { name(p, e.viewTransition); return; } }
+});
 })();
