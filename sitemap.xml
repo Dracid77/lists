@@ -161,6 +161,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dracid77.github.io/lists/movie/1371706-uap</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dracid77.github.io/lists/movie/1370191-tender-loving-care</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -212,6 +217,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/1372443-mr-irrelevant</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1744568-bloom</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -477,6 +487,16 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/tv/125988-silo-s4</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1576581-someones-daughter</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/movie/1567265-onwards-and-sideways</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

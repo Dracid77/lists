@@ -10264,4 +10264,38 @@ URL:https://www.themoviedb.org/movie/1400336
 CATEGORIES:2026 Released Movies
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:mybfeknign3b@dracids-lists
+DTSTAMP:20261231T103331Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Onwards and Sideways
+DESCRIPTION:Tony Evans is the deputy head of a local primary school. Emma 
+ Dretzin is a pianist\, composer and single mother of two daughters. Neith
+ er knows the other until a startling encounter changes the course of thei
+ r lives: on the same morning\, they are both confronted with a diagnosis 
+ of Parkinson's.\n\nhttps://www.themoviedb.org/movie/1567265
+URL:https://www.themoviedb.org/movie/1567265
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mybf2ta0fxb6@dracids-lists
+DTSTAMP:20261231T102422Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Someone's Daughter
+DESCRIPTION:A criminal defence lawyer\, Sam\, (Pascale Bussières\, Ma Vie
+  en cinémascope\, When Night is Falling)\, finds herself kidnapped and a
+ bandoned on a remote island along with former client Paul (François Arna
+ ud\, Heated Rivalry\, Fucktoys\, The Borgias)\, who she previously cleare
+ d of sexual assault charges. As they make their way through the unrelenti
+ ng Canadian wilderness\, Paul’s behaviour forces Sam to question the ma
+ n she once defended. As doubt gives way to fear\, she finds herself facin
+ g a choice no lawyer should ever have to make.\n\nhttps://www.themoviedb.
+ org/movie/1576581
+URL:https://www.themoviedb.org/movie/1576581
+CATEGORIES:2026 Released Movies
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
