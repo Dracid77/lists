@@ -261,11 +261,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dracid77.github.io/lists/tv/339650-the-day</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dracid77.github.io/lists/tv/249037-the-twin</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3952,6 +3947,11 @@
   </url>
   <url>
     <loc>https://dracid77.github.io/lists/movie/1065661-chaperone</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dracid77.github.io/lists/tv/339650-the-day</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

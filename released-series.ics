@@ -4231,4 +4231,18 @@ URL:https://www.themoviedb.org/tv/224021
 CATEGORIES:2026 Released Series
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:mwmjiux24ale@dracids-lists
+DTSTAMP:20261118T195453Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:The Day (Paramount+)
+DESCRIPTION:Police stumble upon a bank robbery mid-heist\, and the crimina
+ ls barricade themselves inside. A hostage negotiator battles time and mou
+ nting pressure to save the hostages during a tense siege.\n\nhttps://www.
+ themoviedb.org/tv/339650
+URL:https://www.themoviedb.org/tv/339650
+CATEGORIES:2026 Released Series
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
