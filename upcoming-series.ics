@@ -7,40 +7,6 @@ X-WR-CALNAME:Upcoming Series · Dracid's Lists
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:mw3tf0q0eux5@dracids-lists
-DTSTAMP:20261105T172413Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Black Snow S03 (Stan)
-DESCRIPTION:Unsolved murders\, missing people\, cold cases. How do you cop
- e with not knowing what happened? Detective James Cormack (Travis Fimmel)
-  is focused on solving cold-case mysteries. At the same time\, he’s hau
- nted by his personal quest to find his younger brother\, who vanished whe
- n they were children.\n\nhttps://www.themoviedb.org/tv/210178
-URL:https://www.themoviedb.org/tv/210178
-CATEGORIES:Upcoming Series
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mvb5eakflpmm@dracids-lists
-DTSTAMP:20261016T155415Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:The Twin (Netflix)
-DESCRIPTION:Suffocating in a loveless marriage to Adam\, Nicola’s life t
- akes a dramatic turn when Adam’s long-estranged identical twin brother 
- Lee comes crashing back into her life\, and their tangled romantic past t
- hreatens to destroy the present. A split-second decision and a terrible a
- ccident drives Nicola to protect her children\, and over the course of on
- e week\, Lee and Nicola are forced together\, struggling to maintain a we
- b of secrets and lies. Though they can’t ignore their feelings for each
-  other\, they both know they’re living on borrowed time.\n\nhttps://www
- .themoviedb.org/tv/249037
-URL:https://www.themoviedb.org/tv/249037
-CATEGORIES:Upcoming Series
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mxqefob0zcy5@dracids-lists
 DTSTAMP:20261216T172313Z
 DTSTART;VALUE=DATE:20270103
