@@ -21,6 +21,20 @@ CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mye9loelvm1o@dracids-lists
+DTSTAMP:20270102T101423Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Hunters (VRT)
+DESCRIPTION:Series about the hunt for Islamic State terrorists in Belgium 
+ based on the best-selling book by Lionel D. and Annemie Bulté\, Terroris
+ t Hunter: The Special Units And The Hunt For Abdeslam.\n\nhttps://www.the
+ moviedb.org/tv/303048
+URL:https://www.themoviedb.org/tv/303048
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mxhra5a7z0o7@dracids-lists
 DTSTAMP:20261210T161255Z
 DTSTART;VALUE=DATE:20270103

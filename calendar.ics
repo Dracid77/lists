@@ -38798,7 +38798,7 @@ UID:mwz7g74a5jq1@dracids-lists
 DTSTAMP:20261231T173333Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:Games We Play (VOD)
+SUMMARY:Games We Play
 DESCRIPTION:Imogen accompanies her boyfriend Jack and his two childhood be
  st friends on a weekend getaway. There\, she must participate in a tourna
  ment of high-stakes games\, leading her to question her sanity and her sa
@@ -38885,6 +38885,20 @@ DESCRIPTION:When a deadly new drug triggers a string of deaths across Denm
  nst time to stop the drug from flooding the streets - and tempting her ow
  n daughter.\n\nhttps://www.themoviedb.org/tv/345724
 URL:https://www.themoviedb.org/tv/345724
+CATEGORIES:Upcoming Series
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mye9loelvm1o@dracids-lists
+DTSTAMP:20270102T101423Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Hunters (VRT)
+DESCRIPTION:Series about the hunt for Islamic State terrorists in Belgium 
+ based on the best-selling book by Lionel D. and Annemie Bulté\, Terroris
+ t Hunter: The Special Units And The Hunt For Abdeslam.\n\nhttps://www.the
+ moviedb.org/tv/303048
+URL:https://www.themoviedb.org/tv/303048
 CATEGORIES:Upcoming Series
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -39499,6 +39513,20 @@ DESCRIPTION:When a group of friends\, on their annual 4th of July trip\, f
  ave the world from destruction.\n\nhttps://www.themoviedb.org/movie/13717
  06
 URL:https://www.themoviedb.org/movie/1371706
+CATEGORIES:Upcoming Movies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mye9772qmf1j@dracids-lists
+DTSTAMP:20270102T100308Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Behemoth! (VOD)
+DESCRIPTION:Gifted cellist Alex Serian returns home to Los Angeles after 2
+ 0 years on the road. Music\, which has been the constant\, all-consuming 
+ river of his life\, begins to carry Alex on an adventure that will change
+  him forever.\n\nhttps://www.themoviedb.org/movie/1452168
+URL:https://www.themoviedb.org/movie/1452168
 CATEGORIES:Upcoming Movies
 TRANSP:TRANSPARENT
 END:VEVENT
